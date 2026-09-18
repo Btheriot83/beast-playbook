@@ -1,0 +1,30 @@
+{
+  "slug": "ads-sponsors-owned-products",
+  "title": "Stack ads, sponsors, and owned products\u2014don\u2019t stop at RPM",
+  "category": "money",
+  "claim": "Platform ads fund the machine; integrated sponsorships are content; owned products are what can scale beyond YouTube\u2019s ad rates.",
+  "whyItWorks": "The handbook treats brand deals as content\u2014old-style mid-roll ads crater retention; integrated deals hurt retention less and can convert. Beast Industries reporting shows commerce (led by Feastables) becoming the profit engine while content remains expensive attention. Multi-layer monetization: AdSense/RPM \u2192 sponsorships \u2192 CPG/software.",
+  "howToApply": [
+    "Protect retention first; if a sponsor cannot be made entertaining, renegotiate format or decline.",
+    "Map your monetization stack: platform ads (baseline), sponsorships (margin), owned offer (scale).",
+    "Use sponsorship cash to raise production quality that improves long-term trust.",
+    "Measure each layer separately so a good sponsor deal does not hide a weak product, or vice versa."
+  ],
+  "sources": [
+    {
+      "title": "How to Succeed in MrBeast Production \u2014 Brand Deals Are Content",
+      "url": "https://www.danielscrivner.com/how-to-succeed-in-mrbeast-production-summary/",
+      "date": "2025-08-16"
+    },
+    {
+      "title": "The Verge \u2014 Content vs Commerce at Beast Industries",
+      "url": "https://www.theverge.com/command-line-newsletter/626330/mrbeast-business-youtube-feastables-fundraising",
+      "date": "2025-03"
+    },
+    {
+      "title": "Bloomberg \u2014 chocolate vs video economics",
+      "url": "https://www.bloomberg.com/news/articles/2025-03-10/mrbeast-makes-more-money-from-feastables-chocolate-than-youtube",
+      "date": "2025-03-10"
+    }
+  ]
+}

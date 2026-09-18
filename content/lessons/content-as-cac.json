@@ -1,0 +1,30 @@
+{
+  "slug": "content-as-cac",
+  "title": "Content is customer acquisition for everything else",
+  "category": "money",
+  "claim": "At Beast Industries scale, media is a marketing investment for commerce\u2014not a standalone profit center that must win on RPM alone.",
+  "whyItWorks": "Reporting on Beast Industries\u2019 investor materials (Bloomberg, The Verge, Fortune) describes Content and Commerce each around ~$250M revenue in 2024, with Content losing money largely due to production costs while Feastables was profitable. Fortune quotes leadership framing content and media as \u201ca marketing investment in everything else we do.\u201d Pay for attention with videos; monetize with products that scale beyond YouTube ad RPM.",
+  "howToApply": [
+    "Separate \u201cattention P&L\u201d from \u201cproduct P&L\u201d so you do not kill growth content that is actually acquiring customers.",
+    "If you sell anything, measure content by assisted conversions\u2014not only RPM.",
+    "Budget productions as customer acquisition when they clearly drive product discovery.",
+    "Do not copy multi-million-dollar video costs; copy the accounting idea at your scale."
+  ],
+  "sources": [
+    {
+      "title": "Bloomberg \u2014 MrBeast Makes More Money From Feastables Than YouTube",
+      "url": "https://www.bloomberg.com/news/articles/2025-03-10/mrbeast-makes-more-money-from-feastables-chocolate-than-youtube",
+      "date": "2025-03-10"
+    },
+    {
+      "title": "The Verge \u2014 Inside the business of MrBeast",
+      "url": "https://www.theverge.com/command-line-newsletter/626330/mrbeast-business-youtube-feastables-fundraising",
+      "date": "2025-03"
+    },
+    {
+      "title": "Fortune \u2014 chocolate vs videos (marketing investment framing)",
+      "url": "https://fortune.com/2025/03/11/youtube-biggest-star-mrbeast-makes-more-money-chocolate-videos/",
+      "date": "2025-03-11"
+    }
+  ]
+}

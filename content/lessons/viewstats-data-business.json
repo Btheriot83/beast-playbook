@@ -1,0 +1,30 @@
+{
+  "slug": "viewstats-data-business",
+  "title": "Sell the data layer when you\u2019ve earned the reps (Viewstats)",
+  "category": "money",
+  "claim": "A creator who obsesses over packaging and retention data can productize that know-how as software\u2014Viewstats is the documented example.",
+  "whyItWorks": "TechCrunch and Tubefilter reported Viewstats as a YouTube analytics platform co-founded by MrBeast (Jimmy Donaldson) and Chucky Appleby. Forbes coverage of Appleby\u2019s VidSummit 2024 talk ties the same data culture to how the channel operates. Third monetization path beyond ads and CPG: tools for other creators. Only pursue if you have genuine proprietary workflow advantage.",
+  "howToApply": [
+    "Write down the analyses you already run weekly (thumbnail tests, retention cliffs, outlier hunting).",
+    "If those workflows are painful for peers, consider a lightweight tool\u2014after the content flywheel works.",
+    "Keep the software honest about limitations; trust transfers from your channel brand.",
+    "Cite public reporting when discussing Viewstats; avoid unverified revenue claims."
+  ],
+  "sources": [
+    {
+      "title": "TechCrunch \u2014 ViewStats beta",
+      "url": "https://techcrunch.com/2023/12/14/mrbeasts-analytics-platform-viewstats-is-out-in-beta/",
+      "date": "2023-12-14"
+    },
+    {
+      "title": "Tubefilter \u2014 Introducing ViewStats (MrBeast & Chucky Appleby)",
+      "url": "https://www.tubefilter.com/2023/12/13/view-stats-analytics-statistics-mrbeast-jimmy-donaldson-chucky-appleby/",
+      "date": "2023-12-13"
+    },
+    {
+      "title": "Forbes \u2014 Data-driven secrets / Chucky VidSummit coverage",
+      "url": "https://www.forbes.com/sites/ianshepherd/2024/10/18/the-8-data-driven-secrets-behind-mrbeasts-youtube-empire/",
+      "date": "2024-10-18"
+    }
+  ]
+}

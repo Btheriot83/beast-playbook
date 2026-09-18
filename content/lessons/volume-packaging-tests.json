@@ -1,0 +1,25 @@
+{
+  "slug": "volume-packaging-tests",
+  "title": "High-volume packaging tests beat one clever guess",
+  "category": "viral",
+  "claim": "Generate dozens of title/thumbnail concepts, then A/B test\u2014volume and evidence beat intuition.",
+  "whyItWorks": "Appleby described generating around 50 thumbnail/title concepts per video and hundreds of micro-variations. When YouTube\u2019s Thumbnail Test and Compare shipped, the team ran closed-mouth vs open-mouth tests across about 30 videos; closed mouth won on watch time every time. Packaging is a search problem: more options plus measurement.",
+  "howToApply": [
+    "For each upload, force a brainstorm of 10\u201320 title/thumbnail pairs before picking a finalist.",
+    "Use YouTube\u2019s thumbnail A/B tools when available; otherwise rotate packages on older videos and watch CTR/AVD shifts.",
+    "Change one variable at a time when testing so you learn why a winner won.",
+    "Budget time for packaging like a production task\u2014do not leave it for upload day."
+  ],
+  "sources": [
+    {
+      "title": "Social Media Today \u2014 Chucky Appleby thumbnail insights",
+      "url": "https://www.socialmediatoday.com/news/youtube-shares-insights-mrbeasts-team-creates-compelling-thumbnail/709817/",
+      "date": "2024-03-08"
+    },
+    {
+      "title": "YouTube Creators \u2014 Thumbnail discussion with Chucky and Todd",
+      "url": "https://www.youtube.com/watch?v=HP-rqigfw2s",
+      "date": "2024-03"
+    }
+  ]
+}
