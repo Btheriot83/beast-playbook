@@ -137,7 +137,7 @@ export function BackupControls({
         <button
           type="button"
           onClick={handleExport}
-          className="inline-flex items-center gap-2 rounded-xl border border-violet-500/40 bg-violet-500/15 px-3.5 py-2 text-xs font-medium text-violet-300 transition hover:bg-violet-500/25"
+          className="inline-flex items-center gap-2 rounded-xl bg-[#ff4d3d] px-3.5 py-2 text-xs font-bold text-white transition hover:opacity-95"
         >
           <Download className="h-3.5 w-3.5" />
           Export JSON backup

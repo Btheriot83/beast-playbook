@@ -56,120 +56,122 @@ export function TrackView({
   }, [lessons, filter, getLessonProgress]);
 
   const isViral = category === "viral";
-  const accentText = isViral ? "text-violet-300" : "text-emerald-300";
-  const accentBar = isViral ? "bg-violet-500" : "bg-emerald-500";
-  const accentBorder = isViral
-    ? "border-violet-500/30 bg-violet-500/[0.06]"
-    : "border-emerald-500/30 bg-emerald-500/[0.06]";
+  const accentText = isViral ? "accent-viral-text" : "accent-money-text";
+  const accentBar = isViral ? "bg-[#ff4d3d]" : "bg-[#10b981]";
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-12">
-      <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-        <div className="max-w-2xl">
-          <p
-            className={`text-xs font-semibold uppercase tracking-[0.2em] ${accentText}`}
-          >
-            {eyebrow}
-          </p>
-          <h1 className="mt-2 text-3xl font-semibold tracking-tight text-strong sm:text-4xl">
-            {title}
-          </h1>
-          <p className="mt-3 text-sm leading-relaxed text-muted sm:text-base">
-            {description}
-          </p>
-        </div>
+    <div>
+      <section className="studio-hero-bg border-b border-subtle">
+        <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14">
+          <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+            <div className="max-w-2xl">
+              <p
+                className={`font-mono text-xs font-semibold uppercase tracking-[0.2em] ${accentText}`}
+              >
+                {eyebrow}
+              </p>
+              <h1 className="font-display mt-2.5 text-3xl font-extrabold tracking-[-0.03em] text-strong sm:text-5xl">
+                {title}
+              </h1>
+              <p className="mt-3 text-sm leading-relaxed text-muted sm:text-base">
+                {description}
+              </p>
+            </div>
 
-        {/* Track Progress Box */}
-        <div className={`w-full rounded-2xl border p-4 lg:w-80 ${accentBorder}`}>
-          <div className="flex items-center justify-between text-xs">
-            <span className="font-semibold text-strong">Track completion</span>
-            <span className="font-mono font-semibold text-strong">
-              {trackStats.completed}/{trackStats.total} ({trackStats.percent}%)
-            </span>
-          </div>
-          <div className="mt-2.5 h-2 overflow-hidden rounded-full bg-surface-muted">
-            <div
-              className={`h-full rounded-full transition-all duration-500 ${accentBar}`}
-              style={{ width: `${trackStats.percent}%` }}
-            />
-          </div>
-          <div className="mt-3 flex items-center justify-between text-[11px] text-muted">
-            <span className="inline-flex items-center gap-1">
-              <Sparkles className="h-3 w-3 text-amber-400" />
-              {trackStats.mastered} mastered
-            </span>
-            <span className="inline-flex items-center gap-1">
-              <Clock className="h-3 w-3" />
-              {remainingMin > 0 ? `~${remainingMin}m left` : "Complete"}
-            </span>
-          </div>
-          {nextTrackLesson ? (
-            <Link
-              href={`/lessons/${nextTrackLesson.slug}`}
-              className="mt-3 inline-flex w-full items-center justify-between rounded-xl border border-subtle bg-surface px-3 py-2 text-xs font-medium text-strong transition hover:border-strong"
-            >
-              <span className="truncate">
-                Next: #{String(nextTrackLesson.order).padStart(2, "0")}{" "}
-                {nextTrackLesson.title}
-              </span>
-              <ArrowRight className="ml-2 h-3.5 w-3.5 shrink-0" />
-            </Link>
-          ) : null}
-        </div>
-      </div>
-
-      <div className="mt-6">
-        <Disclaimer compact />
-      </div>
-
-      {/* Filter Bar */}
-      <div className="mt-8 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-1 rounded-xl border border-subtle bg-surface p-1">
-          {(
-            [
-              { id: "all", label: `All (${lessons.length})` },
-              { id: "unread", label: "Remaining" },
-              { id: "completed", label: "Completed" },
-              { id: "bookmarked", label: "Bookmarked" },
-            ] as const
-          ).map((tab) => (
-            <button
-              key={tab.id}
-              type="button"
-              onClick={() => setFilter(tab.id)}
-              className={`inline-flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-medium transition ${
-                filter === tab.id
-                  ? "bg-surface-hover text-strong"
-                  : "text-muted hover:text-strong"
-              }`}
-            >
-              {tab.id === "completed" ? (
-                <CheckCircle2 className="h-3 w-3" />
-              ) : tab.id === "bookmarked" ? (
-                <Bookmark className="h-3 w-3" />
+            <div className="studio-card w-full rounded-2xl p-5 lg:w-80">
+              <div className="flex items-center justify-between text-xs">
+                <span className="font-semibold text-strong">Track Mastery</span>
+                <span className="font-mono font-bold text-strong">
+                  {trackStats.completed}/{trackStats.total} ({trackStats.percent}
+                  %)
+                </span>
+              </div>
+              <div className="mt-3 h-2 overflow-hidden rounded-full bg-surface-hover">
+                <div
+                  className={`h-full rounded-full transition-all duration-500 ${accentBar}`}
+                  style={{ width: `${trackStats.percent}%` }}
+                />
+              </div>
+              <div className="mt-3 flex items-center justify-between text-[11px] text-muted">
+                <span className="inline-flex items-center gap-1">
+                  <Sparkles className="h-3 w-3 accent-gold-text" />
+                  {trackStats.mastered} mastered
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <Clock className="h-3 w-3" />
+                  {remainingMin > 0 ? `~${remainingMin}m left` : "Complete"}
+                </span>
+              </div>
+              {nextTrackLesson ? (
+                <Link
+                  href={`/lessons/${nextTrackLesson.slug}`}
+                  className="mt-4 inline-flex w-full items-center justify-between rounded-xl border border-subtle bg-surface-muted px-3.5 py-2.5 text-xs font-semibold text-strong transition hover:border-strong"
+                >
+                  <span className="truncate">
+                    #{String(nextTrackLesson.order).padStart(2, "0")}{" "}
+                    {nextTrackLesson.title}
+                  </span>
+                  <ArrowRight className="ml-2 h-3.5 w-3.5 shrink-0" />
+                </Link>
               ) : null}
-              {tab.label}
-            </button>
-          ))}
-        </div>
-        <Link
-          href="/#curriculum"
-          className="text-xs text-muted hover:text-strong transition-colors"
-        >
-          View full 3-stage curriculum →
-        </Link>
-      </div>
-
-      <div className="mt-6 grid gap-4 md:grid-cols-2">
-        {filtered.length === 0 ? (
-          <div className="col-span-full rounded-2xl border border-subtle bg-surface p-8 text-center text-sm text-muted">
-            No lessons in this filter yet.
+            </div>
           </div>
-        ) : (
-          filtered.map((lesson) => (
-            <LessonCard key={lesson.slug} lesson={lesson} />
-          ))
-        )}
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center gap-1 rounded-xl border border-subtle bg-surface p-1">
+            {(
+              [
+                { id: "all", label: `All (${lessons.length})` },
+                { id: "unread", label: "Remaining" },
+                { id: "completed", label: "Completed" },
+                { id: "bookmarked", label: "Saved" },
+              ] as const
+            ).map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => setFilter(tab.id)}
+                className={`inline-flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+                  filter === tab.id
+                    ? "bg-surface-hover text-strong"
+                    : "text-muted hover:text-strong"
+                }`}
+              >
+                {tab.id === "completed" ? (
+                  <CheckCircle2 className="h-3 w-3" />
+                ) : tab.id === "bookmarked" ? (
+                  <Bookmark className="h-3 w-3" />
+                ) : null}
+                {tab.label}
+              </button>
+            ))}
+          </div>
+          <Link
+            href="/#curriculum"
+            className="text-xs font-medium text-muted hover:text-strong transition-colors"
+          >
+            Full 4-stage curriculum →
+          </Link>
+        </div>
+
+        <div className="mt-6 grid gap-4 md:grid-cols-2">
+          {filtered.length === 0 ? (
+            <div className="studio-card col-span-full rounded-2xl p-10 text-center text-sm text-muted">
+              No lessons in this filter yet.
+            </div>
+          ) : (
+            filtered.map((lesson) => (
+              <LessonCard key={lesson.slug} lesson={lesson} variant="card" />
+            ))
+          )}
+        </div>
+
+        <div className="mt-12">
+          <Disclaimer compact />
+        </div>
       </div>
     </div>
   );

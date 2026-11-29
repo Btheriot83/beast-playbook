@@ -6,7 +6,13 @@
   "category": "viral",
   "estimatedMinutes": 5,
   "difficulty": "Foundational",
-  "tags": ["CTR", "AVD", "AVP", "Retention", "Metrics"],
+  "tags": [
+    "CTR",
+    "AVD",
+    "AVP",
+    "Retention",
+    "Metrics"
+  ],
   "claim": "Every production decision should serve click-through rate, average view duration, and average view percentage—the three YouTube metrics that decide whether a video travels.",
   "whyItWorks": "In the internal production handbook attributed to Jimmy Donaldson, years of studying YouTube boil down to CTR (how often people click the package), AVD (how long they stay), and AVP (what share of the video they watch). Packaging drives discovery; retention graphs decide whether the algorithm keeps pushing. Shared metric language keeps creative, production, and editing optimizing the same outcome instead of Hollywood production values.",
   "howToApply": [

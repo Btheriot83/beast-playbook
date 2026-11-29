@@ -1,0 +1,87 @@
+{
+  "slug": "cialdini-liking-unity-reciprocation",
+  "order": 7,
+  "stage": "packaging",
+  "title": "Liking, Unity & Reciprocation: turning clicks into a loyal tribe",
+  "category": "viral",
+  "estimatedMinutes": 6,
+  "difficulty": "Tactical",
+  "tags": [
+    "Cialdini",
+    "Unity",
+    "Reciprocation",
+    "Liking",
+    "Community",
+    "Branding"
+  ],
+  "claim": "Cialdini's 7th principle—Unity (shared identity)—paired with Liking and Reciprocation explains why audiences return, share Facebook posts organically, and buy creator products.",
+  "whyItWorks": "In Influence, New and Expanded (2021), Dr. Robert Cialdini added a seventh principle alongside Liking and Reciprocation: Unity—the sense of shared identity ('we' instead of 'you and me'). Liking grows through familiarity, warmth, and similarity (the psychology behind face-as-brand thumbnails). Reciprocation works when you give massive, genuinely useful or entertaining value first with zero strings attached—making viewers naturally want to subscribe, share, or support your brand. Unity goes deepest: when a channel or Facebook Public Page reflects shared values, insider language, or a shared mission ('co-creating together'), audiences share your content as an expression of who they are.",
+  "howToApply": [
+    "Lead with Reciprocation on every upload: over-deliver genuine entertainment, clarity, or real utility before ever asking for a follow, share, or sale.",
+    "Build Liking through consistent on-camera presence, honest warmth, and acknowledging real audience feedback—don't hide behind sterile, faceless templates.",
+    "Activate Cialdini's Unity principle by inviting viewers into shared 'we' moments: let your community vote on the next build/experiment, share honest behind-the-scenes struggles, and reflect shared group identity.",
+    "On Facebook Public Pages, design shareable original images around shared identity ('People who actually build X know this exact moment') so followers share to signal belonging—no spammy engagement bait required."
+  ],
+  "commonMistakes": [
+    "Asking viewers to subscribe, share, or buy in the first 10 seconds before delivering a single drop of value (breaking Reciprocation).",
+    "Confusing superficial flattery with Unity—Cialdini stresses that Unity requires authentic shared identity, joint effort, or genuine belonging.",
+    "Running an anonymous, personality-free content mill that gets occasional cold clicks but builds zero Liking or repeat brand equity.",
+    "Talking 'at' viewers from a guru pedestal instead of building alongside them as one of the tribe."
+  ],
+  "breakdown": {
+    "title": "The 7th Principle (Unity) + Reciprocation Across YouTube & Facebook",
+    "context": "Added in the New and Expanded edition of Influence (and highlighted by ASU's W. P. Carey School of Business), Unity moves persuasion from 'I like this creator' to 'This is one of us.' Combined with generous Reciprocation, it powers organic shares and downstream commerce.",
+    "contrast": {
+      "weakLabel": "Transactional / guru posture",
+      "weak": "Open with 'Subscribe right now and buy my link in bio!' while lecturing from a distance with zero shared identity.",
+      "strongLabel": "Reciprocation + Liking + Unity",
+      "strong": "Deliver the full payoff upfront for free (Reciprocation), show up with recognizable human warmth (Liking), and invite viewers to co-shape the next challenge or share an insider visual truth (Unity)."
+    },
+    "takeaway": "Clicks come from curiosity; repeat fans, organic Facebook shares, and profitable products come from Reciprocation, Liking, and Unity."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "In Influence, New and Expanded, how does Cialdini's 7th principle (Unity) go beyond Liking?",
+      "options": [
+        "Unity only applies to paid advertising campaigns",
+        "While Liking is about warmth and similarity, Unity taps into shared identity ('we'—belonging to the same group, mission, or co-created journey)",
+        "Unity means posting identical videos on every platform",
+        "Unity replaces the need for good thumbnails"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unity is about shared identity—when viewers feel 'we are the same tribe / building this together,' loyalty, sharing, and trust multiply."
+    },
+    {
+      "id": "q2",
+      "question": "What is the cleanest way to apply Cialdini's Reciprocation principle to a YouTube video or Facebook Page?",
+      "options": [
+        "Ask for a share and subscribe before showing anything interesting",
+        "Over-deliver genuine entertainment, insight, or value upfront with no strings attached—then make any ask only after the viewer has already benefited",
+        "Hide the payoff behind a paywall",
+        "Offer fake giveaways in the comments"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reciprocation works when the gift comes first, feels meaningful, and is unconditional—creating genuine goodwill rather than resistance."
+    }
+  ],
+  "notesPrompt": "Who is the exact 'we' (shared identity / tribe) your channel or Facebook Page speaks for, and what generous value can you give upfront on your next post before making any ask?",
+  "sources": [
+    {
+      "title": "ASU W. P. Carey School of Business — The Gentle Science of Persuasion, Part Seven: Unity",
+      "url": "https://news.wpcarey.asu.edu/20250422-gentle-science-persuasion-part-seven-unity",
+      "date": "2025-04-22",
+      "note": "Explains Dr. Robert Cialdini's 7th principle (Unity) from Influence, New and Expanded."
+    },
+    {
+      "title": "Influence at Work (Dr. Robert Cialdini) — The 7 Principles of Persuasion",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "date": null
+    },
+    {
+      "title": "Cialdini Institute — Principles of Persuasion",
+      "url": "https://cialdini.com/principles",
+      "date": null
+    }
+  ]
+}

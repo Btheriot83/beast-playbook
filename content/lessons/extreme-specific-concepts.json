@@ -6,7 +6,12 @@
   "category": "viral",
   "estimatedMinutes": 5,
   "difficulty": "Foundational",
-  "tags": ["Ideation", "Concepts", "CTR", "Framing"],
+  "tags": [
+    "Ideation",
+    "Concepts",
+    "CTR",
+    "Framing"
+  ],
   "claim": "Nearly identical effort can produce wildly different CTR when the concept is more extreme and specific—ketchup bathtub beats front yard.",
   "whyItWorks": "The handbook’s classic contrast: “I Spent 50 Hours In My Front Yard” is lame; “I Spent 50 Hours In Ketchup” is hypothetically far more clickable because the visual is novel. Pushing language further (“I Survived…” vs “I Spent…”) adds intrigue. Extreme framing is the CTR strategy that decides which videos get made.",
   "howToApply": [

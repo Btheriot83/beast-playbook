@@ -1,12 +1,17 @@
 {
   "slug": "cloning-and-consultants",
-  "order": 14,
+  "order": 17,
   "stage": "flywheel",
   "title": "Clone decision-makers; treat consultants as cheat codes",
   "category": "money",
   "estimatedMinutes": 5,
   "difficulty": "Operator",
-  "tags": ["Delegation", "Consultants", "Team", "Leverage"],
+  "tags": [
+    "Delegation",
+    "Consultants",
+    "Team",
+    "Leverage"
+  ],
   "claim": "Scale taste by training people who internalize your decisions—and skip years of failure by calling people who already solved the problem.",
   "whyItWorks": "MFM covers “Cloning” (training staff who shadow and absorb decision frameworks) and “Consultants are a cheat code.” The handbook repeats the consultant line: call whoever already made the world’s largest X instead of rediscovering every failure mode. Cloning multiplies judgment inside the company; consultants import external reps overnight.",
   "howToApply": [

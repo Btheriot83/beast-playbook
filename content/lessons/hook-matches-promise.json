@@ -1,12 +1,17 @@
 {
   "slug": "hook-matches-promise",
-  "order": 6,
+  "order": 8,
   "stage": "execution",
   "title": "The hook must match the click promise—fast",
   "category": "viral",
   "estimatedMinutes": 5,
   "difficulty": "Foundational",
-  "tags": ["Hooks", "Retention", "First Minute", "Trust"],
+  "tags": [
+    "Hooks",
+    "Retention",
+    "First Minute",
+    "Trust"
+  ],
   "claim": "The first seconds exist to prove the thumbnail was honest; mismatch equals early exits and broken trust.",
   "whyItWorks": "Appleby stressed trust: if people feel misled, they stop coming back. The thumbnail should align with the intro so expectations are met quickly. The handbook calls the first minute the most important minute. Jimmy’s public advice clips echo the same: title and thumbnail set expectations the opening must satisfy.",
   "howToApply": [

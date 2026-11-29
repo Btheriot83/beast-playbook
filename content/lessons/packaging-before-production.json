@@ -1,12 +1,17 @@
 {
   "slug": "packaging-before-production",
-  "order": 2,
+  "order": 4,
   "stage": "foundation",
   "title": "Lock title and thumbnail before you shoot",
   "category": "viral",
   "estimatedMinutes": 5,
   "difficulty": "Foundational",
-  "tags": ["Packaging", "Thumbnails", "Pre-Production", "Expectations"],
+  "tags": [
+    "Packaging",
+    "Thumbnails",
+    "Pre-Production",
+    "Expectations"
+  ],
   "claim": "Title and thumbnail set viewer expectations; production exists to deliver that promise—so packaging comes before cameras roll.",
   "whyItWorks": "The production handbook argues that title and thumbnail are critical components: they define what the first minute must show. Chucky Appleby (MrBeast thumbnail lead) told YouTube the same—the team designs title and thumbnail even before shooting, and trust collapses if the open does not match the click.",
   "howToApply": [

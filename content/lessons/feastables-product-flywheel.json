@@ -1,12 +1,17 @@
 {
   "slug": "feastables-product-flywheel",
-  "order": 13,
+  "order": 16,
   "stage": "flywheel",
   "title": "Owned CPG as the product flywheel on top of attention",
   "category": "money",
   "estimatedMinutes": 6,
   "difficulty": "Operator",
-  "tags": ["CPG", "Feastables", "Distribution", "Product"],
+  "tags": [
+    "CPG",
+    "Feastables",
+    "Distribution",
+    "Product"
+  ],
   "claim": "Feastables shows how a creator can turn audience trust into a consumer brand that can out-earn the media division—when the product is real and distribution scales.",
   "whyItWorks": "Credible 2025 reporting on investor documents said Feastables generated roughly $250–251M in sales and more than $20M profit in the prior year, while the media/content side posted similar sales but large losses. Jimmy’s MFM interview also covers Feastables as a major focus. Attention → trusted brand → shelf distribution → cash beyond ad RPM. Numbers come from reporting on private documents—treat as reported estimates, not audited public filings.",
   "howToApply": [

@@ -1,12 +1,17 @@
 {
   "slug": "viewstats-data-business",
-  "order": 15,
+  "order": 18,
   "stage": "flywheel",
   "title": "Sell the data layer when you’ve earned the reps (Viewstats)",
   "category": "money",
   "estimatedMinutes": 5,
   "difficulty": "Operator",
-  "tags": ["Software", "Data", "Viewstats", "Productization"],
+  "tags": [
+    "Software",
+    "Data",
+    "Viewstats",
+    "Productization"
+  ],
   "claim": "A creator who obsesses over packaging and retention data can productize that know-how as software—Viewstats is the documented example.",
   "whyItWorks": "TechCrunch and Tubefilter reported Viewstats as a YouTube analytics platform co-founded by MrBeast (Jimmy Donaldson) and Chucky Appleby. Forbes coverage of Appleby’s VidSummit 2024 talk ties the same data culture to how the channel operates. Third monetization path beyond ads and CPG: tools for other creators. Only pursue if you have genuine proprietary workflow advantage.",
   "howToApply": [

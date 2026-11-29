@@ -1,12 +1,17 @@
 {
   "slug": "content-as-cac",
-  "order": 12,
+  "order": 15,
   "stage": "flywheel",
   "title": "Content is customer acquisition for everything else",
   "category": "money",
   "estimatedMinutes": 5,
   "difficulty": "Operator",
-  "tags": ["CAC", "Unit Economics", "Commerce", "Accounting"],
+  "tags": [
+    "CAC",
+    "Unit Economics",
+    "Commerce",
+    "Accounting"
+  ],
   "claim": "At Beast Industries scale, media is a marketing investment for commerce—not a standalone profit center that must win on RPM alone.",
   "whyItWorks": "Reporting on Beast Industries’ investor materials (Bloomberg, The Verge, Fortune) describes Content and Commerce each around ~$250M revenue in 2024, with Content losing money largely due to production costs while Feastables was profitable. Fortune quotes leadership framing content and media as “a marketing investment in everything else we do.” Pay for attention with videos; monetize with products that scale beyond YouTube ad RPM.",
   "howToApply": [

@@ -18,26 +18,23 @@ import { CONTENT_PLATFORMS, ITERATION_LEVERS } from "@/lib/curriculum";
 import { useProgress } from "@/lib/progress";
 
 function platformBadgeColor(platform?: ContentPlatform) {
-  if (platform === "Facebook Reels / Video")
-    return "bg-blue-500/15 text-sky-300";
-  if (platform === "Facebook Page Image / Post")
-    return "bg-indigo-500/15 text-sky-300";
-  if (platform === "Cross-Posted (YT + FB)")
-    return "bg-emerald-500/15 text-emerald-300";
-  return "bg-violet-500/15 text-violet-300";
+  if (platform === "Facebook Reels / Video") return "accent-fb-bg border";
+  if (platform === "Facebook Page Image / Post") return "accent-fb-bg border";
+  if (platform === "Cross-Posted (YT + FB)") return "accent-money-bg border";
+  return "accent-viral-bg border";
 }
 
 function cellColor(entry?: IterationEntry) {
   if (!entry)
     return "border-subtle bg-surface-muted text-faint hover:border-strong";
   if (entry.platform === "Cross-Posted (YT + FB)")
-    return "border-emerald-500/50 bg-emerald-500/20 text-emerald-300";
+    return "border-emerald-500/55 bg-emerald-500/20 text-emerald-300";
   if (
     entry.platform === "Facebook Reels / Video" ||
     entry.platform === "Facebook Page Image / Post"
   )
-    return "border-blue-500/50 bg-blue-500/20 text-sky-300";
-  return "border-violet-500/50 bg-violet-500/20 text-violet-300";
+    return "border-blue-500/55 bg-blue-500/20 text-sky-300";
+  return "border-[#ff4d3d]/55 bg-[#ff4d3d]/20 accent-viral-text";
 }
 
 export function RuleOf100Log() {
@@ -237,7 +234,7 @@ export function RuleOf100Log() {
         {/* Legend */}
         <div className="mt-4 flex flex-wrap items-center gap-4 text-[11px] text-faint">
           <span className="inline-flex items-center gap-1.5">
-            <span className="h-2.5 w-2.5 rounded-sm border border-violet-500/50 bg-violet-500/25" />
+            <span className="h-2.5 w-2.5 rounded-sm border border-[#ff4d3d]/60 bg-[#ff4d3d]/25" />
             YouTube
           </span>
           <span className="inline-flex items-center gap-1.5">
@@ -474,7 +471,7 @@ export function RuleOf100Log() {
                   </div>
                   <div className="h-1.5 overflow-hidden rounded-full bg-surface-muted">
                     <div
-                      className="h-full rounded-full bg-violet-500"
+                      className="h-full rounded-full bg-[#ff4d3d]"
                       style={{
                         width: `${Math.round((count / entries.length) * 100)}%`,
                       }}

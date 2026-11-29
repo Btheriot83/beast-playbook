@@ -167,7 +167,7 @@ function CommandPaletteDialog({ onClose }: { onClose: () => void }) {
                         }}
                         className={`flex w-full items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-left transition ${
                           isSelected
-                            ? "bg-violet-500/15 text-strong"
+                            ? "bg-[#ff4d3d]/15 text-strong"
                             : "text-body hover:bg-surface-hover"
                         }`}
                       >
@@ -203,7 +203,7 @@ function CommandPaletteDialog({ onClose }: { onClose: () => void }) {
                       }}
                       className={`flex w-full items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-left transition ${
                         isSelected
-                          ? "bg-violet-500/15 text-strong"
+                          ? "bg-[#ff4d3d]/15 text-strong"
                           : "text-body hover:bg-surface-hover"
                       }`}
                     >

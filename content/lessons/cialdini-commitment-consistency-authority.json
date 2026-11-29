@@ -1,0 +1,80 @@
+{
+  "slug": "cialdini-commitment-consistency-authority",
+  "order": 9,
+  "stage": "execution",
+  "title": "Commitment, Consistency & Authority: holding retention and trust",
+  "category": "viral",
+  "estimatedMinutes": 6,
+  "difficulty": "Tactical",
+  "tags": [
+    "Cialdini",
+    "Commitment",
+    "Authority",
+    "Retention",
+    "Credibility"
+  ],
+  "claim": "Small early micro-commitments keep viewers watching through the retention graph (Commitment & Consistency), while showing real proof and admitting honest drawbacks builds unshakable Authority.",
+  "whyItWorks": "Cialdini's Commitment & Consistency research shows that once people take a small voluntary step—making a prediction, rooting for a contestant, or investing 15 seconds in a clear question—they feel an internal pull to stay consistent and see the outcome through. That is the psychological engine behind AVD and AVP. Meanwhile, Cialdini's Authority research reveals a counterintuitive credibility lever: acknowledging a real limitation, mistake, or drawback BEFORE presenting your strongest point makes audiences perceive you as dramatically more trustworthy and authoritative than hype-filled gurus.",
+  "howToApply": [
+    "Trigger an early micro-commitment in the first 15 seconds: invite the viewer to pick a side, guess the outcome, or root for a clear goal so their brain stays invested through the payoff.",
+    "Use honest Authority signals instead of bragging: show real primary receipts, screen-recorded numbers, real process footage, or bring in true domain experts ('consultants as cheat codes').",
+    "Apply Cialdini's 'admit a small flaw early' tactic: openly state what went wrong, what failed on Attempt 1, or the honest tradeoff of your recommendation—viewers instantly lower their skepticism.",
+    "In multi-part series or Rule of 100 journeys, remind returning viewers of the shared milestone so past viewing commitment pulls them into the next episode."
+  ],
+  "commonMistakes": [
+    "Giving away the whole conclusion flatly with no open question—leaving viewers with zero psychological commitment to stay past minute 1.",
+    "Acting infallible and hiding every mistake or caveat, which triggers modern viewers' 'fake guru' alarm and wrecks perceived Authority.",
+    "Opening too many disconnected curiosity loops that never pay off—turning Commitment into frustration and breaking future trust.",
+    "Claiming authority with vague buzzwords instead of concrete on-screen evidence or cited experts."
+  ],
+  "breakdown": {
+    "title": "Micro-Commitments for AVD + Honest Caveats for Credibility",
+    "context": "In Influence, New and Expanded, Cialdini highlights both how tiny voluntary commitments drive follow-through and how mentioning a real drawback upfront establishes immediate, disarming Authority.",
+    "contrast": {
+      "weakLabel": "Hype guru + zero viewer stake",
+      "weak": "“Watch me effortlessly crush this challenge—it always works 100% of the time!” (Triggers skepticism, gives viewer no active prediction or stake.)",
+      "strongLabel": "Micro-commitment + candid Authority",
+      "strong": "“Here's the exact setup—bet right now whether Option A or B survives. Full honesty: my first test completely failed because of X, so here's what I changed.”"
+    },
+    "takeaway": "Get the viewer's mind to pick a side early (Commitment) and earn their trust by showing real receipts and honest flaws (Authority)."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How does Cialdini's Commitment & Consistency principle directly improve Average View Duration (AVD)?",
+      "options": [
+        "By locking the browser tab so viewers cannot leave",
+        "When viewers make a tiny mental commitment early (picking a side, predicting an outcome, rooting for a clear goal), they naturally want to stay through the resolution",
+        "By making videos 60 minutes long",
+        "By repeating the title ten times"
+      ],
+      "correctIndex": 1,
+      "explanation": "Once a viewer mentally invests in a prediction or side within the first 15 seconds, consistency bias pulls them through the middle of the video to see if they were right."
+    },
+    {
+      "id": "q2",
+      "question": "According to Cialdini's research on Authority and trustworthiness, what happens when a creator candidly admits a real flaw or failed attempt before presenting their strongest proof?",
+      "options": [
+        "Viewers immediately unsubscribe",
+        "Perceived honesty and Authority increase sharply because audiences see you as objective rather than pushing hype",
+        "YouTube reduces impressions automatically",
+        "It only works in academic papers, not creator videos"
+      ],
+      "correctIndex": 1,
+      "explanation": "Candidly acknowledging a real drawback disarms skepticism and makes your subsequent evidence far more persuasive."
+    }
+  ],
+  "notesPrompt": "Write one micro-commitment question you can put in the first 15 seconds of your next video (getting viewers to predict or pick a side) AND one honest flaw/behind-the-scenes failure you can share to build real Authority.",
+  "sources": [
+    {
+      "title": "Influence at Work (Dr. Robert Cialdini) — The 7 Principles of Persuasion",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "date": null
+    },
+    {
+      "title": "Cialdini Institute — Principles of Persuasion (Influence, New and Expanded)",
+      "url": "https://cialdini.com/principles",
+      "date": null
+    }
+  ]
+}

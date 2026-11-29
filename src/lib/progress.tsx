@@ -198,6 +198,7 @@ export function computePlaybookStats(
 
   const byStage: PlaybookStats["byStage"] = {
     foundation: { total: 0, completed: 0, mastered: 0, percent: 0 },
+    packaging: { total: 0, completed: 0, mastered: 0, percent: 0 },
     execution: { total: 0, completed: 0, mastered: 0, percent: 0 },
     flywheel: { total: 0, completed: 0, mastered: 0, percent: 0 },
     facebook: { total: 0, completed: 0, mastered: 0, percent: 0 },
@@ -251,7 +252,13 @@ export function computePlaybookStats(
       bucket.total > 0 ? Math.round((bucket.completed / bucket.total) * 100) : 0;
   }
 
-  for (const st of ["foundation", "execution", "flywheel", "facebook"] as const) {
+  for (const st of [
+    "foundation",
+    "packaging",
+    "execution",
+    "flywheel",
+    "facebook",
+  ] as const) {
     const bucket = byStage[st];
     bucket.percent =
       bucket.total > 0 ? Math.round((bucket.completed / bucket.total) * 100) : 0;

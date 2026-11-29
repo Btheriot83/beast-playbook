@@ -1,12 +1,17 @@
 {
   "slug": "face-branding-thumbnails",
-  "order": 5,
-  "stage": "foundation",
+  "order": 6,
+  "stage": "packaging",
   "title": "Face-as-brand in thumbnails compounds trust",
   "category": "viral",
   "estimatedMinutes": 4,
   "difficulty": "Tactical",
-  "tags": ["Branding", "Thumbnails", "Trust", "Recognition"],
+  "tags": [
+    "Branding",
+    "Thumbnails",
+    "Trust",
+    "Recognition"
+  ],
   "claim": "Once you have earned trust, putting a consistent face (or brand mark) in every thumbnail turns past delivery into future CTR.",
   "whyItWorks": "Appleby said that in 2019 the team put Jimmy’s face in every thumbnail to brand videos around him: if the last video delivered, the next face-in-frame becomes a trust shortcut in the feed. Consistency of face, color, and formatting helps recognition at thumbnail size.",
   "howToApply": [

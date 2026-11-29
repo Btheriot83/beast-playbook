@@ -1,12 +1,18 @@
 {
   "slug": "facebook-public-pages-monetization",
-  "order": 18,
+  "order": 21,
   "stage": "facebook",
   "title": "Facebook Public Pages & unified Content Monetization (2024–2026)",
   "category": "money",
   "estimatedMinutes": 6,
   "difficulty": "Operator",
-  "tags": ["Facebook Pages", "Monetization", "Content Monetization", "Multi-Format", "2024-2026"],
+  "tags": [
+    "Facebook Pages",
+    "Monetization",
+    "Content Monetization",
+    "Multi-Format",
+    "2024-2026"
+  ],
   "claim": "In 2024–2026, a clean, original Facebook Public Page lets one creative engine monetize across four formats—Reels, longer videos, photos, and text—inside Meta's unified Content Monetization program.",
   "whyItWorks": "In October 2024 (rolling out broadly through 2025–2026), Meta merged its legacy In-Stream Ads, Ads on Reels, and Performance Bonus into one program: Facebook Content Monetization. Instead of chasing separate eligibility hurdles for each format, invited Pages and Professional Mode profiles earn from one performance-based dashboard across video, Reels, photos, and text. Combined with the Beast Playbook's multi-layer stack, a Public Page turns every major video shoot into a full week of monetizable native assets—provided you stay strictly compliant with Meta's Partner & Content Monetization Policies.",
   "howToApply": [

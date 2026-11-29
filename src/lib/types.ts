@@ -1,6 +1,11 @@
 export type LessonCategory = "viral" | "money";
 
-export type LessonStageId = "foundation" | "execution" | "flywheel" | "facebook";
+export type LessonStageId =
+  | "foundation"
+  | "packaging"
+  | "execution"
+  | "flywheel"
+  | "facebook";
 
 export type LessonDifficulty = "Foundational" | "Tactical" | "Operator";
 

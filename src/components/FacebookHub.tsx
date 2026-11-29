@@ -9,8 +9,11 @@ import {
   FlaskConical,
   Image as ImageIcon,
   Layers,
+  MessageSquare,
+  Share2,
   ShieldCheck,
   Sparkles,
+  ThumbsUp,
   Video,
   XCircle,
 } from "lucide-react";
@@ -19,58 +22,49 @@ import { useProgress } from "@/lib/progress";
 import { LessonCard } from "./LessonCard";
 import { Disclaimer } from "./Disclaimer";
 
-const CROSSOVER_ROWS = [
+const CROSSOVER_CARDS = [
   {
-    dimension: "Core Viral Physics",
-    youtube: "Specific visual premise, instant curiosity, honest payoff, tight pacing.",
-    facebook: "Exact same physics—great YouTube concepts cut into high-performing Reels and native videos.",
+    lever: "Core Viral Physics",
+    badge: "Same Core",
     same: true,
+    yt: "Specific extreme premise, Cialdini Contrast + Scarcity, honest payoff.",
+    fb: "Exact same physics — strong YouTube concepts cut directly into Reels & native Page posts.",
   },
   {
-    dimension: "Opening Hook",
-    youtube: "First 5–15 seconds must visually & verbally confirm the title/thumbnail click.",
-    facebook: "First 2–3 seconds must read clearly with sound OFF (silent Feed autoplay + crisp captions).",
+    lever: "Opening Hook",
+    badge: "Adapt Format",
     same: false,
+    yt: "First 5–15 seconds visually & verbally confirm the title/thumbnail click.",
+    fb: "First 2–3 seconds must land with SOUND OFF (silent autoplay + bold on-screen text).",
   },
   {
-    dimension: "Packaging / Visual Stop",
-    youtube: "Title + 16:9 Thumbnail read in <1 second at mobile feed size.",
-    facebook: "Opening Reel frame + standalone 4:5 / 1:1 original Page images read in <1 second.",
+    lever: "Packaging / Scroll Stop",
+    badge: "Same Core",
     same: true,
+    yt: "16:9 Thumbnail + Title parsed in <1 second at mobile feed size.",
+    fb: "Opening 9:16 Reel frame + standalone 4:5 original Page photos parsed in <1 second.",
   },
   {
-    dimension: "Distribution Engine",
-    youtube: "CTR × AVD / AVP drives Home & Suggested expansion.",
-    facebook: "Watch time + shares + genuine comments drive Meta's AI unconnected discovery.",
+    lever: "Distribution Signal",
+    badge: "Adapt Format",
     same: false,
+    yt: "CTR × AVD / AVP drives Home & Suggested expansion.",
+    fb: "Watch time + organic shares + genuine discussion drive Meta AI unconnected reach.",
   },
   {
-    dimension: "Monetization (2024–2026)",
-    youtube: "AdSense RPM + integrated sponsors + owned products.",
-    facebook: "Unified Facebook Content Monetization (Reels, longer video, photos & text) + sponsors + owned offers.",
+    lever: "Monetization (2024–2026)",
+    badge: "Adapt Format",
     same: false,
+    yt: "AdSense RPM + integrated brand deals + owned products.",
+    fb: "Unified Facebook Content Monetization (Reels, longer video, photos & text) + owned offers.",
   },
   {
-    dimension: "Originality & Trust",
-    youtube: "Honest delivery builds returning CTR; misleading clicks kill trust.",
-    facebook: "2025–2026 Meta crackdown strips monetization & reach from unoriginal reposts, watermarks & spam bait.",
+    lever: "Originality & Trust",
+    badge: "Same Core",
     same: true,
+    yt: "Honest delivery builds returning CTR; clickbait taxes every future upload.",
+    fb: "2025–2026 Meta enforcement strips reach & payouts from unoriginal reposts, watermarks & spam.",
   },
-];
-
-const IMAGE_DO_LIST = [
-  "Shoot or design strictly original visuals (4:5 vertical fills mobile Feed; 1:1 square works cleanly too).",
-  "Apply YouTube thumbnail zoom-out discipline: ONE focal subject, high contrast, parsed in under 1 second.",
-  "Use high-share visual frames: before/after transformations, concrete visual proof from your videos, clean original side-by-side contrasts, or crisp 1-glance takeaways.",
-  "Keep captions to 1–2 direct sentences that add context or ask a genuine, specific opinion question.",
-  "Turn every flagship video shoot into 2–4 behind-the-scenes stills or visual comparison posts for your Page.",
-];
-
-const IMAGE_DONT_LIST = [
-  "No explicit engagement bait ('Type YES!', 'Comment AMEN!', 'Like for A, Share for B') — penalized by Meta's spam systems.",
-  "No long, distracting, off-topic captions or stuffing 15+ hashtags (explicitly targeted in Meta's April 2025 spam crackdown).",
-  "No scraped memes, uncredited photography, or low-effort copycat/AI-slop dumps — triggers Page-wide reach and monetization penalties.",
-  "No text walls crammed inside an image graphic that viewers cannot read while scrolling fast on a phone.",
 ];
 
 export function FacebookHub({ lessons }: { lessons: Lesson[] }) {
@@ -80,266 +74,410 @@ export function FacebookHub({ lessons }: { lessons: Lesson[] }) {
     : { total: lessons.length, completed: 0, mastered: 0, percent: 0 };
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-12">
-      {/* Header */}
-      <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-        <div className="max-w-2xl">
-          <div className="inline-flex items-center gap-2 rounded-full border border-blue-500/30 bg-blue-500/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-sky-300">
-            <span>2024–2026 Playbook</span>
-            <span className="opacity-50">·</span>
-            <span>Public Pages</span>
-          </div>
-          <h1 className="mt-3 text-3xl font-semibold tracking-tight text-strong sm:text-4xl">
-            Facebook Public Pages, Reels Crossover &amp; Viral Images
-          </h1>
-          <p className="mt-3 text-sm leading-relaxed text-muted sm:text-base">
-            Short answer: <strong className="text-strong">yes—the core viral craft is the same on YouTube and Facebook.</strong>{" "}
-            Great videos built on MrBeast&apos;s north stars (specific concept,
-            1-second clarity, instant hook, honest payoff) cut directly into
-            high-performing Facebook Reels and original Page image posts under
-            Meta&apos;s unified 2024–2026 Content Monetization program.
-          </p>
-        </div>
+    <div>
+      {/* Studio Hero */}
+      <section className="studio-hero-bg border-b border-subtle">
+        <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+          <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+            <div className="max-w-2xl">
+              <div className="inline-flex items-center gap-2 rounded-full border px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.16em] accent-fb-bg">
+                <span>Module 05 Quick-Reference</span>
+                <span className="opacity-50">·</span>
+                <span>2024–2026</span>
+              </div>
+              <h1 className="font-display mt-4 text-3xl font-extrabold leading-[1.06] tracking-[-0.03em] text-strong sm:text-5xl">
+                Facebook Public Pages, Reels &amp; Viral Images.
+              </h1>
+              <p className="mt-4 text-base leading-relaxed text-muted">
+                <strong className="text-strong">
+                  Yes — the core viral craft is identical on YouTube and
+                  Facebook.
+                </strong>{" "}
+                One original shoot fuels YouTube, watermark-free Facebook Reels,
+                and standalone thumbnail-grade Page images that earn inside
+                Meta&apos;s unified 2024–2026 Content Monetization program.
+              </p>
+            </div>
 
-        {/* Stage 4 Progress Box */}
-        <div className="w-full rounded-2xl border border-blue-500/30 bg-blue-500/[0.06] p-4 lg:w-72">
-          <div className="flex items-center justify-between text-xs">
-            <span className="font-semibold text-strong">
-              Stage 4 completion
-            </span>
-            <span className="font-mono font-semibold text-strong">
-              {fbStats.completed}/{fbStats.total} ({fbStats.percent}%)
-            </span>
-          </div>
-          <div className="mt-2.5 h-2 overflow-hidden rounded-full bg-surface-muted">
-            <div
-              className="h-full rounded-full bg-blue-500 transition-all duration-500"
-              style={{ width: `${fbStats.percent}%` }}
-            />
-          </div>
-          <div className="mt-2.5 flex items-center justify-between text-[11px] text-muted">
-            <span className="inline-flex items-center gap-1">
-              <Sparkles className="h-3 w-3 text-amber-400" />
-              {fbStats.mastered} mastered
-            </span>
-            <span>Meta 2024–2026 rules</span>
+            <div className="studio-card w-full rounded-2xl p-5 lg:w-72">
+              <div className="flex items-center justify-between text-xs">
+                <span className="font-semibold text-strong">
+                  Module 5 Progress
+                </span>
+                <span className="font-mono font-bold text-strong">
+                  {fbStats.completed}/{fbStats.total} ({fbStats.percent}%)
+                </span>
+              </div>
+              <div className="mt-3 h-2 overflow-hidden rounded-full bg-surface-hover">
+                <div
+                  className="h-full rounded-full bg-[#3b82f6] transition-all duration-500"
+                  style={{ width: `${fbStats.percent}%` }}
+                />
+              </div>
+              <div className="mt-3 flex items-center justify-between text-[11px] text-muted">
+                <span className="inline-flex items-center gap-1">
+                  <Sparkles className="h-3 w-3 accent-gold-text" />
+                  {fbStats.mastered} mastered
+                </span>
+                <Link
+                  href="/"
+                  className="font-semibold accent-fb-text hover:underline"
+                >
+                  Part of 1 path →
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
+      </section>
 
-      {/* 1. YouTube <-> Facebook Crossover Matrix */}
-      <section className="mt-10 rounded-2xl border border-subtle bg-surface p-5 sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            <Video className="h-4 w-4 text-sky-400" />
-            <h2 className="text-base font-semibold text-strong">
-              YouTube ↔ Facebook Crossover Matrix (2024–2026)
-            </h2>
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        {/* 1. Visual Viral Facebook Page Image Blueprint (Mock Feed Comparison) */}
+        <section>
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="font-mono text-[11px] font-bold uppercase tracking-[0.18em] accent-fb-text">
+                Visual Blueprint · 2024–2026 Feed Physics
+              </p>
+              <h2 className="font-display mt-1 text-2xl font-extrabold tracking-tight text-strong sm:text-3xl">
+                Anatomy of a Viral Facebook Page Image
+              </h2>
+              <p className="mt-1.5 max-w-2xl text-sm text-muted">
+                Original photos &amp; text posts earn directly under Meta&apos;s
+                unified Content Monetization. Apply MrBeast thumbnail contrast +
+                Cialdini&apos;s Unity/Social Proof — without tripping Meta&apos;s
+                2025–2026 spam &amp; unoriginality filters.
+              </p>
+            </div>
           </div>
-          <span className="text-xs text-faint">
-            What stays identical vs. what adapts natively
-          </span>
-        </div>
 
-        <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[600px] border-collapse text-left text-xs">
-            <thead>
-              <tr className="border-b border-subtle text-[11px] uppercase tracking-wider text-faint">
-                <th className="py-2.5 pr-4 font-semibold">Lever</th>
-                <th className="py-2.5 pr-4 font-semibold text-violet-300">
-                  YouTube Playbook
-                </th>
-                <th className="py-2.5 pr-4 font-semibold text-sky-300">
-                  Facebook Public Page (2024–2026)
-                </th>
-                <th className="py-2.5 font-semibold">Overlap</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-subtle">
-              {CROSSOVER_ROWS.map((row) => (
-                <tr key={row.dimension}>
-                  <td className="py-3 pr-4 font-semibold text-strong align-top">
-                    {row.dimension}
-                  </td>
-                  <td className="py-3 pr-4 leading-relaxed text-muted align-top">
-                    {row.youtube}
-                  </td>
-                  <td className="py-3 pr-4 leading-relaxed text-body align-top">
-                    {row.facebook}
-                  </td>
-                  <td className="py-3 align-top">
-                    <span
-                      className={`inline-flex rounded-full px-2 py-0.5 text-[10px] font-semibold ${
-                        row.same
-                          ? "bg-emerald-500/15 text-emerald-300"
-                          : "bg-amber-500/15 text-amber-300"
-                      }`}
-                    >
-                      {row.same ? "Same core" : "Adapt format"}
+          <div className="mt-6 grid gap-6 lg:grid-cols-2">
+            {/* GOOD: 2024-2026 Original Viral Page Post Mockup */}
+            <div className="studio-card overflow-hidden rounded-2xl !border-emerald-500/35">
+              <div className="flex items-center justify-between border-b border-subtle bg-emerald-500/[0.06] px-5 py-3">
+                <span className="inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-wider accent-money-text">
+                  <CheckCircle2 className="h-4 w-4" />
+                  What Travels &amp; Monetizes (2024–2026)
+                </span>
+                <span className="font-mono text-[10px] text-faint">
+                  4:5 Original Photo
+                </span>
+              </div>
+
+              <div className="p-5">
+                {/* Mock Facebook Page Post Header */}
+                <div className="rounded-xl border border-subtle bg-surface-muted/60 p-4">
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#3b82f6] font-display text-xs font-bold text-white">
+                      YT
                     </span>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
+                    <div>
+                      <p className="text-xs font-bold text-strong">
+                        Your Public Page
+                      </p>
+                      <p className="font-mono text-[10px] text-faint">
+                        Original · 1–2 line non-bait caption
+                      </p>
+                    </div>
+                  </div>
 
-      {/* 2. Viral Facebook Images Playbook (2024-2026) */}
-      <section className="mt-8 rounded-2xl border border-subtle bg-surface p-5 sm:p-6">
-        <div className="flex items-center gap-2">
-          <ImageIcon className="h-4 w-4 text-violet-400" />
-          <h2 className="text-base font-semibold text-strong">
-            Posting Viral Facebook Page Images (2024–2026)
-          </h2>
-        </div>
-        <p className="mt-2 text-sm leading-relaxed text-muted">
-          Because Meta&apos;s unified{" "}
-          <strong className="text-strong">Facebook Content Monetization</strong>{" "}
-          program pays across <strong className="text-strong">photos and text posts</strong>{" "}
-          alongside Reels and longer videos, original images are one of the
-          highest-leverage daily formats for Public Pages. Think of every Page
-          image as a standalone YouTube thumbnail whose payoff lands instantly in
-          the Feed—driving natural shares and genuine discussion.
-        </p>
+                  <p className="mt-3 text-xs leading-relaxed text-body">
+                    Same camera, same room — the only difference is 100
+                    deliberate uploads. Which detail stands out first?
+                  </p>
 
-        <div className="mt-5 grid gap-4 md:grid-cols-2">
-          <div className="rounded-xl border border-emerald-500/25 bg-emerald-500/[0.05] p-4">
-            <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-emerald-300">
-              <CheckCircle2 className="h-4 w-4" />
-              What Travels in 2024–2026
+                  {/* Visual Split Contrast Frame */}
+                  <div className="mt-3 grid grid-cols-2 gap-1.5 overflow-hidden rounded-lg border border-subtle">
+                    <div className="flex aspect-[4/4] flex-col justify-between bg-zinc-900 p-3 text-left">
+                      <span className="inline-block w-fit rounded bg-white/10 px-1.5 py-0.5 font-mono text-[9px] font-bold uppercase text-zinc-300">
+                        Day 1
+                      </span>
+                      <div>
+                        <p className="font-display text-sm font-bold text-zinc-400">
+                          Flat, cluttered frame
+                        </p>
+                        <p className="mt-0.5 text-[10px] text-zinc-500">
+                          Low contrast baseline
+                        </p>
+                      </div>
+                    </div>
+                    <div className="flex aspect-[4/4] flex-col justify-between bg-gradient-to-br from-[#ff4d3d]/25 via-zinc-900 to-[#10b981]/25 p-3 text-left">
+                      <span className="inline-block w-fit rounded bg-[#10b981] px-1.5 py-0.5 font-mono text-[9px] font-bold uppercase text-zinc-950">
+                        Day 100
+                      </span>
+                      <div>
+                        <p className="font-display text-sm font-bold text-white">
+                          1-second clear subject
+                        </p>
+                        <p className="mt-0.5 text-[10px] text-emerald-300">
+                          Instant perceptual contrast
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="mt-3 flex items-center justify-between border-t border-subtle pt-2.5 text-[11px] text-faint">
+                    <span className="inline-flex items-center gap-1">
+                      <ThumbsUp className="h-3 w-3" /> Natural reactions
+                    </span>
+                    <span className="inline-flex items-center gap-1">
+                      <MessageSquare className="h-3 w-3" /> Real debate
+                    </span>
+                    <span className="inline-flex items-center gap-1 accent-money-text font-semibold">
+                      <Share2 className="h-3 w-3" /> High share rate
+                    </span>
+                  </div>
+                </div>
+
+                <ul className="mt-4 space-y-2 text-xs leading-relaxed text-muted">
+                  <li>
+                    <strong className="text-strong">
+                      Cialdini Perceptual Contrast:
+                    </strong>{" "}
+                    Before/after or side-by-side proof stops mobile thumbs in
+                    under 1 second.
+                  </li>
+                  <li>
+                    <strong className="text-strong">
+                      Cialdini Unity trigger:
+                    </strong>{" "}
+                    Followers share posts that express their own identity or
+                    taste — zero begging required.
+                  </li>
+                  <li>
+                    <strong className="text-strong">100% Original:</strong>{" "}
+                    Your own set stills, original photos, or custom graphics
+                    stay eligible for payouts.
+                  </li>
+                </ul>
+              </div>
             </div>
-            <ul className="mt-3 space-y-2.5">
-              {IMAGE_DO_LIST.map((item) => (
-                <li
-                  key={item}
-                  className="flex items-start gap-2 text-xs leading-relaxed text-body"
-                >
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" />
-                  <span>{item}</span>
-                </li>
-              ))}
+
+            {/* BAD: Penalized 2025-2026 Spam / Unoriginal Post */}
+            <div className="studio-card overflow-hidden rounded-2xl !border-rose-500/35">
+              <div className="flex items-center justify-between border-b border-subtle bg-rose-500/[0.06] px-5 py-3">
+                <span className="inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-wider text-rose-300">
+                  <XCircle className="h-4 w-4" />
+                  Penalized Under Meta 2025–2026 Rules
+                </span>
+                <span className="font-mono text-[10px] text-faint">
+                  Reach Demoted
+                </span>
+              </div>
+
+              <div className="p-5">
+                <div className="rounded-xl border border-rose-500/20 bg-surface-muted/40 p-4 opacity-85">
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-surface-hover font-mono text-xs font-bold text-faint">
+                      ??
+                    </span>
+                    <div>
+                      <p className="text-xs font-bold text-muted">
+                        Repost Aggregator Page
+                      </p>
+                      <p className="font-mono text-[10px] text-rose-300">
+                        Flagged: Unoriginal / Spammy caption
+                      </p>
+                    </div>
+                  </div>
+
+                  <p className="mt-3 text-xs leading-relaxed text-faint">
+                    COMMENT &ldquo;YES&rdquo; IF YOU AGREE!! 🔥🔥🔥 Here is a
+                    12-paragraph completely unrelated story to trick dwell time…
+                    #viral #fyp #reels #trending #explore #motivation #money
+                    #success #facebook
+                  </p>
+
+                  <div className="mt-3 flex aspect-[16/9] items-center justify-center rounded-lg border border-dashed border-rose-500/30 bg-rose-500/[0.04] p-4 text-center">
+                    <div>
+                      <ImageIcon className="mx-auto h-6 w-6 text-rose-400/70" />
+                      <p className="mt-2 font-mono text-[11px] text-rose-300">
+                        Scraped meme / watermarked rip / low-effort AI slop
+                      </p>
+                      <p className="mt-1 text-[10px] text-faint">
+                        Triggers Page-wide distribution cut &amp; monetization
+                        loss
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <ul className="mt-4 space-y-2 text-xs leading-relaxed text-muted">
+                  <li>
+                    <strong className="text-rose-300">
+                      April 2025 Spam Crackdown:
+                    </strong>{" "}
+                    Meta explicitly penalizes distracting/irrelevant long
+                    captions and hashtag stuffing.
+                  </li>
+                  <li>
+                    <strong className="text-rose-300">
+                      July 2025 Unoriginality Sweep:
+                    </strong>{" "}
+                    Repeated reposts without meaningful original value strip
+                    monetization &amp; throttle the whole Page.
+                  </li>
+                  <li>
+                    <strong className="text-rose-300">Engagement Bait:</strong>{" "}
+                    Explicit &ldquo;Comment YES / Share for B&rdquo; prompts
+                    suppress organic unconnected discovery.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 2. YouTube <-> Facebook Crossover Grid */}
+        <section className="mt-14">
+          <div className="flex items-center gap-2">
+            <Video className="h-4 w-4 accent-fb-text" />
+            <h2 className="font-display text-2xl font-extrabold tracking-tight text-strong">
+              YouTube ↔ Facebook Crossover Matrix
+            </h2>
+          </div>
+
+          <div className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {CROSSOVER_CARDS.map((card) => (
+              <div key={card.lever} className="studio-card rounded-2xl p-5">
+                <div className="flex items-center justify-between gap-2">
+                  <h3 className="font-display text-base font-bold text-strong">
+                    {card.lever}
+                  </h3>
+                  <span
+                    className={`rounded-full border px-2 py-0.5 font-mono text-[10px] font-bold ${
+                      card.same ? "accent-money-bg" : "accent-gold-bg"
+                    }`}
+                  >
+                    {card.badge}
+                  </span>
+                </div>
+                <div className="mt-3.5 space-y-2.5 text-xs leading-relaxed">
+                  <div>
+                    <p className="font-mono text-[10px] font-bold uppercase tracking-wider accent-viral-text">
+                      YouTube
+                    </p>
+                    <p className="mt-0.5 text-muted">{card.yt}</p>
+                  </div>
+                  <div className="border-t border-subtle pt-2.5">
+                    <p className="font-mono text-[10px] font-bold uppercase tracking-wider accent-fb-text">
+                      Facebook (2024–2026)
+                    </p>
+                    <p className="mt-0.5 text-body">{card.fb}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* 3. 1-Shoot -> 4 Formats + Compliance Hygiene */}
+        <section className="mt-10 grid gap-5 md:grid-cols-2">
+          <div className="studio-card rounded-2xl p-6">
+            <div className="flex items-center gap-2">
+              <Layers className="h-4 w-4 accent-money-text" />
+              <h3 className="font-display text-lg font-bold text-strong">
+                1-Shoot → 4-Format Weekly Cadence
+              </h3>
+            </div>
+            <ol className="mt-4 space-y-2.5 text-xs leading-relaxed text-body">
+              <li>
+                <strong className="text-strong">
+                  1. Flagship Video (YT + FB):
+                </strong>{" "}
+                Lock extreme premise, title, and thumbnail before filming.
+              </li>
+              <li>
+                <strong className="text-strong">
+                  2. 2–3 Native Reels (9:16):
+                </strong>{" "}
+                Watermark-free vertical cuts with sound-off readable opening
+                captions.
+              </li>
+              <li>
+                <strong className="text-strong">
+                  3. 3–5 Original Page Images:
+                </strong>{" "}
+                Before/after frames, set stills, or crisp visual takeaways (4:5
+                or 1:1).
+              </li>
+              <li>
+                <strong className="text-strong">
+                  4. Short Text Follow-Ups:
+                </strong>{" "}
+                Candid behind-the-scenes lessons or real questions (zero spam
+                bait).
+              </li>
+            </ol>
+          </div>
+
+          <div className="studio-card rounded-2xl p-6">
+            <div className="flex items-center gap-2">
+              <ShieldCheck className="h-4 w-4 accent-gold-text" />
+              <h3 className="font-display text-lg font-bold text-strong">
+                Public Page Monetization Hygiene
+              </h3>
+            </div>
+            <ul className="mt-4 space-y-2.5 text-xs leading-relaxed text-body">
+              <li>
+                <strong className="text-strong">Unified Program:</strong> Check{" "}
+                <span className="font-mono text-strong">
+                  Professional Dashboard → Monetization → Content Monetization
+                </span>{" "}
+                to confirm invite status or submit interest.
+              </li>
+              <li>
+                <strong className="text-strong">Clean Audio:</strong> Use
+                original voice/SFX or Meta Sound Collection to keep Reel payouts
+                intact.
+              </li>
+              <li>
+                <strong className="text-strong">Content Protection:</strong>{" "}
+                Enable Meta&apos;s Content Protection tools to protect original
+                uploads from copycat pages.
+              </li>
+              <li className="flex items-start gap-2 accent-gold-text">
+                <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                <span>
+                  Stay 100% original — repeat strikes demote reach across your
+                  entire Public Page.
+                </span>
+              </li>
             </ul>
           </div>
+        </section>
 
-          <div className="rounded-xl border border-rose-500/25 bg-rose-500/[0.05] p-4">
-            <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-rose-300">
-              <XCircle className="h-4 w-4" />
-              What Triggers Meta&apos;s 2025–2026 Penalties
+        {/* 4. Module 5 Trackable Lessons */}
+        <section className="mt-14">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="font-mono text-[11px] font-bold uppercase tracking-[0.18em] accent-fb-text">
+                Module 05 Lessons (19–21)
+              </p>
+              <h2 className="font-display mt-1 text-2xl font-extrabold text-strong">
+                Complete These in Your Course Path
+              </h2>
             </div>
-            <ul className="mt-3 space-y-2.5">
-              {IMAGE_DONT_LIST.map((item) => (
-                <li
-                  key={item}
-                  className="flex items-start gap-2 text-xs leading-relaxed text-body"
-                >
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-rose-400" />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
+            <Link
+              href="/lab?tab=rule-of-100"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold accent-viral-text hover:underline"
+            >
+              <FlaskConical className="h-3.5 w-3.5" />
+              Log Facebook uploads in Rule of 100
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
           </div>
-        </div>
-      </section>
 
-      {/* 3. One Shoot -> Four Monetizable Facebook Formats */}
-      <section className="mt-8 grid gap-4 md:grid-cols-2">
-        <div className="rounded-2xl border border-subtle bg-surface p-5">
-          <div className="flex items-center gap-2">
-            <Layers className="h-4 w-4 text-emerald-400" />
-            <h2 className="text-sm font-semibold text-strong">
-              1-Shoot → 4-Format Public Page Cadence
-            </h2>
+          <div className="grid gap-4 md:grid-cols-3">
+            {lessons.map((lesson) => (
+              <LessonCard key={lesson.slug} lesson={lesson} variant="card" />
+            ))}
           </div>
-          <ol className="mt-3 space-y-2 text-xs leading-relaxed text-body">
-            <li>
-              <strong className="text-strong">1. Flagship Video (YT + FB):</strong>{" "}
-              Lock extreme premise, title, and thumbnail before filming.
-            </li>
-            <li>
-              <strong className="text-strong">2. 2–3 Native Reels (9:16):</strong>{" "}
-              Cut the highest-retention beats watermark-free with bold silent-read
-              captions in the first 3 seconds.
-            </li>
-            <li>
-              <strong className="text-strong">3. 3–5 Original Page Images:</strong>{" "}
-              Pull striking set stills, before/after contrasts, or visual proof
-              frames with 1–2 line non-bait captions.
-            </li>
-            <li>
-              <strong className="text-strong">4. Crisp Text Follow-Ups:</strong>{" "}
-              Short behind-the-scenes takeaways or specific debate prompts tied
-              directly to the video topic.
-            </li>
-          </ol>
-        </div>
+        </section>
 
-        <div className="rounded-2xl border border-subtle bg-surface p-5">
-          <div className="flex items-center gap-2">
-            <ShieldCheck className="h-4 w-4 text-amber-400" />
-            <h2 className="text-sm font-semibold text-strong">
-              Public Page Monetization Hygiene (2024–2026)
-            </h2>
-          </div>
-          <ul className="mt-3 space-y-2 text-xs leading-relaxed text-body">
-            <li>
-              <strong className="text-strong">Unified Program:</strong> Open{" "}
-              <span className="font-mono text-strong">
-                Professional Dashboard → Monetization → Content Monetization
-              </span>{" "}
-              to check invite status or submit interest.
-            </li>
-            <li>
-              <strong className="text-strong">Clean Audio:</strong> Use original
-              audio or Meta Sound Collection so licensed music disputes never
-              strip Reel revenue.
-            </li>
-            <li>
-              <strong className="text-strong">Protect Originals:</strong> Enable
-              Meta&apos;s Content Protection tools to flag copycats and preserve
-              originality standing.
-            </li>
-            <li className="flex items-start gap-1.5 text-amber-300">
-              <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-              <span>
-                Repeat unoriginal uploads can demote reach across your{" "}
-                <em>entire Page</em> and suspend monetization.
-              </span>
-            </li>
-          </ul>
+        <div className="mt-12">
+          <Disclaimer />
         </div>
-      </section>
-
-      {/* 4. Trackable Stage 4 Lessons */}
-      <section className="mt-10">
-        <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sky-300">
-              Stage 4 · Trackable Lessons
-            </p>
-            <h2 className="mt-1 text-xl font-semibold text-strong">
-              Study, check off actions &amp; pass drills
-            </h2>
-          </div>
-          <Link
-            href="/lab?tab=rule-of-100"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-violet-300 hover:underline"
-          >
-            <FlaskConical className="h-3.5 w-3.5" />
-            Log Facebook Reels &amp; Images in Rule of 100
-            <ArrowRight className="h-3.5 w-3.5" />
-          </Link>
-        </div>
-
-        <div className="grid gap-4 md:grid-cols-2">
-          {lessons.map((lesson) => (
-            <LessonCard key={lesson.slug} lesson={lesson} />
-          ))}
-        </div>
-      </section>
-
-      <div className="mt-10">
-        <Disclaimer />
       </div>
     </div>
   );

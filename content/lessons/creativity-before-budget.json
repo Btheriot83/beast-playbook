@@ -1,12 +1,17 @@
 {
   "slug": "creativity-before-budget",
-  "order": 7,
+  "order": 10,
   "stage": "execution",
   "title": "Ideas don’t need money—creativity saves money",
   "category": "viral",
   "estimatedMinutes": 4,
   "difficulty": "Tactical",
-  "tags": ["Creativity", "Constraints", "Budget", "Ideation"],
+  "tags": [
+    "Creativity",
+    "Constraints",
+    "Budget",
+    "Ideation"
+  ],
   "claim": "Constraints and creativity often beat throwing cash at a problem; better ideas can cost less and perform better.",
   "whyItWorks": "The production handbook’s “Creativity Saves Money” section uses a gaming-prize example: a year’s supply of Doritos can be funnier and far cheaper than a large cash prize. Teams default to spending when they want “cooler,” but creative reframing can cut cost while improving the bit.",
   "howToApply": [

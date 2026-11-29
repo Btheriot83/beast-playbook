@@ -26,14 +26,11 @@ const DEFAULT_SCORES: Record<ScorecardCriterionKey, number> = {
 };
 
 function gradeStyle(grade: VideoScorecard["grade"]) {
-  if (grade === "S")
-    return "border-amber-500/40 bg-amber-500/15 text-amber-300";
-  if (grade === "A")
-    return "border-emerald-500/40 bg-emerald-500/15 text-emerald-300";
-  if (grade === "B") return "border-sky-500/40 bg-sky-500/15 text-sky-300";
-  if (grade === "C")
-    return "border-violet-500/40 bg-violet-500/15 text-violet-300";
-  return "border-rose-500/40 bg-rose-500/15 text-rose-300";
+  if (grade === "S") return "accent-gold-bg border";
+  if (grade === "A") return "accent-money-bg border";
+  if (grade === "B") return "accent-fb-bg border";
+  if (grade === "C") return "border-subtle bg-surface-muted text-strong";
+  return "accent-viral-bg border";
 }
 
 function gradeVerdict(grade: VideoScorecard["grade"]) {
@@ -125,7 +122,7 @@ export function PreFlightScorecard() {
         {/* Left: Interactive Scoring Form */}
         <form
           onSubmit={handleSave}
-          className="space-y-6 rounded-2xl border border-subtle bg-surface p-5 sm:p-6 lg:col-span-7"
+          className="studio-card space-y-6 rounded-2xl p-6 lg:col-span-7"
         >
           <div className="flex items-center justify-between gap-2">
             <div>
@@ -278,7 +275,7 @@ export function PreFlightScorecard() {
             )}
             <button
               type="submit"
-              className="inline-flex items-center gap-2 rounded-xl bg-violet-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-violet-500"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#ff4d3d] px-4 py-2.5 text-xs font-bold text-white shadow-[0_4px_20px_rgba(255,77,61,0.3)] transition hover:opacity-95"
             >
               <Save className="h-3.5 w-3.5" />
               {editingId ? "Update Scorecard" : "Save Scorecard"}
@@ -373,7 +370,7 @@ export function PreFlightScorecard() {
                       </span>
                       <Link
                         href={`/lessons/${spot.relatedLessonSlug}`}
-                        className="inline-flex items-center gap-0.5 font-medium text-violet-300 hover:underline"
+                        className="inline-flex items-center gap-0.5 font-semibold accent-viral-text hover:underline"
                       >
                         Review lesson
                         <ArrowUpRight className="h-3 w-3" />

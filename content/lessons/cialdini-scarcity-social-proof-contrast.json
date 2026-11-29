@@ -1,0 +1,82 @@
+{
+  "slug": "cialdini-scarcity-social-proof-contrast",
+  "order": 2,
+  "stage": "foundation",
+  "title": "Scarcity, Social Proof & Contrast: why people stop scrolling",
+  "category": "viral",
+  "estimatedMinutes": 6,
+  "difficulty": "Foundational",
+  "tags": [
+    "Cialdini",
+    "Psychology",
+    "Scarcity",
+    "Social Proof",
+    "Contrast",
+    "CTR"
+  ],
+  "claim": "Viral packaging works because it triggers three hardwired shortcuts from Robert Cialdini's Influence: Perceptual Contrast, Scarcity (loss aversion), and Social Proof.",
+  "whyItWorks": "In Influence, New and Expanded, behavioral psychologist Dr. Robert Cialdini documents the mental shortcuts humans rely on when scanning overwhelming information—like a YouTube or Facebook feed. Perceptual Contrast explains why side-by-side extremes ($1 vs. $100,000, or 'Version 1 vs. Version 50') immediately stand out. Scarcity explains why finite stakes and the threat of loss ('Last to Leave', '50 Hours', 'Only 1 Winner') hold sharper attention than open-ended topics. Social Proof explains why visible crowd reactions, real participants, and peer consensus make strangers stop and assume a video or Facebook post is worth watching.",
+  "howToApply": [
+    "Build Perceptual Contrast directly into your thumbnail or Facebook Page image: place two unmistakable extremes side by side (tiny vs. huge, before vs. after, broken vs. fixed) so the difference lands in under 1 second.",
+    "Frame concepts around honest Scarcity and loss aversion—highlight a real clock, strict constraint, or what gets lost if the attempt fails, rather than a vague open-ended vlog.",
+    "Show real Social Proof inside the opening 10 seconds (real human reactions, real stakes, real crowd/peer participation) so uncertain viewers instantly feel the moment matters.",
+    "Never fake scarcity or stage fake reactions—Cialdini emphasizes that ethical, genuine signals compound trust while manufactured urgency triggers backlash."
+  ],
+  "commonMistakes": [
+    "Presenting a strong result in isolation without a contrasting baseline—removing the perceptual contrast that makes the scale feel dramatic.",
+    "Manufacturing fake countdowns or fabricated social proof that audiences spot immediately and punish in comments and future CTR.",
+    "Framing titles purely around what someone might gain instead of the sharper psychological pull of what is at stake or running out.",
+    "Forgetting that Social Proof works strongest among 'similar others'—relatable everyday people reacting often persuades faster than detached celebrities."
+  ],
+  "breakdown": {
+    "title": "Cialdini's Click-Trigger Triad in Action (Contrast × Scarcity × Social Proof)",
+    "context": "Cialdini's research in Influence, New and Expanded shows that people decide rapidly using contrast, scarcity/loss framing, and peer consensus. MrBeast's classic challenge packaging and high-share Facebook visual posts pull all three levers ethically.",
+    "contrast": {
+      "weakLabel": "Flat, no-shortcut framing",
+      "weak": "“Checking Out a Cool Hotel Room” — no visual contrast, no finite stake or scarcity, no social proof or human tension.",
+      "strongLabel": "Contrast + Scarcity + Social Proof framing",
+      "strong": "“$1 vs. $10,000 Hotel Room (24 Hours Only)” — immediate side-by-side perceptual contrast, finite time constraint, and real human reactions."
+    },
+    "takeaway": "Great packaging isn't random creativity—it puts Perceptual Contrast, honest Scarcity, and genuine Social Proof into one 1-second frame."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why does a '$1 vs. $1,000' or 'Before vs. After' visual outperform showing the expensive or finished result by itself?",
+      "options": [
+        "Because two images double the video resolution",
+        "Because Cialdini's Perceptual Contrast principle makes the second item appear far more dramatic when placed directly beside a stark baseline",
+        "Because algorithms only promote split-screen thumbnails",
+        "Because viewers prefer cheaper items"
+      ],
+      "correctIndex": 1,
+      "explanation": "Human perception judges differences relatively. Placing a stark baseline next to the extreme result amplifies emotional impact in under a second."
+    },
+    {
+      "id": "q2",
+      "question": "Under Cialdini's Social Proof principle, when does seeing other people's reactions influence a scrolling viewer most strongly?",
+      "options": [
+        "When the viewer is uncertain whether the content is worth their time and sees genuine reactions from relatable, similar peers",
+        "When you buy fake bot comments on upload day",
+        "When you hide all human faces until minute 5",
+        "Only after a video already has 10 million views"
+      ],
+      "correctIndex": 0,
+      "explanation": "Uncertainty + similarity supercharge Social Proof. Genuine peer reactions signal 'people like me care about this' right as a viewer decides whether to stay."
+    }
+  ],
+  "notesPrompt": "Look at your next video or Facebook Page image: how can you add ONE honest Perceptual Contrast (side-by-side baseline) and ONE real Scarcity/constraint stake before you shoot?",
+  "sources": [
+    {
+      "title": "Influence at Work (Dr. Robert Cialdini) — The 7 Principles of Persuasion",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "date": null,
+      "note": "Official reference by Dr. Robert Cialdini summarizing Scarcity, Social Proof, and the full Influence framework."
+    },
+    {
+      "title": "Cialdini Institute — Principles of Persuasion (Influence, New and Expanded)",
+      "url": "https://cialdini.com/principles",
+      "date": null
+    }
+  ]
+}

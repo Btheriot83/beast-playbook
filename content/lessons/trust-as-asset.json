@@ -1,12 +1,17 @@
 {
   "slug": "trust-as-asset",
-  "order": 9,
+  "order": 12,
   "stage": "flywheel",
   "title": "Audience trust is the real asset brands ride on",
   "category": "money",
   "estimatedMinutes": 5,
   "difficulty": "Foundational",
-  "tags": ["Trust", "Brand Equity", "Commerce", "Long-Term"],
+  "tags": [
+    "Trust",
+    "Brand Equity",
+    "Commerce",
+    "Long-Term"
+  ],
   "claim": "CTR and product conversion both ride on accumulated trust—mislead once and you tax every future click and SKU.",
   "whyItWorks": "Appleby put trust at the center of packaging: people return because prior videos delivered. That same trust is what makes Feastables and sponsorships possible; reporting on Beast Industries assumes the MrBeast platform’s reach transfers into commerce. Trust is a balance-sheet-like asset: built by honest packaging and retention, spent carefully on product launches and brand deals.",
   "howToApply": [

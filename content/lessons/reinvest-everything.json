@@ -1,12 +1,17 @@
 {
   "slug": "reinvest-everything",
-  "order": 10,
+  "order": 13,
   "stage": "flywheel",
   "title": "Reinvest revenue into bigger content",
   "category": "money",
   "estimatedMinutes": 5,
   "difficulty": "Foundational",
-  "tags": ["Reinvestment", "Flywheel", "Compounding", "Capital"],
+  "tags": [
+    "Reinvestment",
+    "Flywheel",
+    "Compounding",
+    "Capital"
+  ],
   "claim": "The growth flywheel is to pour ad and content revenue back into larger productions instead of extracting early profit.",
   "whyItWorks": "On My First Million, Jimmy’s “Reinvest everything” chapter is explicit: put money back into videos rather than optimizing for short-term take-home. That matches the public pattern of rising production costs and spectacle scale. Attention compounds when quality and wow-factor keep rising—then owned products ride that attention.",
   "howToApply": [

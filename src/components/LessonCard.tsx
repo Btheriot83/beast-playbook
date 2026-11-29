@@ -3,20 +3,35 @@
 import React from "react";
 import Link from "next/link";
 import {
+  ArrowUpRight,
   Bookmark,
-  CheckCircle2,
-  Circle,
+  Check,
   Clock,
   FileText,
   Sparkles,
-  CheckSquare,
-  HelpCircle,
 } from "lucide-react";
 import type { Lesson } from "@/lib/types";
 import { categoryLabel } from "@/lib/curriculum";
 import { useProgress } from "@/lib/progress";
 
-export function LessonCard({ lesson }: { lesson: Lesson }) {
+function trackPillClasses(lesson: Lesson) {
+  if (lesson.stage === "facebook") return "accent-fb-bg border";
+  if (lesson.category === "viral") return "accent-viral-bg border";
+  return "accent-money-bg border";
+}
+
+function trackLabel(lesson: Lesson) {
+  if (lesson.stage === "facebook") return "Facebook 24–26";
+  return categoryLabel(lesson.category);
+}
+
+export function LessonCard({
+  lesson,
+  variant = "card",
+}: {
+  lesson: Lesson;
+  variant?: "row" | "card";
+}) {
   const { getLessonProgress, toggleBookmark, isHydrated } = useProgress();
   const progress = getLessonProgress(lesson.slug);
 
@@ -28,65 +43,153 @@ export function LessonCard({ lesson }: { lesson: Lesson }) {
     ? lesson.quiz.filter((q) => progress.quizAnswers[q.id] === q.correctIndex)
         .length
     : 0;
+  const totalTasks = totalActions + lesson.quiz.length;
+  const doneTasks = checkedCount + correctQuizCount;
+  const microPct =
+    totalTasks > 0 ? Math.round((doneTasks / totalTasks) * 100) : 0;
   const hasNotes = isHydrated && progress.notes.trim().length > 0;
 
+  if (variant === "row") {
+    return (
+      <div className="group relative flex items-center gap-4 border-b border-subtle px-4 py-4 transition-colors last:border-b-0 hover:bg-surface-muted/60 sm:px-5">
+        {/* Status Indicator + Index */}
+        <div className="flex shrink-0 items-center gap-3">
+          <span
+            title={
+              status === "mastered"
+                ? "Mastered"
+                : status === "completed"
+                  ? "Completed"
+                  : status === "in_progress"
+                    ? "In progress"
+                    : "Unread"
+            }
+            className={`flex h-7 w-7 items-center justify-center rounded-full border font-mono text-[11px] font-bold transition ${
+              status === "mastered"
+                ? "border-amber-400/50 bg-amber-400/15 text-amber-300"
+                : status === "completed"
+                  ? "border-emerald-500/50 bg-emerald-500/15 text-emerald-300"
+                  : status === "in_progress"
+                    ? "border-[#ff4d3d]/50 bg-[#ff4d3d]/15 accent-viral-text"
+                    : "border-subtle bg-surface-muted text-faint"
+            }`}
+          >
+            {status === "mastered" ? (
+              <Sparkles className="h-3.5 w-3.5" />
+            ) : status === "completed" ? (
+              <Check className="h-3.5 w-3.5 stroke-[2.75]" />
+            ) : (
+              String(lesson.order).padStart(2, "0")
+            )}
+          </span>
+        </div>
+
+        {/* Main Title + Claim */}
+        <Link
+          href={`/lessons/${lesson.slug}`}
+          className="min-w-0 flex-1 focus:outline-none"
+        >
+          <span className="absolute inset-0" aria-hidden="true" />
+          <div className="flex flex-wrap items-center gap-2">
+            <h3 className="font-display text-[15px] font-semibold tracking-tight text-strong transition-colors group-hover:text-[#ff6b5b] sm:text-base">
+              {lesson.title}
+            </h3>
+            {hasNotes ? (
+              <FileText
+                aria-label="Has personal notes"
+                className="h-3 w-3 shrink-0 text-faint"
+              />
+            ) : null}
+          </div>
+          <p className="mt-0.5 line-clamp-1 text-xs text-muted sm:text-[13px]">
+            {lesson.claim}
+          </p>
+        </Link>
+
+        {/* Right Telemetry (clean, minimal, zero clutter) */}
+        <div className="hidden shrink-0 items-center gap-4 md:flex">
+          <div className="flex items-center gap-2">
+            <span className="h-1.5 w-14 overflow-hidden rounded-full bg-surface-hover">
+              <span
+                className={`block h-full rounded-full transition-all duration-300 ${
+                  status === "mastered"
+                    ? "bg-amber-400"
+                    : status === "completed"
+                      ? "bg-emerald-500"
+                      : "bg-[#ff4d3d]"
+                }`}
+                style={{ width: `${status === "completed" || status === "mastered" ? Math.max(microPct, 100) : microPct}%` }}
+              />
+            </span>
+            <span className="w-8 text-right font-mono text-[11px] text-faint">
+              {lesson.estimatedMinutes}m
+            </span>
+          </div>
+        </div>
+
+        {/* Bookmark + Arrow */}
+        <div className="relative z-10 flex shrink-0 items-center gap-1">
+          <button
+            type="button"
+            onClick={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              toggleBookmark(lesson.slug);
+            }}
+            aria-label={bookmarked ? "Remove bookmark" : "Bookmark lesson"}
+            className={`rounded-lg p-1.5 transition ${
+              bookmarked
+                ? "text-amber-400 hover:bg-amber-400/15"
+                : "text-faint opacity-60 hover:bg-surface-hover hover:text-strong hover:opacity-100"
+            }`}
+          >
+            <Bookmark
+              className={`h-3.5 w-3.5 ${bookmarked ? "fill-amber-400" : ""}`}
+            />
+          </button>
+          <ArrowUpRight className="h-4 w-4 text-faint transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-strong" />
+        </div>
+      </div>
+    );
+  }
+
+  // Refined Studio Card Variant (for Grid View / Track Hubs)
   return (
     <div
-      className={`group relative flex flex-col justify-between rounded-2xl border bg-surface p-5 transition-all hover:border-strong hover:bg-surface-muted/70 ${
+      className={`studio-card studio-card-hover group relative flex flex-col justify-between rounded-2xl p-6 ${
         status === "mastered"
-          ? "border-amber-500/35"
+          ? "!border-amber-500/35"
           : status === "completed"
-            ? "border-emerald-500/30"
-            : status === "in_progress"
-              ? "border-sky-500/30"
-              : "border-subtle"
+            ? "!border-emerald-500/30"
+            : ""
       }`}
     >
       <div>
-        {/* Top Row: Number, Track, Difficulty, Bookmark */}
-        <div className="mb-3 flex items-center justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-1.5">
-            <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-md border border-subtle bg-surface-muted px-1.5 font-mono text-[11px] font-semibold text-muted">
+        <div className="mb-4 flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <span className="font-mono text-xs font-bold text-faint">
               {String(lesson.order).padStart(2, "0")}
             </span>
+            <span className="text-faint/40">/</span>
             <span
-              className={`rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide ${
-                lesson.category === "viral"
-                  ? "bg-violet-500/15 text-violet-300"
-                  : "bg-emerald-500/15 text-emerald-300"
-              }`}
+              className={`rounded-md px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider ${trackPillClasses(
+                lesson
+              )}`}
             >
-              {categoryLabel(lesson.category)}
-            </span>
-            <span className="rounded-full border border-subtle bg-surface-muted px-2 py-0.5 text-[10px] font-medium text-faint">
-              {lesson.difficulty}
+              {trackLabel(lesson)}
             </span>
           </div>
 
           <div className="flex items-center gap-1.5">
             {status === "mastered" ? (
-              <span
-                title="Mastered (Completed + Actions + Quiz)"
-                className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2 py-0.5 text-[10px] font-semibold text-amber-300"
-              >
+              <span className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold accent-gold-bg border">
                 <Sparkles className="h-3 w-3" />
                 Mastered
               </span>
             ) : status === "completed" ? (
-              <span
-                title="Completed"
-                className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2 py-0.5 text-[10px] font-semibold text-emerald-300"
-              >
-                <CheckCircle2 className="h-3 w-3" />
+              <span className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold accent-money-bg border">
+                <Check className="h-3 w-3 stroke-[2.75]" />
                 Done
-              </span>
-            ) : status === "in_progress" ? (
-              <span
-                title="In progress"
-                className="inline-flex items-center gap-1 rounded-full bg-sky-500/15 px-2 py-0.5 text-[10px] font-semibold text-sky-300"
-              >
-                <Circle className="h-2.5 w-2.5 fill-sky-400" />
-                In progress
               </span>
             ) : null}
 
@@ -97,13 +200,10 @@ export function LessonCard({ lesson }: { lesson: Lesson }) {
                 e.stopPropagation();
                 toggleBookmark(lesson.slug);
               }}
-              aria-label={
-                bookmarked ? "Remove bookmark" : "Bookmark this lesson"
-              }
-              title={bookmarked ? "Bookmarked" : "Bookmark lesson"}
+              aria-label={bookmarked ? "Remove bookmark" : "Bookmark lesson"}
               className={`relative z-10 rounded-lg p-1.5 transition ${
                 bookmarked
-                  ? "text-amber-400 hover:bg-amber-500/15"
+                  ? "text-amber-400 hover:bg-amber-400/15"
                   : "text-faint hover:bg-surface-hover hover:text-strong"
               }`}
             >
@@ -114,61 +214,33 @@ export function LessonCard({ lesson }: { lesson: Lesson }) {
           </div>
         </div>
 
-        {/* Main clickable title & claim */}
         <Link
           href={`/lessons/${lesson.slug}`}
           className="block focus:outline-none"
         >
           <span className="absolute inset-0 rounded-2xl" aria-hidden="true" />
-          <h3 className="text-base font-semibold leading-snug text-strong transition-colors group-hover:text-violet-300">
+          <h3 className="font-display text-lg font-bold leading-snug tracking-tight text-strong transition-colors group-hover:text-[#ff6b5b]">
             {lesson.title}
           </h3>
-          <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted">
+          <p className="mt-2.5 line-clamp-2 text-sm leading-relaxed text-muted">
             {lesson.claim}
           </p>
         </Link>
       </div>
 
-      {/* Footer telemetry */}
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-subtle pt-3 text-[11px] text-faint">
-        <div className="flex flex-wrap items-center gap-3">
+      {/* Minimal progress footer */}
+      <div className="mt-5 flex items-center justify-between gap-3 border-t border-subtle pt-3.5 text-[11px] text-faint">
+        <div className="flex items-center gap-3">
           <span className="inline-flex items-center gap-1">
             <Clock className="h-3 w-3" />
             {lesson.estimatedMinutes}m
           </span>
-          <span
-            className={`inline-flex items-center gap-1 ${
-              checkedCount === totalActions && totalActions > 0
-                ? "text-emerald-400"
-                : ""
-            }`}
-          >
-            <CheckSquare className="h-3 w-3" />
-            {checkedCount}/{totalActions} steps
+          <span className="font-mono">
+            {checkedCount}/{totalActions} steps · {correctQuizCount}/
+            {lesson.quiz.length} drill
           </span>
-          <span
-            className={`inline-flex items-center gap-1 ${
-              correctQuizCount === lesson.quiz.length && lesson.quiz.length > 0
-                ? "text-emerald-400"
-                : ""
-            }`}
-          >
-            <HelpCircle className="h-3 w-3" />
-            {correctQuizCount}/{lesson.quiz.length} drill
-          </span>
-          {hasNotes ? (
-            <span
-              title="You have personal notes on this lesson"
-              className="inline-flex items-center gap-1 text-violet-300"
-            >
-              <FileText className="h-3 w-3" />
-              Notes
-            </span>
-          ) : null}
         </div>
-        <span>
-          {lesson.sources.length} src{lesson.sources.length === 1 ? "" : "s"}
-        </span>
+        <ArrowUpRight className="h-4 w-4 text-faint transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-strong" />
       </div>
     </div>
   );

@@ -1,12 +1,17 @@
 {
   "slug": "volume-packaging-tests",
-  "order": 4,
-  "stage": "foundation",
+  "order": 5,
+  "stage": "packaging",
   "title": "High-volume packaging tests beat one clever guess",
   "category": "viral",
   "estimatedMinutes": 5,
   "difficulty": "Tactical",
-  "tags": ["A/B Testing", "Thumbnails", "Packaging", "Data"],
+  "tags": [
+    "A/B Testing",
+    "Thumbnails",
+    "Packaging",
+    "Data"
+  ],
   "claim": "Generate dozens of title/thumbnail concepts, then A/B test—volume and evidence beat intuition.",
   "whyItWorks": "Appleby described generating around 50 thumbnail/title concepts per video and hundreds of micro-variations. When YouTube’s Thumbnail Test and Compare shipped, the team ran closed-mouth vs open-mouth tests across about 30 videos; closed mouth won on watch time every time. Packaging is a search problem: more options plus measurement.",
   "howToApply": [

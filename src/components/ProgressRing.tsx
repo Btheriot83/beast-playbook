@@ -4,7 +4,7 @@ import React from "react";
 
 export function ProgressRing({
   percent,
-  size = 96,
+  size = 104,
   strokeWidth = 7,
   label,
   sublabel,
@@ -34,9 +34,9 @@ export function ProgressRing({
       >
         <defs>
           <linearGradient id="bp-ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#8b5cf6" />
-            <stop offset="50%" stopColor="#38bdf8" />
-            <stop offset="100%" stopColor="#34d399" />
+            <stop offset="0%" stopColor="#ff4d3d" />
+            <stop offset="55%" stopColor="#f5a623" />
+            <stop offset="100%" stopColor="#10b981" />
           </linearGradient>
         </defs>
         <circle
@@ -58,15 +58,15 @@ export function ProgressRing({
           strokeLinecap="round"
           strokeDasharray={circumference}
           strokeDashoffset={dashOffset}
-          className="transition-all duration-500 ease-out"
+          className="transition-all duration-700 ease-out"
         />
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
-        <span className="font-mono text-lg font-bold tracking-tight text-strong">
+        <span className="font-display text-2xl font-bold tracking-tight text-strong">
           {label ?? `${clamped}%`}
         </span>
         {sublabel ? (
-          <span className="text-[10px] font-medium uppercase tracking-wider text-faint">
+          <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-faint">
             {sublabel}
           </span>
         ) : null}

@@ -1,12 +1,17 @@
 {
   "slug": "ads-sponsors-owned-products",
-  "order": 11,
+  "order": 14,
   "stage": "flywheel",
   "title": "Stack ads, sponsors, and owned products—don’t stop at RPM",
   "category": "money",
   "estimatedMinutes": 5,
   "difficulty": "Tactical",
-  "tags": ["Monetization", "Sponsorships", "RPM", "Owned Products"],
+  "tags": [
+    "Monetization",
+    "Sponsorships",
+    "RPM",
+    "Owned Products"
+  ],
   "claim": "Platform ads fund the machine; integrated sponsorships are content; owned products are what can scale beyond YouTube’s ad rates.",
   "whyItWorks": "The handbook treats brand deals as content—old-style mid-roll ads crater retention; integrated deals hurt retention less and can convert. Beast Industries reporting shows commerce (led by Feastables) becoming the profit engine while content remains expensive attention. Multi-layer monetization: AdSense/RPM → sponsorships → CPG/software.",
   "howToApply": [

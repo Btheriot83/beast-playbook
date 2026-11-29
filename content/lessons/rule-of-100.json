@@ -1,12 +1,17 @@
 {
   "slug": "rule-of-100",
-  "order": 8,
+  "order": 11,
   "stage": "execution",
   "title": "The Rule of 100: iterate before you ask for advice",
   "category": "viral",
   "estimatedMinutes": 5,
   "difficulty": "Foundational",
-  "tags": ["Rule of 100", "Iteration", "Volume", "Craft"],
+  "tags": [
+    "Rule of 100",
+    "Iteration",
+    "Volume",
+    "Craft"
+  ],
   "claim": "Make 100 videos and improve one specific thing each time before seeking mentorship—volume plus deliberate iteration beats theory.",
   "whyItWorks": "On My First Million (episode 676, Feb 2025), Shaan Puri and Jimmy Donaldson discuss the Rule of 100: early videos will not get views; make 100, improve something every time, then ask questions. Most people never commit to that volume of improvement, so advice is wasted. The loop is practice → measurement → one change → repeat.",
   "howToApply": [
