@@ -2,6 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import {
   AlertTriangle,
   ArrowUpRight,
@@ -46,15 +47,35 @@ function gradeVerdict(grade: VideoScorecard["grade"]) {
 }
 
 export function PreFlightScorecard() {
+  const searchParams = useSearchParams();
   const { state, saveScorecard, deleteScorecard, isHydrated } = useProgress();
 
+  const parseScoreParam = (key: ScorecardCriterionKey, fallback: number) => {
+    const raw = searchParams.get(`s_${key}`);
+    if (!raw) return fallback;
+    const n = Number(raw);
+    return Number.isFinite(n) ? Math.max(1, Math.min(5, Math.round(n))) : fallback;
+  };
+
   const [editingId, setEditingId] = useState<string | null>(null);
-  const [title, setTitle] = useState("");
-  const [concept, setConcept] = useState("");
-  const [thumbnailIdea, setThumbnailIdea] = useState("");
-  const [facebookRepurposePlan, setFacebookRepurposePlan] = useState("");
-  const [scores, setScores] =
-    useState<Record<ScorecardCriterionKey, number>>(DEFAULT_SCORES);
+  const [title, setTitle] = useState(() => searchParams.get("title") ?? "");
+  const [concept, setConcept] = useState(() => searchParams.get("concept") ?? "");
+  const [thumbnailIdea, setThumbnailIdea] = useState(
+    () => searchParams.get("thumb") ?? ""
+  );
+  const [facebookRepurposePlan, setFacebookRepurposePlan] = useState(
+    () => searchParams.get("fb") ?? ""
+  );
+  const [scores, setScores] = useState<Record<ScorecardCriterionKey, number>>(
+    () => ({
+      concept: parseScoreParam("concept", DEFAULT_SCORES.concept),
+      ctr: parseScoreParam("ctr", DEFAULT_SCORES.ctr),
+      alignment: parseScoreParam("alignment", DEFAULT_SCORES.alignment),
+      hook: parseScoreParam("hook", DEFAULT_SCORES.hook),
+      retention: parseScoreParam("retention", DEFAULT_SCORES.retention),
+      leverage: parseScoreParam("leverage", DEFAULT_SCORES.leverage),
+    })
+  );
   const [savedBanner, setSavedBanner] = useState(false);
 
   const totalScore = useMemo(

@@ -43,6 +43,12 @@ export function Footer() {
               About &amp; Sources
             </Link>
             <a
+              href="/llms.txt"
+              className="font-mono hover:text-strong transition-colors"
+            >
+              llms.txt
+            </a>
+            <a
               href="https://github.com/Btheriot83/beast-playbook"
               className="hover:text-strong transition-colors"
               rel="noopener noreferrer"

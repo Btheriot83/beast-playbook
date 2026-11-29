@@ -41,6 +41,12 @@ export const metadata: Metadata = {
     description: SITE.description,
     type: "website",
   },
+  alternates: {
+    types: {
+      "text/plain": "/llms.txt",
+      "application/json": "/api/playbook",
+    },
+  },
 };
 
 export default function RootLayout({

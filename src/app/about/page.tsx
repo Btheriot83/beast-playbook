@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Disclaimer } from "@/components/Disclaimer";
 import { BackupControls } from "@/components/BackupModal";
+import { AgentAccessPanel } from "@/components/AgentAccessPanel";
 import { SITE } from "@/lib/site";
 import { getAllLessons } from "@/lib/lessons";
 
@@ -55,6 +56,8 @@ export default function AboutPage() {
         <section className="studio-card mt-8 rounded-2xl p-6">
           <BackupControls compact />
         </section>
+
+        <AgentAccessPanel />
 
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           <section className="studio-card rounded-2xl p-6">
