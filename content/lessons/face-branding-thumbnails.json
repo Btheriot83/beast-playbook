@@ -1,23 +1,72 @@
 {
   "slug": "face-branding-thumbnails",
+  "order": 5,
+  "stage": "foundation",
   "title": "Face-as-brand in thumbnails compounds trust",
   "category": "viral",
+  "estimatedMinutes": 4,
+  "difficulty": "Tactical",
+  "tags": ["Branding", "Thumbnails", "Trust", "Recognition"],
   "claim": "Once you have earned trust, putting a consistent face (or brand mark) in every thumbnail turns past delivery into future CTR.",
-  "whyItWorks": "Appleby said that in 2019 the team put Jimmy\u2019s face in every thumbnail to brand videos around him: if the last video delivered, the next face-in-frame becomes a trust shortcut in the feed. Consistency of face, color, and formatting helps recognition at thumbnail size.",
+  "whyItWorks": "Appleby said that in 2019 the team put Jimmy’s face in every thumbnail to brand videos around him: if the last video delivered, the next face-in-frame becomes a trust shortcut in the feed. Consistency of face, color, and formatting helps recognition at thumbnail size.",
   "howToApply": [
     "Pick one consistent recognition device (face, logo color block, or recurring layout) and keep it across uploads.",
-    "Design thumbnails at actual YouTube size\u2014zoom out; if it needs 10 seconds to parse, simplify.",
+    "Design thumbnails at actual YouTube size—zoom out; if it needs 10 seconds to parse, simplify.",
     "Use branding only after you can deliver on promises; face branding amplifies trust or distrust.",
     "Audit your last 10 thumbnails for visual consistency a stranger could spot in a feed."
   ],
+  "commonMistakes": [
+    "Designing thumbnails zoomed in at 100% on a desktop monitor instead of checking mobile feed size.",
+    "Cluttering the frame with tiny text and five competing objects that crowd out the recognizable subject.",
+    "Using a consistent face while shipping misleading videos—which trains viewers to scroll past your face faster.",
+    "Changing visual style wildly every upload so returning viewers cannot spot your channel in a split second."
+  ],
+  "breakdown": {
+    "title": "The 2019 Face-In-Every-Thumbnail Shift",
+    "context": "Chucky Appleby highlighted 2019 as an intentional turning point: putting Jimmy's face consistently into every thumbnail turned the MrBeast catalog into a unified brand in the YouTube feed.",
+    "contrast": {
+      "weakLabel": "Disconnected catalog",
+      "weak": "Every upload uses a different visual language and hides the creator, forcing each video to earn stranger trust from scratch.",
+      "strongLabel": "Compounding visual signature",
+      "strong": "Consistent face + clean framing at feed scale turns every satisfied past viewer into a faster click on the next upload."
+    },
+    "takeaway": "Visual consistency is a multiplier on reputation: deliver great videos first, then make your channel unmistakable at thumbnail size."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why does face-as-brand only compound positively AFTER you consistently deliver on video promises?",
+      "options": [
+        "Because YouTube hides faces on channels under 10,000 subscribers",
+        "Because recognition amplifies whatever viewers felt last time—either instant trust or instant skepticism",
+        "Because cameras cannot shoot clear headshots early on",
+        "Because brand consistency only affects desktop viewers"
+      ],
+      "correctIndex": 1,
+      "explanation": "A recognizable face acts as a memory shortcut in the feed. If past videos delivered, it lifts CTR; if they felt like clickbait, it teaches viewers to skip."
+    },
+    {
+      "id": "q2",
+      "question": "What is the fastest practical test to check if your thumbnail design is too complex?",
+      "options": [
+        "Export it in 8K resolution",
+        "Zoom out to actual mobile YouTube feed size and see if a stranger can parse it in under 1 second",
+        "Ask your designer if the lighting looks cinematic",
+        "Add a 6-word subtitle explaining the joke"
+      ],
+      "correctIndex": 1,
+      "explanation": "Viewers scan feeds at tiny sizes in fractions of a second. Zooming out exposes clutter immediately."
+    }
+  ],
+  "notesPrompt": "Audit your last 6–10 thumbnails side by side at tiny size. What single consistent recognition cue (face framing, color accent, or composition) will you standardize?",
   "sources": [
     {
-      "title": "Social Media Today \u2014 Appleby on 2019 face branding",
+      "title": "Social Media Today — Appleby on 2019 face branding",
       "url": "https://www.socialmediatoday.com/news/youtube-shares-insights-mrbeasts-team-creates-compelling-thumbnail/709817/",
       "date": "2024-03-08"
     },
     {
-      "title": "YouTube Creators \u2014 Thumbnail discussion with Chucky and Todd",
+      "title": "YouTube Creators — Thumbnail discussion with Chucky and Todd",
       "url": "https://www.youtube.com/watch?v=HP-rqigfw2s",
       "date": "2024-03"
     }

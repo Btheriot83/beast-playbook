@@ -1,23 +1,72 @@
 {
   "slug": "extreme-specific-concepts",
+  "order": 3,
+  "stage": "foundation",
   "title": "Extreme, specific concepts beat vague ones",
   "category": "viral",
-  "claim": "Nearly identical effort can produce wildly different CTR when the concept is more extreme and specific\u2014ketchup bathtub beats front yard.",
-  "whyItWorks": "The handbook\u2019s classic contrast: \u201cI Spent 50 Hours In My Front Yard\u201d is lame; \u201cI Spent 50 Hours In Ketchup\u201d is hypothetically far more clickable because the visual is novel. Pushing language further (\u201cI Survived\u2026\u201d vs \u201cI Spent\u2026\u201d) adds intrigue. Extreme framing is the CTR strategy that decides which videos get made.",
+  "estimatedMinutes": 5,
+  "difficulty": "Foundational",
+  "tags": ["Ideation", "Concepts", "CTR", "Framing"],
+  "claim": "Nearly identical effort can produce wildly different CTR when the concept is more extreme and specific—ketchup bathtub beats front yard.",
+  "whyItWorks": "The handbook’s classic contrast: “I Spent 50 Hours In My Front Yard” is lame; “I Spent 50 Hours In Ketchup” is hypothetically far more clickable because the visual is novel. Pushing language further (“I Survived…” vs “I Spent…”) adds intrigue. Extreme framing is the CTR strategy that decides which videos get made.",
   "howToApply": [
     "Rewrite every idea as the most extreme honest version before you spend money.",
     "Ask: would a stranger understand the concept from a tiny thumbnail in under one second?",
     "Prefer specific, visual premises over vague lifestyle framing.",
-    "Keep extremity honest\u2014if you cannot deliver the extreme promise on camera, tone the package down rather than bait."
+    "Keep extremity honest—if you cannot deliver the extreme promise on camera, tone the package down rather than bait."
   ],
+  "commonMistakes": [
+    "Settling for a safe, everyday premise ('My Week Building X') when a sharper constraint or stake would make it immediately visual.",
+    "Using clickbait exaggeration that the actual video cannot honestly substantiate—creating distrust instead of intrigue.",
+    "Relying on multi-clause explanations in the title instead of one concrete visual object or stake.",
+    "Choosing ideas that only make sense to existing subscribers rather than strangers scrolling a home feed."
+  ],
+  "breakdown": {
+    "title": "The Handbook's Ketchup vs. Front Yard Contrast",
+    "context": "In the attributed production handbook (summarized by Simon Willison and Daniel Scrivner), the core ideation lesson compares two 50-hour concepts that require similar shooting time but generate completely different curiosity.",
+    "contrast": {
+      "weakLabel": "Vague / flat framing",
+      "weak": "“I Spent 50 Hours In My Front Yard” — familiar setting, low visual novelty, passive verb ('Spent').",
+      "strongLabel": "Extreme / specific framing",
+      "strong": "“I Survived 50 Hours In Ketchup” — unmistakable visual contrast, immediate physical curiosity, higher-stakes verb ('Survived')."
+    },
+    "takeaway": "Before committing production hours, push the premise and verb to the sharpest honest version a stranger immediately visualizes."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why does the handbook prefer 'I Survived 50 Hours In Ketchup' over 'I Spent 50 Hours In My Front Yard'?",
+      "options": [
+        "It requires a much larger film crew",
+        "The visual premise is immediately novel and specific, and 'Survived' creates more intrigue than 'Spent' for similar shooting time",
+        "Ketchup is a trending search keyword",
+        "Front yard videos violate platform guidelines"
+      ],
+      "correctIndex": 1,
+      "explanation": "Specific visual novelty plus sharper stake-setting language multiplies CTR without necessarily multiplying shooting days."
+    },
+    {
+      "id": "q2",
+      "question": "When pushing an idea to be more extreme, what is the non-negotiable guardrail?",
+      "options": [
+        "Always add a dollar figure to the title",
+        "Make the title as long as possible to explain every rule",
+        "Keep extremity honest—if you cannot deliver it on camera, dial the promise back instead of baiting",
+        "Only test extreme concepts once you pass 1 million subscribers"
+      ],
+      "correctIndex": 2,
+      "explanation": "Honest extremity compounds CTR and trust; fake extremity burns viewers and wrecks future clicks."
+    }
+  ],
+  "notesPrompt": "Take your current weakest video idea and rewrite it 3 times: make the setting/object more specific, sharpen the verb, and test whether a stranger gets it in 1 second.",
   "sources": [
     {
-      "title": "How to Succeed in MrBeast Production \u2014 Scrivner summary",
+      "title": "How to Succeed in MrBeast Production — Scrivner summary",
       "url": "https://www.danielscrivner.com/how-to-succeed-in-mrbeast-production-summary/",
       "date": "2025-08-16"
     },
     {
-      "title": "Simon Willison \u2014 leaked PDF notes (ketchup vs front yard)",
+      "title": "Simon Willison — leaked PDF notes (ketchup vs front yard)",
       "url": "https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/",
       "date": "2024-09-15"
     }

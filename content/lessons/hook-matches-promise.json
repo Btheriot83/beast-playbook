@@ -1,23 +1,72 @@
 {
   "slug": "hook-matches-promise",
-  "title": "The hook must match the click promise\u2014fast",
+  "order": 6,
+  "stage": "execution",
+  "title": "The hook must match the click promise—fast",
   "category": "viral",
+  "estimatedMinutes": 5,
+  "difficulty": "Foundational",
+  "tags": ["Hooks", "Retention", "First Minute", "Trust"],
   "claim": "The first seconds exist to prove the thumbnail was honest; mismatch equals early exits and broken trust.",
-  "whyItWorks": "Appleby stressed trust: if people feel misled, they stop coming back. The thumbnail should align with the intro so expectations are met quickly. The handbook calls the first minute the most important minute. Jimmy\u2019s public advice clips echo the same: title and thumbnail set expectations the opening must satisfy.",
+  "whyItWorks": "Appleby stressed trust: if people feel misled, they stop coming back. The thumbnail should align with the intro so expectations are met quickly. The handbook calls the first minute the most important minute. Jimmy’s public advice clips echo the same: title and thumbnail set expectations the opening must satisfy.",
   "howToApply": [
-    "Script the first 5\u201315 seconds as a visual and verbal confirmation of the title/thumbnail.",
-    "Front-load something interesting immediately after the promise match\u2014do not stall on logos.",
-    "Watch your retention graph\u2019s first-minute cliff; rewrite the open until that cliff shrinks.",
+    "Script the first 5–15 seconds as a visual and verbal confirmation of the title/thumbnail.",
+    "Front-load something interesting immediately after the promise match—do not stall on logos.",
+    "Watch your retention graph’s first-minute cliff; rewrite the open until that cliff shrinks.",
     "Never use a package you cannot honor in the first minute of usable footage."
   ],
+  "commonMistakes": [
+    "Starting with 'Hey guys, welcome back to the channel, before we get started...' while the viewer waits to see what they clicked for.",
+    "Playing an animated logo bumper or long backstory before visually proving the thumbnail scene is real.",
+    "Hiding the core premise until minute 3 to 'build suspense'—causing half the audience to assume clickbait and bounce.",
+    "Writing the intro after editing the body instead of designing the first 30 seconds directly against the thumbnail."
+  ],
+  "breakdown": {
+    "title": "Closing the Click-to-First-Frame Gap",
+    "context": "Both the attributed production handbook (calling the first minute the most important minute) and Chucky Appleby's YouTube interview treat the opening seconds as a trust verification moment.",
+    "contrast": {
+      "weakLabel": "Delayed / mismatched open",
+      "weak": "Thumbnail shows a dramatic challenge setup; video opens with 25 seconds of talking in a bedroom explaining how you planned the shoot.",
+      "strongLabel": "Instant promise confirmation",
+      "strong": "Frame 1 opens directly inside the exact setting/object from the thumbnail, states the stakes in one crisp sentence, and launches the action immediately."
+    },
+    "takeaway": "Viewers decide within seconds if they were lied to. Confirm the click visually first, then immediately raise curiosity about what happens next."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is the primary job of the first 5–15 seconds of a video?",
+      "options": [
+        "Ask viewers to subscribe and turn on notifications",
+        "Visually and verbally confirm the exact promise made by the title and thumbnail, then immediately pull viewers into the stakes",
+        "Introduce every friend and crew member on set",
+        "Play a 10-second channel brand animation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Immediate confirmation removes clickbait anxiety and protects the critical first minute of the retention curve."
+    },
+    {
+      "id": "q2",
+      "question": "If your retention graph shows a steep cliff in the first 30 seconds despite strong CTR, what is the most likely culprit?",
+      "options": [
+        "Your video is too high resolution",
+        "A mismatch or slow delay between what the title/thumbnail promised and what the opening seconds delivered",
+        "You uploaded on the wrong day of the week",
+        "The video description was too short"
+      ],
+      "correctIndex": 1,
+      "explanation": "When people click eagerly (high CTR) and leave immediately (first-minute cliff), the opening failed to match or validate the click expectation."
+    }
+  ],
+  "notesPrompt": "Write the exact first 2 sentences and the very first camera frame of your next video. Does it instantly confirm your title and thumbnail?",
   "sources": [
     {
-      "title": "Social Media Today \u2014 Appleby on trust and intro alignment",
+      "title": "Social Media Today — Appleby on trust and intro alignment",
       "url": "https://www.socialmediatoday.com/news/youtube-shares-insights-mrbeasts-team-creates-compelling-thumbnail/709817/",
       "date": "2024-03-08"
     },
     {
-      "title": "How to Succeed in MrBeast Production \u2014 first-minute / expectations",
+      "title": "How to Succeed in MrBeast Production — first-minute / expectations",
       "url": "https://www.danielscrivner.com/how-to-succeed-in-mrbeast-production-summary/",
       "date": "2025-08-16"
     },

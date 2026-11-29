@@ -1,28 +1,77 @@
 {
   "slug": "ads-sponsors-owned-products",
-  "title": "Stack ads, sponsors, and owned products\u2014don\u2019t stop at RPM",
+  "order": 11,
+  "stage": "flywheel",
+  "title": "Stack ads, sponsors, and owned products—don’t stop at RPM",
   "category": "money",
-  "claim": "Platform ads fund the machine; integrated sponsorships are content; owned products are what can scale beyond YouTube\u2019s ad rates.",
-  "whyItWorks": "The handbook treats brand deals as content\u2014old-style mid-roll ads crater retention; integrated deals hurt retention less and can convert. Beast Industries reporting shows commerce (led by Feastables) becoming the profit engine while content remains expensive attention. Multi-layer monetization: AdSense/RPM \u2192 sponsorships \u2192 CPG/software.",
+  "estimatedMinutes": 5,
+  "difficulty": "Tactical",
+  "tags": ["Monetization", "Sponsorships", "RPM", "Owned Products"],
+  "claim": "Platform ads fund the machine; integrated sponsorships are content; owned products are what can scale beyond YouTube’s ad rates.",
+  "whyItWorks": "The handbook treats brand deals as content—old-style mid-roll ads crater retention; integrated deals hurt retention less and can convert. Beast Industries reporting shows commerce (led by Feastables) becoming the profit engine while content remains expensive attention. Multi-layer monetization: AdSense/RPM → sponsorships → CPG/software.",
   "howToApply": [
     "Protect retention first; if a sponsor cannot be made entertaining, renegotiate format or decline.",
     "Map your monetization stack: platform ads (baseline), sponsorships (margin), owned offer (scale).",
     "Use sponsorship cash to raise production quality that improves long-term trust.",
     "Measure each layer separately so a good sponsor deal does not hide a weak product, or vice versa."
   ],
+  "commonMistakes": [
+    "Reading a stiff 90-second mid-roll script that creates a visible cliff in the retention graph.",
+    "Relying 100% on YouTube AdSense RPM—which fluctuates with seasonality, niche, and platform policy.",
+    "Launching an owned product before you have consistent attention, or blending P&L layers so you don't know what is actually profitable.",
+    "Accepting mismatched sponsors that interrupt the entertainment rhythm of the video."
+  ],
+  "breakdown": {
+    "title": "Three-Layer Monetization Stack & Integrated Brand Deals",
+    "context": "The attributed handbook's 'Brand Deals Are Content' principle explains how to integrate sponsors without tanking AVD, while Bloomberg and The Verge reporting on Beast Industries shows how owned commerce stacks on top of media attention.",
+    "contrast": {
+      "weakLabel": "Single-layer / disruptive ads",
+      "weak": "Rely solely on AdSense plus jarring 60-second mid-roll sponsor reads that viewers scrub right past.",
+      "strongLabel": "Stacked, retention-safe monetization",
+      "strong": "Layer 1: AdSense baseline → Layer 2: Entertaining integrated brand deals that protect retention → Layer 3: Owned product/offer that captures upside beyond RPM."
+    },
+    "takeaway": "Sponsorships should never sabotage the retention graph that generates your views, and RPM should be the floor—not the ceiling."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why does the production handbook emphasize that 'brand deals are content'?",
+      "options": [
+        "Because sponsors always write funnier scripts than creators",
+        "Because traditional disruptive mid-roll ad reads crater retention, whereas entertaining integrations protect AVD and convert better",
+        "Because YouTube bans traditional sponsorships",
+        "Because integrated deals require no disclosure"
+      ],
+      "correctIndex": 1,
+      "explanation": "If a sponsor segment breaks pacing, viewers drop off or skip, hurting video distribution. Treating the integration like entertaining content protects retention."
+    },
+    {
+      "id": "q2",
+      "question": "In the multi-layer monetization stack, what role does each layer play?",
+      "options": [
+        "AdSense is for scale, sponsors are optional, and products are only for merch",
+        "Platform ads provide baseline cash, integrated sponsorships add margin, and owned products scale beyond platform ad rates",
+        "Owned products replace the need to publish good videos",
+        "All three layers should be merged into a single metric"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each layer compounds on top of the previous one and should be measured separately so you can spot strengths and weak links."
+    }
+  ],
+  "notesPrompt": "Map your 3-layer monetization plan (Layer 1: platform baseline, Layer 2: retention-safe sponsor format you'd actually enjoy filming, Layer 3: a future owned offer that fits your audience).",
   "sources": [
     {
-      "title": "How to Succeed in MrBeast Production \u2014 Brand Deals Are Content",
+      "title": "How to Succeed in MrBeast Production — Brand Deals Are Content",
       "url": "https://www.danielscrivner.com/how-to-succeed-in-mrbeast-production-summary/",
       "date": "2025-08-16"
     },
     {
-      "title": "The Verge \u2014 Content vs Commerce at Beast Industries",
+      "title": "The Verge — Content vs Commerce at Beast Industries",
       "url": "https://www.theverge.com/command-line-newsletter/626330/mrbeast-business-youtube-feastables-fundraising",
       "date": "2025-03"
     },
     {
-      "title": "Bloomberg \u2014 chocolate vs video economics",
+      "title": "Bloomberg — chocolate vs video economics",
       "url": "https://www.bloomberg.com/news/articles/2025-03-10/mrbeast-makes-more-money-from-feastables-chocolate-than-youtube",
       "date": "2025-03-10"
     }

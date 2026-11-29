@@ -1,28 +1,77 @@
 {
   "slug": "packaging-before-production",
+  "order": 2,
+  "stage": "foundation",
   "title": "Lock title and thumbnail before you shoot",
   "category": "viral",
-  "claim": "Title and thumbnail set viewer expectations; production exists to deliver that promise\u2014so packaging comes before cameras roll.",
-  "whyItWorks": "The production handbook argues that title and thumbnail are critical components: they define what the first minute must show. Chucky Appleby (MrBeast thumbnail lead) told YouTube the same\u2014the team designs title and thumbnail even before shooting, and trust collapses if the open does not match the click.",
+  "estimatedMinutes": 5,
+  "difficulty": "Foundational",
+  "tags": ["Packaging", "Thumbnails", "Pre-Production", "Expectations"],
+  "claim": "Title and thumbnail set viewer expectations; production exists to deliver that promise—so packaging comes before cameras roll.",
+  "whyItWorks": "The production handbook argues that title and thumbnail are critical components: they define what the first minute must show. Chucky Appleby (MrBeast thumbnail lead) told YouTube the same—the team designs title and thumbnail even before shooting, and trust collapses if the open does not match the click.",
   "howToApply": [
     "Do not greenlight a shoot without a working title + thumbnail sketch the whole team can see.",
-    "Write the first 30\u201360 seconds as a direct answer to the package promise.",
-    "If production reality changes (set color, prop, scale), update the thumbnail\u2014do not hope viewers will not notice.",
+    "Write the first 30–60 seconds as a direct answer to the package promise.",
+    "If production reality changes (set color, prop, scale), update the thumbnail—do not hope viewers will not notice.",
     "Treat packaging as a shared document: creative, talent, and editors must know the expectation they are delivering."
   ],
+  "commonMistakes": [
+    "Filming first and scrambling on upload day to invent a title/thumbnail from random screenshots.",
+    "Keeping a pre-shoot thumbnail mockup even after the real prop, set, or outcome changed during filming.",
+    "Letting the thumbnail artist and video editor work in silos so the opening footage feels disconnected from the click.",
+    "Greenlighting a shoot when nobody can summarize the visual frame of the thumbnail in one glance."
+  ],
+  "breakdown": {
+    "title": "Packaging-First Workflow (Appleby / Handbook)",
+    "context": "In his YouTube Creators interview, Chucky Appleby explained that the packaging team works before cameras roll. Every visual element in the thumbnail acts as a contract with the viewer that the shoot and edit must fulfill.",
+    "contrast": {
+      "weakLabel": "Shoot-first workflow",
+      "weak": "Film a broad vlog or challenge, edit 15 minutes of footage, then try to slap a dramatic thumbnail on it hours before publishing.",
+      "strongLabel": "Package-first workflow",
+      "strong": "Sketch the exact thumbnail frame and title first, confirm the shoot can visually deliver that exact moment, and capture dedicated thumbnail assets on set."
+    },
+    "takeaway": "If you cannot design a compelling thumbnail before shooting, the concept usually isn't sharp enough to film yet."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Midway through filming, a key prop breaks and you replace it with a visibly different setup. What should happen to the pre-designed thumbnail?",
+      "options": [
+        "Keep the original thumbnail because it looked more exciting",
+        "Update the thumbnail to match the real footage so viewer expectations and trust stay intact",
+        "Hide the prop in the first minute so viewers forget the thumbnail",
+        "Blur the background so nobody compares the two"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both the attributed handbook and Chucky Appleby emphasize that packaging sets a viewer expectation. Mismatching what viewers see after clicking breaks trust and drives early exits."
+    },
+    {
+      "id": "q2",
+      "question": "Why does locking packaging before production help the editor and camera operator, not just CTR?",
+      "options": [
+        "It guarantees the video will be shorter",
+        "It aligns the entire shoot and first 30–60 seconds around delivering the exact promise that earned the click",
+        "It eliminates the need for A/B testing later",
+        "It reduces camera storage requirements"
+      ],
+      "correctIndex": 1,
+      "explanation": "A shared title + thumbnail brief tells everyone what the opening minute must establish and pay off."
+    }
+  ],
+  "notesPrompt": "Draft your next video's working title and describe the exact 1-second thumbnail frame BEFORE you hit record. What real shot proves it in the first 30 seconds?",
   "sources": [
     {
-      "title": "How to Succeed in MrBeast Production \u2014 Scrivner summary",
+      "title": "How to Succeed in MrBeast Production — Scrivner summary",
       "url": "https://www.danielscrivner.com/how-to-succeed-in-mrbeast-production-summary/",
       "date": "2025-08-16"
     },
     {
-      "title": "Social Media Today \u2014 YouTube interview coverage of Chucky Appleby",
+      "title": "Social Media Today — YouTube interview coverage of Chucky Appleby",
       "url": "https://www.socialmediatoday.com/news/youtube-shares-insights-mrbeasts-team-creates-compelling-thumbnail/709817/",
       "date": "2024-03-08"
     },
     {
-      "title": "YouTube Creators \u2014 Thumbnail discussion with Chucky and Todd",
+      "title": "YouTube Creators — Thumbnail discussion with Chucky and Todd",
       "url": "https://www.youtube.com/watch?v=HP-rqigfw2s",
       "date": "2024-03"
     }

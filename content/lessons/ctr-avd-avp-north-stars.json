@@ -1,24 +1,73 @@
 {
   "slug": "ctr-avd-avp-north-stars",
+  "order": 1,
+  "stage": "foundation",
   "title": "CTR, AVD, and AVP are the three north stars",
   "category": "viral",
-  "claim": "Every production decision should serve click-through rate, average view duration, and average view percentage\u2014the three YouTube metrics that decide whether a video travels.",
+  "estimatedMinutes": 5,
+  "difficulty": "Foundational",
+  "tags": ["CTR", "AVD", "AVP", "Retention", "Metrics"],
+  "claim": "Every production decision should serve click-through rate, average view duration, and average view percentage—the three YouTube metrics that decide whether a video travels.",
   "whyItWorks": "In the internal production handbook attributed to Jimmy Donaldson, years of studying YouTube boil down to CTR (how often people click the package), AVD (how long they stay), and AVP (what share of the video they watch). Packaging drives discovery; retention graphs decide whether the algorithm keeps pushing. Shared metric language keeps creative, production, and editing optimizing the same outcome instead of Hollywood production values.",
   "howToApply": [
     "Write CTR, AVD, and AVP on the brief for every upload before you shoot.",
-    "After each upload, review the retention graph and note the first big drop\u2014fix that minute next time.",
+    "After each upload, review the retention graph and note the first big drop—fix that minute next time.",
     "Reject ideas that look impressive in a studio but would not improve CTR or early retention on a phone feed.",
     "When arguing about budget, ask which of the three metrics the spend is supposed to move."
   ],
+  "commonMistakes": [
+    "Optimizing for cinematic polish or studio prestige that viewers cannot feel on a small mobile screen.",
+    "Treating CTR in isolation: a clicky package that causes an early retention cliff kills overall distribution.",
+    "Reading total view count as a post-mortem without inspecting the retention curve to see where people actually left.",
+    "Spending production hours on middle-of-video details before fixing the packaging and first-minute retention."
+  ],
+  "breakdown": {
+    "title": "Hollywood Craft vs. YouTube Metric Discipline",
+    "context": "The attributed production handbook explicitly contrasts traditional film/TV instincts with YouTube distribution mechanics. Film crews often default to lighting rigs, slow atmospheric intros, or set polish that add cost without moving CTR, AVD, or AVP.",
+    "contrast": {
+      "weakLabel": "Vanity production mindset",
+      "weak": "Spend two extra days perfecting an elaborate camera rig and 45-second cinematic title sequence that nobody clicked to see.",
+      "strongLabel": "North-star operator mindset",
+      "strong": "Audit every line item against CTR, AVD, and AVP—cut the slow intro, put budget into the visual hook, and fix the first retention drop."
+    },
+    "takeaway": "When everyone on a shoot shares the same three metrics, taste debates turn into testable hypotheses."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "A video gets a strong CTR right after upload, but viewers leave heavily in the first 45 seconds. Under the three north stars framework, what is the primary bottleneck?",
+      "options": [
+        "Upload time and posting frequency",
+        "AVD and AVP (early retention), which will stop the algorithm from pushing the video further",
+        "Camera resolution and color grading",
+        "Subscriber notification settings"
+      ],
+      "correctIndex": 1,
+      "explanation": "CTR gets the click, but AVD (average view duration) and AVP (average view percentage) determine whether YouTube keeps recommending the video. An early drop-off starves distribution."
+    },
+    {
+      "id": "q2",
+      "question": "Before approving an extra production expense on your next video, what is the sharpest filter from the handbook?",
+      "options": [
+        "Does it match what top film studios do?",
+        "Will it impress peers in the creator community?",
+        "Which of CTR, AVD, or AVP is this spend expected to move?",
+        "Is it cheaper than last month's video?"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tying spend directly to CTR, AVD, or AVP stops budget from leaking into off-camera or vanity polish that does not improve click or watch behavior."
+    }
+  ],
+  "notesPrompt": "Look at your last video (or next idea): what is your specific target for CTR, where was the biggest drop on your last retention graph, and what single change will you make?",
   "sources": [
     {
-      "title": "How to Succeed in MrBeast Production \u2014 transcript summary (Daniel Scrivner)",
+      "title": "How to Succeed in MrBeast Production — transcript summary (Daniel Scrivner)",
       "url": "https://www.danielscrivner.com/how-to-succeed-in-mrbeast-production-summary/",
       "date": "2025-08-16",
       "note": "Public summary/transcript of the leaked internal handbook; cite as attributed handbook content."
     },
     {
-      "title": "Simon Willison \u2014 How to succeed in MrBeast production (leaked PDF notes)",
+      "title": "Simon Willison — How to succeed in MrBeast production (leaked PDF notes)",
       "url": "https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/",
       "date": "2024-09-15"
     }

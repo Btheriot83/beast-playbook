@@ -1,28 +1,77 @@
 {
   "slug": "rule-of-100",
+  "order": 8,
+  "stage": "execution",
   "title": "The Rule of 100: iterate before you ask for advice",
   "category": "viral",
-  "claim": "Make 100 videos and improve one specific thing each time before seeking mentorship\u2014volume plus deliberate iteration beats theory.",
-  "whyItWorks": "On My First Million (episode 676, Feb 2025), Shaan Puri and Jimmy Donaldson discuss the Rule of 100: early videos will not get views; make 100, improve something every time, then ask questions. Most people never commit to that volume of improvement, so advice is wasted. The loop is practice \u2192 measurement \u2192 one change \u2192 repeat.",
+  "estimatedMinutes": 5,
+  "difficulty": "Foundational",
+  "tags": ["Rule of 100", "Iteration", "Volume", "Craft"],
+  "claim": "Make 100 videos and improve one specific thing each time before seeking mentorship—volume plus deliberate iteration beats theory.",
+  "whyItWorks": "On My First Million (episode 676, Feb 2025), Shaan Puri and Jimmy Donaldson discuss the Rule of 100: early videos will not get views; make 100, improve something every time, then ask questions. Most people never commit to that volume of improvement, so advice is wasted. The loop is practice → measurement → one change → repeat.",
   "howToApply": [
-    "Commit to a finite streak with a written \u201cone improvement\u201d note after each upload.",
+    "Commit to a finite streak with a written “one improvement” note after each upload.",
     "Pick only one craft lever per video so you can tell what moved the needle.",
     "Defer asking for feedback until you can show a streak of deliberate iterations.",
     "Keep a short changelog: what you changed and what CTR/retention did next."
   ],
+  "commonMistakes": [
+    "Publishing 100 identical videos without deliberately upgrading one craft lever each time (mindless reps ≠ iteration).",
+    "Trying to overhaul 8 variables at once so you get burned out or cannot tell what improved CTR/retention.",
+    "Consuming endless advice and asking mentors for shortcuts after only 3–5 uploads.",
+    "Quitting when early uploads get almost no views—forgetting that low-view uploads are cheap practice reps."
+  ],
+  "breakdown": {
+    "title": "Deliberate Iteration Loop (My First Million, Ep. 676)",
+    "context": "In his Feb 2025 conversation with Shaan Puri on My First Million, Jimmy laid out why most advice is wasted early: creators haven't built the base of 100 deliberate reps where each video sharpens one concrete element.",
+    "contrast": {
+      "weakLabel": "Theory-heavy / stagnant reps",
+      "weak": "Upload 4 videos, get 80 views, watch 40 hours of algorithm tutorials, and ask for channel reviews without shipping.",
+      "strongLabel": "Rule of 100 iteration loop",
+      "strong": "Ship 100 videos with a single logged upgrade per upload (Video 1: cleaner audio → Video 2: tighter 10s hook → Video 3: simpler thumbnail) and inspect the retention graph after every rep."
+    },
+    "takeaway": "One deliberate improvement per upload across 100 videos compounds faster than any advice thread. Use the Rule of 100 Log in the Creator Lab to track your streak."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "In the Rule of 100 discussed on My First Million, what makes the 100 videos actually work?",
+      "options": [
+        "Uploading 100 videos in a single week",
+        "Improving one specific thing on every single video rather than repeating the same habits 100 times",
+        "Spending more money on each video",
+        "Copying viral scripts word-for-word"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume alone can cement bad habits. The Rule of 100 works because each rep forces one concrete, observable upgrade."
+    },
+    {
+      "id": "q2",
+      "question": "Why is changing ONE craft lever per upload better than trying to fix everything at once?",
+      "options": [
+        "YouTube penalizes channels that change styles quickly",
+        "It makes it sustainable to ship consistently and lets you actually see which change moved CTR or retention",
+        "Viewers dislike high-quality videos early on",
+        "It reduces upload processing time"
+      ],
+      "correctIndex": 1,
+      "explanation": "Single-variable iteration keeps shipping momentum high and gives you clean feedback from your analytics."
+    }
+  ],
+  "notesPrompt": "What video number are you on right now, and what is the ONE craft lever you will upgrade on your very next upload? (Tip: log it in the Creator Lab's Rule of 100 tracker.)",
   "sources": [
     {
-      "title": "My First Million \u2014 MrBeast interview (YouTube)",
+      "title": "My First Million — MrBeast interview (YouTube)",
       "url": "https://www.youtube.com/watch?v=eFKLymJpZS8",
       "date": "2025-02-13"
     },
     {
-      "title": "My First Million \u2014 episode page / show notes",
+      "title": "My First Million — episode page / show notes",
       "url": "https://www.mfmpod.com/mrbeast-shares-his-best-business-advice/",
       "date": "2025-02-13"
     },
     {
-      "title": "Apple Podcasts \u2014 My First Million ep. 676",
+      "title": "Apple Podcasts — My First Million ep. 676",
       "url": "https://podcasts.apple.com/ca/podcast/mrbeast-shares-his-best-business-advice/id1469759170?i=1000691848444",
       "date": "2025-02-13"
     }

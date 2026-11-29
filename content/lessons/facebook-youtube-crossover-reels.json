@@ -1,0 +1,80 @@
+{
+  "slug": "facebook-youtube-crossover-reels",
+  "order": 16,
+  "stage": "facebook",
+  "title": "Same viral craft fuels YouTube & Facebook Reels (2024–2026 crossover)",
+  "category": "viral",
+  "estimatedMinutes": 5,
+  "difficulty": "Tactical",
+  "tags": ["Facebook", "Reels", "Cross-Platform", "Hooks", "2024-2026"],
+  "claim": "Yes—the core viral physics (specific concept, 1-second hook, honest payoff, retention pacing) are the same on YouTube and Facebook; only the native packaging and 2025–2026 originality rules change.",
+  "whyItWorks": "Every high-performing YouTube concept already solves the hardest problem: an unmistakable premise and tight early retention. When you cut that same original shoot into clean 9:16 Facebook Reels (and native landscape uploads), you capture Meta's AI-driven discovery feed without starting ideation from scratch. In 2025, Meta cracked down hard on unoriginal reposts and third-party watermarks—meaning filming your own sharp YouTube-grade footage gives you a direct algorithmic advantage on Facebook over aggregator pages.",
+  "howToApply": [
+    "Design every core shoot so its single strongest 20–60 second payoff beat can stand alone as a clean vertical Facebook Reel.",
+    "Export watermark-free native masters (never rip a TikTok or YouTube Shorts file with platform logos) and upload natively to your Facebook Page.",
+    "Make the first 2–3 seconds readable with sound OFF using clear on-screen action and bold captions—Facebook Feed viewers scroll silently before tapping audio.",
+    "Keep cross-posted clips genuinely yours: if you react or remix, add visible on-screen presence and original commentary to stay clear of Meta's 2025–2026 unoriginal-content filters."
+  ],
+  "commonMistakes": [
+    "Dumping a slow, wide 16:9 YouTube intro onto Facebook Reels where silent-scroll viewers swipe away in under 2 seconds.",
+    "Cross-posting videos with visible TikTok or third-party watermarks—which triggers distribution suppression.",
+    "Letting an aggregator page scrape or repost unedited clips instead of posting original footage natively from your own Public Page.",
+    "Treating Facebook as a lazy link-dump ('Watch my new YouTube video at this link!')—outbound links get far less Feed distribution than native Reels and videos."
+  ],
+  "breakdown": {
+    "title": "YouTube vs. Facebook Reels: What Stays Identical vs. What Adapts",
+    "context": "Meta's 2025 Creator blog on combating unoriginal content confirmed that Facebook actively suppresses duplicate/unoriginal uploads and rewards authentic, original Reels—making original creator footage shot with MrBeast-style hook discipline a natural multi-platform multiplier.",
+    "contrast": {
+      "weakLabel": "Lazy link-drop or watermarked rip",
+      "weak": "Share a bare YouTube link on your Facebook Page—or re-upload a watermarked clip that takes 12 seconds to get to the point.",
+      "strongLabel": "Native 1-shoot → 2-platform workflow",
+      "strong": "Keep the exact same extreme concept and retention pacing; export a clean 9:16 Reel starting right on the visual hook with bold silent-read captions and upload natively to Facebook."
+    },
+    "takeaway": "You do not need two completely separate creative brains. Master the YouTube fundamentals (concept, hook, retention, honesty), then package natively for Facebook's silent autoplay feed."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What carries over directly from YouTube to Facebook Reels without changing, and what MUST adapt?",
+      "options": [
+        "Nothing carries over—Facebook requires completely different clickbait tactics",
+        "Core craft (specific concept, instant visual hook, honest payoff, retention pacing) stays the same; format adapts to native 9:16 watermark-free uploads with sound-off readable opening frames",
+        "Only YouTube links should be posted on Facebook Pages",
+        "You should slow down the intro on Facebook to 60 seconds"
+      ],
+      "correctIndex": 1,
+      "explanation": "Human attention physics are shared across platforms, while Facebook's silent-autoplay Feed and 2025–2026 originality enforcement reward native, watermark-free framing."
+    },
+    {
+      "id": "q2",
+      "question": "Under Meta's 2025–2026 originality crackdown, why does shooting your own YouTube-grade footage give your Facebook Page a structural edge?",
+      "options": [
+        "Meta guarantees 1 million views to every YouTube creator",
+        "Meta suppresses duplicate/unoriginal reposts and removes monetization from repeat aggregators while prioritizing original creators",
+        "Facebook no longer allows videos under 10 minutes",
+        "YouTube thumbnails automatically sync to Facebook"
+      ],
+      "correctIndex": 1,
+      "explanation": "As Meta demotes copycat aggregators and duplicate uploads, creators who own their original shoots win both reach and monetization eligibility."
+    }
+  ],
+  "notesPrompt": "Take your next YouTube video concept and write down the exact 30-second vertical beat you will cut as a native, sound-off-readable Facebook Reel.",
+  "sources": [
+    {
+      "title": "Meta / Facebook Creators — Combating Unoriginal Content on Facebook",
+      "url": "https://creators.facebook.com/blog/combating-unoriginal-content/",
+      "date": "2025-07",
+      "note": "Official Meta policy update on original vs. unoriginal Reels, duplicate suppression, and monetization eligibility."
+    },
+    {
+      "title": "TechCrunch — Following YouTube, Meta announces crackdown on unoriginal Facebook content",
+      "url": "https://techcrunch.com/2025/07/14/following-youtube-meta-announces-crackdown-on-unoriginal-facebook-content/",
+      "date": "2025-07-14"
+    },
+    {
+      "title": "Meta Newsroom — Monetize Your Content With Facebook's New Streamlined Program",
+      "url": "https://about.fb.com/news/2024/10/monetize-content-facebooks-new-streamlined-program/",
+      "date": "2024-10"
+    }
+  ]
+}

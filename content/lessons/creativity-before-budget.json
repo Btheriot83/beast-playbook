@@ -1,18 +1,67 @@
 {
   "slug": "creativity-before-budget",
-  "title": "Ideas don\u2019t need money\u2014creativity saves money",
+  "order": 7,
+  "stage": "execution",
+  "title": "Ideas don’t need money—creativity saves money",
   "category": "viral",
+  "estimatedMinutes": 4,
+  "difficulty": "Tactical",
+  "tags": ["Creativity", "Constraints", "Budget", "Ideation"],
   "claim": "Constraints and creativity often beat throwing cash at a problem; better ideas can cost less and perform better.",
-  "whyItWorks": "The production handbook\u2019s \u201cCreativity Saves Money\u201d section uses a gaming-prize example: a year\u2019s supply of Doritos can be funnier and far cheaper than a large cash prize. Teams default to spending when they want \u201ccooler,\u201d but creative reframing can cut cost while improving the bit.",
+  "whyItWorks": "The production handbook’s “Creativity Saves Money” section uses a gaming-prize example: a year’s supply of Doritos can be funnier and far cheaper than a large cash prize. Teams default to spending when they want “cooler,” but creative reframing can cut cost while improving the bit.",
   "howToApply": [
     "Before raising budget, force three cheaper creative alternatives that still serve the title/thumbnail promise.",
-    "Ask \u201cwhat would be funnier or more memorable for 1/10th the cost?\u201d",
-    "Track dollars that never appear on camera\u2014challenge any large off-camera spend.",
-    "Reinvest savings into the next packaging test or retention experiment\u2014not lifestyle."
+    "Ask “what would be funnier or more memorable for 1/10th the cost?”",
+    "Track dollars that never appear on camera—challenge any large off-camera spend.",
+    "Reinvest savings into the next packaging test or retention experiment—not lifestyle."
   ],
+  "commonMistakes": [
+    "Assuming you need a massive budget to make a compelling video, and using lack of money as an excuse not to brainstorm harder.",
+    "Throwing cash at a boring premise instead of fixing the underlying creative twist.",
+    "Spending heavily on behind-the-scenes gear or logistics that never improve what viewers actually see or feel.",
+    "Forgetting that absurd, specific, relatable props often create stronger comedic contrast than generic cash prizes."
+  ],
+  "breakdown": {
+    "title": "The Handbook's Year-Supply-of-Doritos Reframe",
+    "context": "In the 'Creativity Saves Money' section of the attributed production handbook, the author highlights how teams lazily reach for a larger cash check when a funnier, more tangible prize wins the bit at a fraction of the price.",
+    "contrast": {
+      "weakLabel": "Default cash spend",
+      "weak": "Throw a large generic cash prize at a gaming challenge because 'bigger number = better video.'",
+      "strongLabel": "Creative constraint reframe",
+      "strong": "Offer a literal year's supply of Doritos—visibly funny, immediately concrete on camera, far cheaper, and often more memorable."
+    },
+    "takeaway": "Money is a blunt instrument. A sharper creative twist increases memorability AND leaves you capital for more shots on goal."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does the handbook's 'year's supply of Doritos' example illustrate?",
+      "options": [
+        "Snack sponsorships always beat cash",
+        "A funnier, more concrete creative twist can outperform a larger cash prize while costing far less",
+        "Gaming videos never work with cash prizes",
+        "You should avoid spending money on thumbnails"
+      ],
+      "correctIndex": 1,
+      "explanation": "Creative framing creates visual humor and memorability that raw dollars alone often fail to buy."
+    },
+    {
+      "id": "q2",
+      "question": "What habit helps prevent budget creep that doesn't improve video performance?",
+      "options": [
+        "Never buy props",
+        "Force three cheaper creative alternatives and challenge any spend that never shows up on camera",
+        "Cut video length in half",
+        "Hire a larger film crew to move faster"
+      ],
+      "correctIndex": 1,
+      "explanation": "Auditing off-camera spend and forcing cheaper creative options ensures every dollar directly serves the viewer experience."
+    }
+  ],
+  "notesPrompt": "Pick one upcoming video idea that feels expensive or hard to pull off. Write 3 cheaper, funnier, or more visual ways to deliver the same curiosity.",
   "sources": [
     {
-      "title": "How to Succeed in MrBeast Production \u2014 Creativity Saves Money",
+      "title": "How to Succeed in MrBeast Production — Creativity Saves Money",
       "url": "https://www.danielscrivner.com/how-to-succeed-in-mrbeast-production-summary/",
       "date": "2025-08-16"
     }

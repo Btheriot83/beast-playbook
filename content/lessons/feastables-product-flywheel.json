@@ -1,33 +1,82 @@
 {
   "slug": "feastables-product-flywheel",
+  "order": 13,
+  "stage": "flywheel",
   "title": "Owned CPG as the product flywheel on top of attention",
   "category": "money",
-  "claim": "Feastables shows how a creator can turn audience trust into a consumer brand that can out-earn the media division\u2014when the product is real and distribution scales.",
-  "whyItWorks": "Credible 2025 reporting on investor documents said Feastables generated roughly $250\u2013251M in sales and more than $20M profit in the prior year, while the media/content side posted similar sales but large losses. Jimmy\u2019s MFM interview also covers Feastables as a major focus. Attention \u2192 trusted brand \u2192 shelf distribution \u2192 cash beyond ad RPM. Numbers come from reporting on private documents\u2014treat as reported estimates, not audited public filings.",
+  "estimatedMinutes": 6,
+  "difficulty": "Operator",
+  "tags": ["CPG", "Feastables", "Distribution", "Product"],
+  "claim": "Feastables shows how a creator can turn audience trust into a consumer brand that can out-earn the media division—when the product is real and distribution scales.",
+  "whyItWorks": "Credible 2025 reporting on investor documents said Feastables generated roughly $250–251M in sales and more than $20M profit in the prior year, while the media/content side posted similar sales but large losses. Jimmy’s MFM interview also covers Feastables as a major focus. Attention → trusted brand → shelf distribution → cash beyond ad RPM. Numbers come from reporting on private documents—treat as reported estimates, not audited public filings.",
   "howToApply": [
     "Only extend into a product category where your audience already trusts your taste or values.",
-    "Use content to launch and reinforce product quality\u2014do not treat the product as a one-off merch drop.",
+    "Use content to launch and reinforce product quality—do not treat the product as a one-off merch drop.",
     "Plan distribution (retail, DTC, partners) as carefully as the launch video.",
     "Cite and sanity-check any revenue claims; never invent Feastables numbers for your own pitch."
   ],
+  "commonMistakes": [
+    "Treating an owned product like a quick white-label merch drop with weak repeat quality—which gets one spike and dies.",
+    "Assuming virality alone solves retail/DTC distribution, supply chain, and repeat purchase economics.",
+    "Launching in a category completely disconnected from your audience's daily habits or trust.",
+    "Quoting press estimates from private investor decks as audited fact without caveats."
+  ],
+  "breakdown": {
+    "title": "Merch Drop vs. Real Consumer Brand Flywheel",
+    "context": "Bloomberg, The Verge, and Fast Company reported on investor materials showing Feastables generating roughly $250–251M in reported sales and >$20M in profit (estimates from private documents), while Jimmy discussed Feastables as a core business focus on My First Million.",
+    "contrast": {
+      "weakLabel": "One-off merch mindset",
+      "weak": "Slap a logo on a generic item, push one frantic launch week, ignore product iteration and repeat distribution.",
+      "strongLabel": "Real product + distribution flywheel",
+      "strong": "Pick a repeat-purchase category aligned with audience demographics, invest in real product quality and shelf/DTC distribution, and use ongoing content to keep awareness compounding."
+    },
+    "takeaway": "Attention gives you an unfair launch advantage; product quality and real distribution decide whether buyers come back a second time."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What separates a durable creator-led product flywheel from a short-lived merch drop?",
+      "options": [
+        "Charging the highest possible price on day one",
+        "Genuine product quality, category fit with audience trust, and planned ongoing distribution (retail/DTC/partners) beyond launch day",
+        "Hiding the creator's involvement from customers",
+        "Relying exclusively on paid ads instead of content"
+      ],
+      "correctIndex": 1,
+      "explanation": "Content can spark initial trial, but real product quality and distribution turn trial into a repeatable consumer business."
+    },
+    {
+      "id": "q2",
+      "question": "How should you handle the reported Feastables revenue and profit figures cited in 2025 business press?",
+      "options": [
+        "Treat them as audited SEC filings",
+        "Treat them as credible press reporting on private investor materials (useful for structural lessons, not audited public numbers)",
+        "Round them up to make your own pitch deck look bigger",
+        "Assume every creator CPG brand hits the exact same margins"
+      ],
+      "correctIndex": 1,
+      "explanation": "Good operators preserve epistemic rigor: press reporting on private decks illustrates the business model, not audited public filings."
+    }
+  ],
+  "notesPrompt": "If you built a real repeat-use product for your target audience (digital or physical), what category naturally matches your content and how would distribution work beyond launch week?",
   "sources": [
     {
-      "title": "Bloomberg \u2014 Feastables vs YouTube monetization",
+      "title": "Bloomberg — Feastables vs YouTube monetization",
       "url": "https://www.bloomberg.com/news/articles/2025-03-10/mrbeast-makes-more-money-from-feastables-chocolate-than-youtube",
       "date": "2025-03-10"
     },
     {
-      "title": "The Verge \u2014 Beast Industries pitch-deck reporting",
+      "title": "The Verge — Beast Industries pitch-deck reporting",
       "url": "https://www.theverge.com/command-line-newsletter/626330/mrbeast-business-youtube-feastables-fundraising",
       "date": "2025-03"
     },
     {
-      "title": "My First Million \u2014 Feastables segment",
+      "title": "My First Million — Feastables segment",
       "url": "https://www.youtube.com/watch?v=eFKLymJpZS8",
       "date": "2025-02-13"
     },
     {
-      "title": "Fast Company \u2014 summary of Bloomberg Feastables figures",
+      "title": "Fast Company — summary of Bloomberg Feastables figures",
       "url": "https://www.fastcompany.com/91296813/mrbeast-chocolate-empire-making-more-money-than-youtube-channel",
       "date": "2025-03"
     }

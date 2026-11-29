@@ -1,23 +1,72 @@
 {
   "slug": "volume-packaging-tests",
+  "order": 4,
+  "stage": "foundation",
   "title": "High-volume packaging tests beat one clever guess",
   "category": "viral",
-  "claim": "Generate dozens of title/thumbnail concepts, then A/B test\u2014volume and evidence beat intuition.",
-  "whyItWorks": "Appleby described generating around 50 thumbnail/title concepts per video and hundreds of micro-variations. When YouTube\u2019s Thumbnail Test and Compare shipped, the team ran closed-mouth vs open-mouth tests across about 30 videos; closed mouth won on watch time every time. Packaging is a search problem: more options plus measurement.",
+  "estimatedMinutes": 5,
+  "difficulty": "Tactical",
+  "tags": ["A/B Testing", "Thumbnails", "Packaging", "Data"],
+  "claim": "Generate dozens of title/thumbnail concepts, then A/B test—volume and evidence beat intuition.",
+  "whyItWorks": "Appleby described generating around 50 thumbnail/title concepts per video and hundreds of micro-variations. When YouTube’s Thumbnail Test and Compare shipped, the team ran closed-mouth vs open-mouth tests across about 30 videos; closed mouth won on watch time every time. Packaging is a search problem: more options plus measurement.",
   "howToApply": [
-    "For each upload, force a brainstorm of 10\u201320 title/thumbnail pairs before picking a finalist.",
-    "Use YouTube\u2019s thumbnail A/B tools when available; otherwise rotate packages on older videos and watch CTR/AVD shifts.",
+    "For each upload, force a brainstorm of 10–20 title/thumbnail pairs before picking a finalist.",
+    "Use YouTube’s thumbnail A/B tools when available; otherwise rotate packages on older videos and watch CTR/AVD shifts.",
     "Change one variable at a time when testing so you learn why a winner won.",
-    "Budget time for packaging like a production task\u2014do not leave it for upload day."
+    "Budget time for packaging like a production task—do not leave it for upload day."
   ],
+  "commonMistakes": [
+    "Falling in love with your first clever title and shipping without exploring 10+ alternative angles.",
+    "Changing face expression, background, text, and composition all at once in a test—so you learn nothing transferable from the winner.",
+    "Judging a thumbnail test purely by raw clicks while ignoring watch-time share (YouTube's Test & Compare optimizes for watch time).",
+    "Assuming old creator folklore ('always open mouth!') stays true forever instead of re-testing with real data."
+  ],
+  "breakdown": {
+    "title": "The Closed-Mouth vs. Open-Mouth 30-Video Test",
+    "context": "Chucky Appleby shared in his YouTube interview that once YouTube's Thumbnail Test & Compare feature rolled out, the team questioned one of YouTube's longest-running assumptions—the classic 'shocked open-mouth' thumbnail face.",
+    "contrast": {
+      "weakLabel": "Unchallenged intuition",
+      "weak": "Keep using exaggerated open-mouth thumbnails forever because they worked years ago and feel 'YouTube-native.'",
+      "strongLabel": "Systematic single-variable testing",
+      "strong": "Test closed-mouth vs. open-mouth across ~30 videos; observe closed-mouth winning on watch time every single time, and update the playbook."
+    },
+    "takeaway": "Intuition generates hypotheses; high-volume variations plus controlled tests reveal what audiences actually watch."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "In Chucky Appleby's account of testing closed-mouth vs. open-mouth thumbnails across ~30 videos, what was the result?",
+      "options": [
+        "Open-mouth won 80% of the time",
+        "Results were completely random with no pattern",
+        "Closed-mouth won on watch time every time",
+        "Thumbnails without faces beat both"
+      ],
+      "correctIndex": 2,
+      "explanation": "Running structured tests overturned long-standing intuition: closed-mouth variants won on watch time across all ~30 tested videos."
+    },
+    {
+      "id": "q2",
+      "question": "Why should you isolate one major variable at a time during a thumbnail A/B test?",
+      "options": [
+        "Because YouTube only allows two colors per test",
+        "So you actually learn which visual lever drove the lift and can apply it to future videos",
+        "Because changing multiple elements lowers video resolution",
+        "So the test finishes in under 5 minutes"
+      ],
+      "correctIndex": 1,
+      "explanation": "If you test completely unrelated designs, you only know which image won today—not the principle you can repeat across your next 20 uploads."
+    }
+  ],
+  "notesPrompt": "List 5–10 distinct title/thumbnail angles for your next video and name ONE variable you want to A/B test (e.g., expression, object zoom, or background simplicity).",
   "sources": [
     {
-      "title": "Social Media Today \u2014 Chucky Appleby thumbnail insights",
+      "title": "Social Media Today — Chucky Appleby thumbnail insights",
       "url": "https://www.socialmediatoday.com/news/youtube-shares-insights-mrbeasts-team-creates-compelling-thumbnail/709817/",
       "date": "2024-03-08"
     },
     {
-      "title": "YouTube Creators \u2014 Thumbnail discussion with Chucky and Todd",
+      "title": "YouTube Creators — Thumbnail discussion with Chucky and Todd",
       "url": "https://www.youtube.com/watch?v=HP-rqigfw2s",
       "date": "2024-03"
     }

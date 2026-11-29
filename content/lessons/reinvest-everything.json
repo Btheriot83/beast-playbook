@@ -1,23 +1,72 @@
 {
   "slug": "reinvest-everything",
+  "order": 10,
+  "stage": "flywheel",
   "title": "Reinvest revenue into bigger content",
   "category": "money",
+  "estimatedMinutes": 5,
+  "difficulty": "Foundational",
+  "tags": ["Reinvestment", "Flywheel", "Compounding", "Capital"],
   "claim": "The growth flywheel is to pour ad and content revenue back into larger productions instead of extracting early profit.",
-  "whyItWorks": "On My First Million, Jimmy\u2019s \u201cReinvest everything\u201d chapter is explicit: put money back into videos rather than optimizing for short-term take-home. That matches the public pattern of rising production costs and spectacle scale. Attention compounds when quality and wow-factor keep rising\u2014then owned products ride that attention.",
+  "whyItWorks": "On My First Million, Jimmy’s “Reinvest everything” chapter is explicit: put money back into videos rather than optimizing for short-term take-home. That matches the public pattern of rising production costs and spectacle scale. Attention compounds when quality and wow-factor keep rising—then owned products ride that attention.",
   "howToApply": [
     "Set a reinvestment rule (e.g. a fixed % of platform revenue goes to the next production before profit draws).",
-    "Track production spend against retention and view outcomes\u2014not vanity production quality alone.",
+    "Track production spend against retention and view outcomes—not vanity production quality alone.",
     "Resist lifestyle inflation that freezes your ability to fund the next step-change video.",
-    "Treat \u201cgood enough / profitable enough\u201d content as a temporary plateau, not the end state."
+    "Treat “good enough / profitable enough” content as a temporary plateau, not the end state."
   ],
+  "commonMistakes": [
+    "Upgrading personal lifestyle as soon as early checks arrive, starving the channel of capital to level up ideas, editing, or packaging.",
+    "Reinvesting blindly into expensive cameras or studio decor instead of levers that actually move CTR, AVD, and concept scale.",
+    "Stopping growth once a video format is comfortably profitable—allowing hungrier creators to leapfrog your quality bar.",
+    "Conflating 'reinvest into better content' with reckless debt you cannot survive if an upload underperforms."
+  ],
+  "breakdown": {
+    "title": "The Reinvestment Flywheel (My First Million, ~43:00)",
+    "context": "In the 'Reinvest everything' chapter of the Feb 2025 My First Million interview, Jimmy broke down the core difference between creators who plateau early and those who build breakout scale: treating early revenue as fuel for better videos rather than personal profit.",
+    "contrast": {
+      "weakLabel": "Early cash-out plateau",
+      "weak": "Pocket early ad/sponsor revenue, keep production scale flat, and watch audience excitement gradually normalize.",
+      "strongLabel": "Compounding reinvestment loop",
+      "strong": "Commit a fixed share of channel revenue into stronger concepts, editors, thumbnail testing, and on-screen execution so each wave raises the ceiling."
+    },
+    "takeaway": "Reinvestment works when it feeds the north stars (CTR/AVD/AVP) and expands the attention base that future products can monetize."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "According to the reinvestment lesson, what happens when a creator extracts most early profit into personal lifestyle?",
+      "options": [
+        "The YouTube algorithm rewards higher personal margins",
+        "They cap their ability to fund step-change improvements in content quality and concept scale, causing growth to plateau",
+        "Sponsors pay higher rates to profitable solo creators",
+        "Production becomes automatically more creative"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pulling cash out too early starves the compounding loop that raises content quality and expands reach."
+    },
+    {
+      "id": "q2",
+      "question": "When reinvesting revenue back into your channel, how should you judge whether the spend was smart?",
+      "options": [
+        "By how expensive the equipment looks behind the scenes",
+        "By tracking spend against packaging, retention, and view outcomes rather than vanity polish",
+        "By spending 100% of every check regardless of concept quality",
+        "By matching another creator's exact budget"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reinvestment only compounds if the dollars actually improve what viewers click and stay to watch."
+    }
+  ],
+  "notesPrompt": "Define your personal reinvestment rule right now (e.g., % of creator income reinvested, and the first 2 bottlenecks—like editing, thumbnail tests, or props—it should fund).",
   "sources": [
     {
-      "title": "My First Million \u2014 Reinvest everything segment",
+      "title": "My First Million — Reinvest everything segment",
       "url": "https://www.youtube.com/watch?v=eFKLymJpZS8",
       "date": "2025-02-13"
     },
     {
-      "title": "My First Million episode page \u2014 show notes (~43:00 Reinvest)",
+      "title": "My First Million episode page — show notes (~43:00 Reinvest)",
       "url": "https://www.mfmpod.com/mrbeast-shares-his-best-business-advice/",
       "date": "2025-02-13"
     }

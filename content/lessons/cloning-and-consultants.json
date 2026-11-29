@@ -1,18 +1,67 @@
 {
   "slug": "cloning-and-consultants",
+  "order": 14,
+  "stage": "flywheel",
   "title": "Clone decision-makers; treat consultants as cheat codes",
   "category": "money",
-  "claim": "Scale taste by training people who internalize your decisions\u2014and skip years of failure by calling people who already solved the problem.",
-  "whyItWorks": "MFM covers \u201cCloning\u201d (training staff who shadow and absorb decision frameworks) and \u201cConsultants are a cheat code.\u201d The handbook repeats the consultant line: call whoever already made the world\u2019s largest X instead of rediscovering every failure mode. Cloning multiplies judgment inside the company; consultants import external reps overnight.",
+  "estimatedMinutes": 5,
+  "difficulty": "Operator",
+  "tags": ["Delegation", "Consultants", "Team", "Leverage"],
+  "claim": "Scale taste by training people who internalize your decisions—and skip years of failure by calling people who already solved the problem.",
+  "whyItWorks": "MFM covers “Cloning” (training staff who shadow and absorb decision frameworks) and “Consultants are a cheat code.” The handbook repeats the consultant line: call whoever already made the world’s largest X instead of rediscovering every failure mode. Cloning multiplies judgment inside the company; consultants import external reps overnight.",
   "howToApply": [
     "Document why you greenlight or kill ideas so a deputy can replay the logic without you.",
     "For any novel production problem, identify and call someone who has done an analog task before.",
-    "Budget consultant time as risk reduction on critical components\u2014not as vanity.",
+    "Budget consultant time as risk reduction on critical components—not as vanity.",
     "Have key people shadow packaging and retention reviews until they can run them alone."
   ],
+  "commonMistakes": [
+    "Delegating tasks with zero explanation of WHY you make specific creative calls—creating endless bottlenecks back to you.",
+    "Spending weeks reinventing a solved technical, legal, or production problem by trial-and-error instead of paying an expert for a 1-hour call.",
+    "Hiring generic 'strategy consultants' for vague advice instead of calling operators who have literally executed the exact analog problem.",
+    "Waiting until you have a huge team to write down your packaging and retention decision rules."
+  ],
+  "breakdown": {
+    "title": "Internal Taste Multiplication + External Speed Shortcuts",
+    "context": "Both the Feb 2025 My First Million interview ('Cloning' + 'Consultants are a cheat code') and the attributed handbook's 'USE CONSULTANTS' section separate two kinds of leverage: scaling recurring judgment internally and buying rare domain expertise externally.",
+    "contrast": {
+      "weakLabel": "Solo bottleneck + trial-and-error",
+      "weak": "Keep all creative taste inside your own head while spending weeks guessing how to pull off an unfamiliar stunt or workflow.",
+      "strongLabel": "Cloned frameworks + targeted experts",
+      "strong": "Record your greenlight/kill criteria so collaborators make the same calls you would, and call the exact specialist who already solved the hard one-off problem."
+    },
+    "takeaway": "Cloning scales recurring judgment inside your workflow; calling the right specialist buys years of painful trial-and-error in a single phone call."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "In the My First Million discussion, what does 'cloning' actually mean operationally?",
+      "options": [
+        "Copying another YouTuber's exact videos",
+        "Training people by having them shadow and internalize your decision frameworks so they can make the same quality calls without you",
+        "Using AI avatars to replace filming",
+        "Hiring only people with identical backgrounds"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cloning is about transferring taste and decision criteria—why you greenlight, cut, or iterate—so judgment scales beyond one person."
+    },
+    {
+      "id": "q2",
+      "question": "How does the handbook recommend using consultants?",
+      "options": [
+        "Hire generalist agencies to pick your video topics",
+        "Call someone who has already solved the exact analog problem so you skip avoidable failure modes",
+        "Avoid outside help so you learn every mistake firsthand",
+        "Only hire consultants after a video fails"
+      ],
+      "correctIndex": 1,
+      "explanation": "Targeted specialists who have already built or executed the exact analog problem compress learning curves and de-risk critical components."
+    }
+  ],
+  "notesPrompt": "Write down 3 non-negotiable rules you use to greenlight or kill a video (your first 'cloning' doc), plus 1 specialist type you'd call to shortcut your next tough problem.",
   "sources": [
     {
-      "title": "My First Million \u2014 Cloning and Consultants segments",
+      "title": "My First Million — Cloning and Consultants segments",
       "url": "https://www.youtube.com/watch?v=eFKLymJpZS8",
       "date": "2025-02-13"
     },
@@ -22,7 +71,7 @@
       "date": "2025-02-13"
     },
     {
-      "title": "How to Succeed in MrBeast Production \u2014 USE CONSULTANTS",
+      "title": "How to Succeed in MrBeast Production — USE CONSULTANTS",
       "url": "https://www.danielscrivner.com/how-to-succeed-in-mrbeast-production-summary/",
       "date": "2025-08-16"
     }
