@@ -1,0 +1,87 @@
+{
+  "slug": "multi-page-isolation-brand-architecture",
+  "order": 22,
+  "stage": "postiz",
+  "title": "Multi-Page Isolation & Brand Architecture: Scaling Niches Without Cross-Page Bleed",
+  "category": "viral",
+  "estimatedMinutes": 6,
+  "difficulty": "Operator",
+  "tags": ["Postiz", "Multi-Page", "Brand Architecture", "Facebook", "Agents"],
+  "claim": "Pilot 1 Page, 1 format, and 1 money path first—then scale additional Facebook Pages only inside strictly isolated per-Page workspaces with 1:1 Instagram Business pairing and a locked 1-page visual style guide.",
+  "whyItWorks": "Running multiple niche Facebook Pages inside one shared prompt or folder causes two simultaneous failures: voice bleed and severe LLM accuracy collapse. Postiz's synthesis of multi-agent content teams cites research showing LLM task accuracy drops from 66.5% (0 extra context) to 40.4% at 7.5k tokens and 25.9% at 30k tokens even with strong retrieval. Meanwhile, Adobe data cited in Postiz's aesthetic guide shows consistent visual systems lift organic reach 2–3×. Strict per-Page isolation—separate brief, locked palette/fonts, separate 40-post dedup ledger, separate draft/approved/archived folders, and 1:1 FB Page ↔ IG Business linking with blanket Meta auto-cross-posting turned OFF—protects both audience identity and Meta originality standing.",
+  "howToApply": [
+    "Prove 1 format and 1 money path on a single pilot Page before spinning up a multi-Page fleet.",
+    "Link each Facebook Page 1:1 with its own Instagram Business (not Personal) account via Facebook Page Desktop (Settings → Linked Accounts → Instagram) using full Page Admin permissions, and turn blanket Meta auto-cross-posting OFF.",
+    "Give every Page its own isolated workspace containing: page-brief.md (audience, money path, verified Meta Business Suite status), a 1-page style-guide.md (3 brand words, 1 main + 1 support + 1 neutral + max 1 accent color, 1–2 fonts max, reusable templates, explicit 'Things we won't do' anti-list), avoid-slop.md, and postiz-channels.md.",
+    "Maintain a per-Page content-log.md for 40-post / 30-day topic + hook deduplication (plus perceptual-hash image dedup Hamming < 5) and separate draft/ → approved/ → archived/ asset folders with usage-rights metadata; schedulers read ONLY from approved/."
+  ],
+  "commonMistakes": [
+    "Launching 5–10 unvalidated Facebook Pages at once before proving a repeatable creative loop on Page #1.",
+    "Stuffing multiple niche Pages' briefs and histories into one mega-prompt—degrading LLM output accuracy from 66.5% down toward 25.9% and blending Page voices.",
+    "Leaving blanket Meta auto-cross-posting ON, which fires unadapted posts across platforms and breaks intentional native scheduling.",
+    "Letting scheduling agents pull raw files out of draft/ folders or reusing identical copy/images across sibling Pages."
+  ],
+  "breakdown": {
+    "title": "Shared Mega-Agent Soup vs. Isolated Per-Page Workspace Architecture",
+    "context": "Across Postiz's 2026 multi-account case studies and brand-asset guides, the operators who scaled without getting throttled separated every Page's context, visual system, asset permissions, and channel pairing.",
+    "contrast": {
+      "weakLabel": "Shared mega-prompt & auto-cross-post",
+      "weak": "One giant 25k-token prompt writes for 5 unrelated Facebook Pages, pulls from one messy folder, and auto-blasts identical IG posts to Facebook.",
+      "strongLabel": "Strict per-Page isolation contract",
+      "strong": "Pilot 1 Page first; every Page gets its own narrow workspace, 1-page style guide, 1:1 IG Business link (auto-cross-post OFF), 40-post dedup ledger, and draft/ → approved/ → archived/ folder gate."
+    },
+    "takeaway": "Scale a fleet by cloning clean isolation boundaries—never by cramming five niches into one overloaded agent."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why must each Facebook Page run in its own isolated workspace rather than sharing one 30k-token master prompt across a fleet?",
+      "options": [
+        "Because Facebook blocks accounts created in the same browser",
+        "Because LLM task accuracy drops sharply as extra context bloats (66.5% → 40.4% at 7.5k tokens → 25.9% at 30k tokens), causing voice bleed and lower quality",
+        "Because Postiz only supports one Page per account",
+        "Because style guides cannot be saved as Markdown files"
+      ],
+      "correctIndex": 1,
+      "explanation": "Context bloat destroys writing precision and blurs distinct Page identities. Narrow, isolated per-Page workspaces keep accuracy and voice sharp."
+    },
+    {
+      "id": "q2",
+      "question": "When pairing a Facebook Page 1:1 with an Instagram Business account via Desktop Settings → Linked Accounts, how should blanket Meta auto-cross-posting be configured?",
+      "options": [
+        "Turned ON so every Instagram draft auto-posts everywhere immediately",
+        "Turned OFF so Postiz controls intentional, native per-platform cadence and draft review",
+        "Linked to a personal Instagram profile instead of Business",
+        "Shared across 3 different Facebook Pages at once"
+      ],
+      "correctIndex": 1,
+      "explanation": "1:1 Business pairing enables Trial Reels and clean channel management, while turning blanket auto-cross-posting OFF prevents accidental duplicate or unreviewed blasts."
+    }
+  ],
+  "notesPrompt": "List your pilot Page (and any planned sibling Pages). For Page #1, write its 3 brand words, locked palette/fonts, 1 money path, and 3 items for its 'Things we won't do' anti-list.",
+  "sources": [
+    {
+      "title": "Postiz — How to Build an AI Marketing Team With Grok Bot (context-length accuracy decay)",
+      "url": "https://postiz.com/blog/grok-bot-ai-marketing-team-ai-ugc-postiz",
+      "date": "2026-09-24",
+      "note": "Documents LLM task accuracy dropping 66.5% → 40.4% (7.5k tokens) → 25.9% (30k tokens) and role/workspace isolation."
+    },
+    {
+      "title": "Postiz — How Do I Connect My Instagram To Facebook: 2026 Guide",
+      "url": "https://postiz.com/blog/how-do-i-connect-my-instagram-to-facebook",
+      "date": "2026-04-26"
+    },
+    {
+      "title": "Postiz — Social Media Aesthetic: A Guide to Building Your Brand",
+      "url": "https://postiz.com/blog/social-media-aesthetic",
+      "date": "2026-04-25",
+      "note": "Covers 1-page style guides, 3 brand words, 'Things we won't do' anti-lists, and Adobe consistent-branding reach data."
+    },
+    {
+      "title": "Postiz — Marketing Asset Management: A Guide for Modern Teams",
+      "url": "https://postiz.com/blog/marketing-asset-management",
+      "date": "2026-04-27",
+      "note": "Covers draft/ → approved/ → archived/ folder isolation and rights/expiration metadata."
+    }
+  ]
+}

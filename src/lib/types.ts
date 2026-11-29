@@ -5,7 +5,8 @@ export type LessonStageId =
   | "packaging"
   | "execution"
   | "flywheel"
-  | "facebook";
+  | "facebook"
+  | "postiz";
 
 export type LessonDifficulty = "Foundational" | "Tactical" | "Operator";
 
@@ -106,9 +107,11 @@ export type IterationLever =
   | "Pacing / AVD"
   | "Concept Clarity"
   | "Creativity / Budget"
-  | "Sponsor / Monetization"
   | "Editing / Story"
-  | "FB Image / Share Trigger";
+  | "FB Image / Share Trigger"
+  | "Trial Reel / Opening Test"
+  | "Postiz / Distribution"
+  | "Sponsor / Monetization";
 
 export type IterationEntry = {
   id: string;
@@ -127,6 +130,47 @@ export type IterationEntry = {
   createdAt: string;
 };
 
+export type FleetMoneyPath =
+  | "Meta Content Monetization"
+  | "Owned Product / First-Comment Funnel"
+  | "Long-Form Video Funnel";
+
+export type FleetMetaStatus =
+  | "Not Checked"
+  | "Working Toward Eligibility"
+  | "Invited / Active"
+  | "Policy Flag";
+
+export type FleetReadinessChecks = {
+  igLinked1to1: boolean;
+  styleGuideLocked: boolean;
+  autoCrossPostOff: boolean;
+  postizDraftOnly: boolean;
+  aiLabelAndHumanComments: boolean;
+};
+
+export type FleetFourBucket = {
+  highViewsPaying: number;
+  highViewsNotPaying: number;
+  lowViewsPaying: number;
+  lowViewsNotPaying: number;
+  weeklyNote: string;
+};
+
+export type FleetPage = {
+  id: string;
+  name: string;
+  niche: string;
+  igHandle: string;
+  moneyPath: FleetMoneyPath;
+  metaStatus: FleetMetaStatus;
+  bufferDays: number;
+  checks: FleetReadinessChecks;
+  fourBucket: FleetFourBucket;
+  createdAt: string;
+  updatedAt: string;
+};
+
 export type PlaybookState = {
   version: 2;
   lessons: Record<string, LessonProgress>;
@@ -134,4 +178,5 @@ export type PlaybookState = {
   lastLessonSlug?: string;
   scorecards: VideoScorecard[];
   iterationLog: IterationEntry[];
+  fleetPages: FleetPage[];
 };

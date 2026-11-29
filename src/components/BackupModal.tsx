@@ -98,7 +98,7 @@ export function BackupControls({
         ) : null}
       </div>
 
-      <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+      <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-5">
         <div className="rounded-xl border border-subtle bg-surface-muted p-3">
           <p className="text-[11px] uppercase tracking-wider text-faint">
             Completed
@@ -129,6 +129,14 @@ export function BackupControls({
           </p>
           <p className="mt-1 text-lg font-semibold text-strong">
             {state.iterationLog.length}/100
+          </p>
+        </div>
+        <div className="rounded-xl border border-subtle bg-surface-muted p-3">
+          <p className="text-[11px] uppercase tracking-wider text-faint">
+            Fleet Pages
+          </p>
+          <p className="mt-1 text-lg font-semibold text-strong">
+            {(state.fleetPages ?? []).length}
           </p>
         </div>
       </div>

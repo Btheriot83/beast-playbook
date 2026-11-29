@@ -13,7 +13,7 @@ export type StageMeta = {
   shortName: string;
   subtitle: string;
   trackLabel: string;
-  accent: "violet" | "sky" | "emerald" | "blue";
+  accent: "violet" | "sky" | "emerald" | "blue" | "gold";
 };
 
 export const STAGES: StageMeta[] = [
@@ -66,6 +66,16 @@ export const STAGES: StageMeta[] = [
       "Multiply every shoot across Facebook Reels, thumbnail-grade viral Page images, and Meta’s unified Content Monetization program without triggering spam penalties.",
     trackLabel: "Lessons 19–21",
     accent: "blue",
+  },
+  {
+    id: "postiz",
+    number: 6,
+    name: "Module 6: Multi-Page Operations, Testing & Postiz Distribution",
+    shortName: "Multi-Page Ops & Postiz Distribution",
+    subtitle:
+      "Scale isolated multi-Page fleets with narrow anti-slop agents, two human gates, Instagram Trial Reels opening tests, Postiz Cloud draft-only pipelines, and weekly Four-Bucket analytics.",
+    trackLabel: "Lessons 22–26",
+    accent: "gold",
   },
 ];
 
@@ -179,6 +189,8 @@ export const ITERATION_LEVERS: IterationLever[] = [
   "Creativity / Budget",
   "Editing / Story",
   "FB Image / Share Trigger",
+  "Trial Reel / Opening Test",
+  "Postiz / Distribution",
   "Sponsor / Monetization",
 ];
 

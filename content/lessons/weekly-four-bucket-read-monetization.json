@@ -1,0 +1,86 @@
+{
+  "slug": "weekly-four-bucket-read-monetization",
+  "order": 26,
+  "stage": "postiz",
+  "title": "The Weekly Four-Bucket Read: Statistical Kill/Scale Rules & Monetization Routing",
+  "category": "money",
+  "estimatedMinutes": 6,
+  "difficulty": "Operator",
+  "tags": ["Postiz", "Analytics", "Monetization", "Four-Bucket", "Facebook"],
+  "claim": "Lock 1 clear money path per Page, pull weekly Postiz + native analytics against each Page's own 30-day rolling median, and route every format through the Four-Bucket Matrix with strict statistical discipline.",
+  "whyItWorks": "Most creators either chase vanity likes or kill promising formats on gut feel after two slow posts. Pairing Postiz post analytics (`postiz analytics:post <id>` / `GET /analytics/post/:postId` at 24h, 72h, and 7d) with each Page's own 30-day rolling median separates signal from noise. Sorting formats into four operational buckets—High Views + Paying, High Views + Not Paying, Low Views + Paying, Low Views + Not Paying—turns every weekly review into concrete next-week assignments instead of guesswork, while keeping monetization grounded in verified Meta Business Suite status or real owned-offer conversions.",
+  "howToApply": [
+    "Choose ONE primary money path per Page before scaling: (a) Meta unified Content Monetization (verified directly inside Meta Business Suite—never assumed), (b) an owned product/offer via first-comment or comment-keyword funnel, or (c) a funnel into long-form video.",
+    "Run a weekly analytics read at 24h, 72h, and 7d via Postiz + native Insights against that specific Page's own 30-day / 4-week rolling median—never comparing across different Pages or importing TikTok view thresholds.",
+    "Classify formats into the Four-Bucket Matrix: High Views + Paying → ship 3 structural variations; High Views + Not Paying → keep the hook, fix the CTA/offer/first comment or eligibility; Low Views + Paying → keep the angle, test 3 new openings; Low Views + Not Paying → retire & log why in failure-log.md.",
+    "Enforce statistical discipline: define a winner as ≥3× the Page's 30-day median (weighted by shares, saves, meaningful comments, and revenue—not vanity likes), require ≥6 posts before declaring a pattern and 3 consecutive winning weeks before changing default slots, change 1 variable at a time, and freeze live posts (no post-publish caption edits)."
+  ],
+  "commonMistakes": [
+    "Comparing a 2,000-follower niche Page against a 200,000-follower Page or importing TikTok's view thresholds instead of using each Page's own 30-day rolling median.",
+    "Treating High Views + Not Paying as a 'failed hook' and throwing away great attention instead of fixing the CTA, first comment, or monetization path.",
+    "Declaring a pattern after 2 posts or rewriting live captions after publishing—corrupting your own test data and distribution.",
+    "Assuming Meta Content Monetization is active without checking Meta Business Suite eligibility directly."
+  ],
+  "breakdown": {
+    "title": "Vanity-Likes Guessing vs. The Four-Bucket Weekly Decision Matrix",
+    "context": "Synthesized from Postiz's 2026 founder analytics workflows and Beast Playbook's monetization stack: attention and cash conversion are tracked on two axes so you fix the right bottleneck.",
+    "contrast": {
+      "weakLabel": "Gut-feel likes chasing",
+      "weak": "Glance at raw likes, kill a high-converting angle because views looked modest, or keep pumping a high-view format that earns $0 without fixing the funnel.",
+      "strongLabel": "Four-Bucket Matrix vs. 30-day Page median",
+      "strong": "High Views + Paying → 3 structural variations; High Views + Not Paying → fix CTA/offer/path; Low Views + Paying → test 3 new openings; Low Views + Not Paying → retire into failure-log.md. Require ≥6 posts for a pattern and 3 winning weeks to shift slots."
+    },
+    "takeaway": "Separate attention (views/shares/saves vs. 30-day median) from monetization (payouts/conversions)—then every week tells you whether to scale, fix the funnel, test new openings, or retire."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "A Facebook Page format lands in the 'Low Views + Paying/Converting' bucket against its 30-day median. What is the right weekly action?",
+      "options": [
+        "Retire the format immediately and never touch the topic again",
+        "Keep the proven angle and offer—and test 3 new openings to earn more views into that converting body",
+        "Change the product, audience, and posting time all in one week",
+        "Edit the live caption on last week's post"
+      ],
+      "correctIndex": 1,
+      "explanation": "Low Views + Paying proves the core angle and offer resonate with people who see it—the bottleneck is the opening hook, so keep the body and test 3 sharper openings."
+    },
+    {
+      "id": "q2",
+      "question": "What benchmark defines a real winner and a real pattern in the weekly read?",
+      "options": [
+        "Any post with 100 likes after 1 post",
+        "Winner = ≥3× that Page's own 30-day rolling median (weighted by shares, saves, meaningful comments & revenue); pattern = ≥6 posts; default slot change = 3 consecutive winning weeks",
+        "Matching whatever a random TikTok case study hit",
+        "1 viral spike on a sibling Page"
+      ],
+      "correctIndex": 1,
+      "explanation": "Measuring each Page against its own 30-day median and requiring ≥6 posts / 3 winning weeks stops you from chasing noise."
+    }
+  ],
+  "notesPrompt": "For your pilot Page, write its 1 chosen money path, its current 30-day median views/shares, and classify your last 4 posts into the Four-Bucket Matrix.",
+  "sources": [
+    {
+      "title": "Postiz — The $2.2M ARR SaaS Marketing Strategy (Postiz founder funnel & weekly metrics)",
+      "url": "https://postiz.com/blog/saas-marketing-strategy-chatgpt-astra-2-2m-arr",
+      "date": "2026-09-08",
+      "note": "Creator/founder-reported funnel metrics and routing attention into owned revenue."
+    },
+    {
+      "title": "Postiz — How a Creator Built an AI Content System That Hit 5M Impressions in 2 Weeks",
+      "url": "https://postiz.com/blog/ai-content-system-5m-impressions",
+      "date": "2026-05-08",
+      "note": "Creator-reported case study on weekly analytics feedback loops and iteration discipline."
+    },
+    {
+      "title": "Postiz — How to Turn Grok Bot Into Your App's Social Media Manager (7 Prompts + Full Setup)",
+      "url": "https://postiz.com/blog/grok-bot-ai-social-media-manager",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "Meta Newsroom — Monetize Your Content With Facebook's New Streamlined Program",
+      "url": "https://about.fb.com/news/2024/10/monetize-content-facebooks-new-streamlined-program/",
+      "date": "2024-10"
+    }
+  ]
+}

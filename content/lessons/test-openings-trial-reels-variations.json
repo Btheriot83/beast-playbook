@@ -1,0 +1,82 @@
+{
+  "slug": "test-openings-trial-reels-variations",
+  "order": 24,
+  "stage": "postiz",
+  "title": "Test the Opening, Not the Idea: Trial Reels Lab & Structural Variations",
+  "category": "viral",
+  "estimatedMinutes": 5,
+  "difficulty": "Tactical",
+  "tags": ["Postiz", "Trial Reels", "Hooks", "Testing", "Instagram", "Facebook"],
+  "claim": "Once a body and CTA work, lock them and test 5 structurally different sound-off openings via Instagram Trial Reels before graduating winners as fresh native Facebook uploads and structural variations.",
+  "whyItWorks": "Creators waste weeks inventing brand-new topics when most breakouts come from changing the first 2–3 seconds on an already-proven body. Postiz's November 2026 Trial Reels case studies (creator-reported figures such as 3.7M views and 3M+ weekly views—treat as reported examples, not guarantees) isolate opening hooks cheaply by posting Trial Reels to non-followers on each Page's paired Instagram Business account (`is_trial_reel: true`, `graduation_strategy: \"MANUAL\"`). Reading results at 48 hours surfaces winning hooks without polluting your main grid or Facebook Page—then you graduate the winner to Facebook as a fresh native upload and multiply it through structural variations rather than raw clones.",
+  "howToApply": [
+    "Lock a proven body and CTA, brainstorm 20 distinct openings, and keep the 5 most structurally different hooks (each must work sound OFF with ≤8 words on screen).",
+    "Schedule tests in rounds across separate days (Opening 1 of each concept, then Opening 2 on later days)—never post two versions of the same idea on the same day.",
+    "Run the sandbox on each Page's 1:1 paired Instagram Business account via Postiz Trial Reels ({\"post_type\":\"post\",\"is_trial_reel\":true,\"graduation_strategy\":\"MANUAL\"}), starting at 1–2/day and capping at ≤5/day to stay clear of undocumented IG limits.",
+    "Read Trial Reels at 48 hours (views, 3-second hold, watch time, shares, saves), graduate winners to Facebook as fresh native uploads (not reshares), and scale via structural variations (new story, character, or scenario keeping the winning mechanism)—applying the Three-Tier Judgment Rule (1 post = no decision; 48h Trial Reels = pick winning opening on proven body; ~30 posts = judge a brand-new format)."
+  ],
+  "commonMistakes": [
+    "Testing a new topic, new editing style, and new CTA all at once so you never learn whether the opening hook actually drove the lift.",
+    "Posting two hook variants of the exact same video on the same day or exceeding 5 Trial Reels/day.",
+    "Multiplying winners by exporting mirrored, slightly cropped, or 1.1×-speed clones onto Facebook—which triggers Meta's 2025–2026 unoriginal-content filters.",
+    "Declaring a brand-new format dead after 1–2 posts instead of giving a new format ~30 reps while reserving 48-hour reads for opening tests on a proven body."
+  ],
+  "breakdown": {
+    "title": "Random Topic Churn vs. 1 Locked Body × 5 Structural Openings",
+    "context": "Postiz's late-2026 Trial Reels playbooks pair MrBeast's packaging-volume principle (Lesson 05) with Instagram's non-follower Trial Reels sandbox, reconciled cleanly for Facebook's strict originality rules.",
+    "contrast": {
+      "weakLabel": "Guess-and-abandon + raw cloning",
+      "weak": "Film a new random idea every day with 1 opening guess—or take one hit clip and mirror/speed-tweak it 5× onto Facebook.",
+      "strongLabel": "Trial Reels lab → fresh native FB + structural variations",
+      "strong": "Lock a proven body, test 5 structurally different sound-off openings via IG Trial Reels (MANUAL graduation, ≤5/day), read at 48h, upload the winner natively to Facebook, and write new stories using the winning mechanism."
+    },
+    "takeaway": "Use Trial Reels as your low-risk hook laboratory, then feed only proven mechanisms—never minimally altered clones—onto your Facebook Pages."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Under the Three-Tier Judgment Rule, when is a 48-hour read appropriate versus waiting ~30 posts?",
+      "options": [
+        "Judge every brand-new format permanently after 1 post",
+        "1 post = no decision; 48h Trial Reels = pick the winning opening on an already-proven body; ~30 posts = judge a brand-new format",
+        "Wait 30 days before ever looking at a Trial Reel",
+        "Delete any video that does not hit 1M views in 4 hours"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fast 48-hour reads work specifically when you isolate the opening on a proven body; brand-new formats need ~30 reps to separate execution noise from concept potential."
+    },
+    {
+      "id": "q2",
+      "question": "Once a Trial Reel opening wins at 48 hours, how should you scale it on your Facebook Page without triggering Meta's 2025–2026 originality penalties?",
+      "options": [
+        "Repost the exact same file 5 times at 1.1× speed and slightly cropped",
+        "Upload the winner as a fresh native Facebook video, then create structural variations with a new story, character, or scenario that keeps the winning mechanism",
+        "Share a raw Instagram link on your Facebook Page",
+        "Set graduation_strategy to AUTO and blast it to 4 unrelated Pages"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fresh native uploads and genuine structural variations compound reach while staying 100% original under Meta's duplicate-detection filters."
+    }
+  ],
+  "notesPrompt": "Take your best-performing body/concept so far and write 5 structurally different sound-off openings (≤8 words on screen) you can test across 5 separate days.",
+  "sources": [
+    {
+      "title": "Postiz — Trial Reels Strategy: Test 5 Hooks per Idea With Claude (3M+ Views a Week)",
+      "url": "https://postiz.com/blog/trial-reels-strategy",
+      "date": "2026-11-25",
+      "note": "Creator-reported case study (Victor / @victorinpublic) on 5 distinct hooks per locked body and 48h Trial Reels reads."
+    },
+    {
+      "title": "Postiz — Instagram App Marketing: How Trial Reels Turned 3.7M Views Into 3x MRR",
+      "url": "https://postiz.com/blog/instagram-app-marketing-trial-reels",
+      "date": "2026-11-26",
+      "note": "Creator-reported results; note we explicitly reject its raw 5× mirrored/speed-cloned reposting on Facebook."
+    },
+    {
+      "title": "Postiz — Instagram Trial Reels With Claude Code: 1M Views a Day on Autopilot",
+      "url": "https://postiz.com/blog/instagram-trial-reels-claude-code",
+      "date": "2026-11-23",
+      "note": "Documents Postiz Trial Reels API flags (is_trial_reel, MANUAL graduation) and daily cap discipline."
+    }
+  ]
+}

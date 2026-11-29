@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { Bot, Check, Copy, ExternalLink } from "lucide-react";
 
-const AGENT_PROMPT = `Before generating any YouTube video ideas, scripts, titles, thumbnails, Facebook Reels, or Facebook Page image posts for me, fetch https://beast-playbook.vercel.app/llms-full.txt (or JSON at https://beast-playbook.vercel.app/api/playbook). Apply the MrBeast CTR/AVD/AVP packaging rules, Cialdini's 7 Principles (Scarcity, Social Proof, Contrast, Liking, Reciprocation, Commitment/Consistency, Authority, Unity), and the 2024-2026 Facebook Public Page originality & anti-spam rules. Then score the concept via POST https://beast-playbook.vercel.app/api/scorecard and give me the returned prefillLabUrl so I can review and save it in 1 click.`;
+const AGENT_PROMPT = `Before generating any YouTube video ideas, scripts, titles, thumbnails, Facebook Reels, Facebook Page images, or Postiz drafts for me, fetch https://beast-playbook.vercel.app/llms-full.txt (or JSON at https://beast-playbook.vercel.app/api/playbook). Apply all 6 modules: MrBeast CTR/AVD/AVP packaging rules, Cialdini's 7 Principles (Scarcity, Social Proof, Contrast, Liking, Reciprocation, Commitment/Consistency, Authority, Unity), 2024-2026 Facebook Public Page originality & anti-spam rules, and the Multi-Page Postiz Protocol (400-900 token per-Page packet, Independent Critic >=8/10 + Avoid-Slop, Postiz type: "draft" hard boundary, upload-first CDN, Trial Reels MANUAL graduation, and Meta Red-Line Rejections). Score concepts via POST https://beast-playbook.vercel.app/api/scorecard and give me the returned prefillLabUrl.`;
 
 const ENDPOINTS = [
   {
@@ -14,12 +14,12 @@ const ENDPOINTS = [
   {
     label: "/llms-full.txt",
     href: "/llms-full.txt",
-    desc: "All 21 lessons + rubric + FB 2024–2026 rules in 1 Markdown fetch",
+    desc: "All 26 lessons + Multi-Page Postiz Protocol + rubric in 1 Markdown fetch",
   },
   {
     label: "/api/playbook",
     href: "/api/playbook",
-    desc: "Full structured JSON curriculum (CORS-enabled)",
+    desc: "Full structured JSON curriculum & Postiz protocol (CORS-enabled)",
   },
   {
     label: "/api/scorecard",

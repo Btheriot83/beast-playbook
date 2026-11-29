@@ -1,0 +1,92 @@
+{
+  "slug": "postiz-distribution-meta-guardrails",
+  "order": 25,
+  "stage": "postiz",
+  "title": "Postiz Distribution Engineering & Meta 2025–2026 Survival Guardrails",
+  "category": "money",
+  "estimatedMinutes": 7,
+  "difficulty": "Operator",
+  "tags": ["Postiz", "API", "MCP", "Facebook", "Monetization", "Compliance"],
+  "claim": "Use Postiz Cloud with upload-first CDN staging, 30 req/hr batching, ISO UTC prime-time scheduling, first-comment links, 3-way dedup, and strict Meta 2025–2026 red-line rejections so automation scales cash flow without risking Page bans.",
+  "whyItWorks": "Operational sloppiness—not bad ideas—breaks automated multi-Page fleets. Postiz's May 2026 creator walkthrough documented ~5 hours/week lost to self-hosted Docker OAuth refresh failures, full media disks, and silent crashes—making Postiz Cloud the sane default. Meanwhile, Meta's April and July 2025 enforcement sweeps permanently demonetize or throttle entire Pages that import aggressive TikTok/IG growth hacks (ripped Shorts, mirrored reposts, identical cross-Page blasts, device farms, or spammy captions). Treating distribution as clean engineering protects the exact monetization eligibility your creative engine works to earn.",
+  "howToApply": [
+    "Connect Postiz Cloud via OAuth MCP (https://mcp.postiz.com/mcp-oauth-dynamic) or Public REST (/public/v1 with raw Authorization header stored as a secret—never pasted in chat). Run integrationList + integrationSchema first and cache IDs in postiz-channels.md.",
+    "Enforce the upload-first rule (POST /public/v1/upload or postiz upload <file> → pass persistent HTTPS .path, never local paths or expiring S3 URLs), pack batches cleanly under the 30 req/hr cap, convert US prime hours (09:00–21:00) to ISO 8601 UTC, default every agent to type: 'draft', and route outbound links into the first comment (~15 min delay via -c 'main' -c 'reply', never in the caption).",
+    "Run a 3-way duplicate guard (local/Notion status, stored Postiz ID, live Postiz queue), write Postiz ID back, handle 400/401/413/429 errors explicitly, and NEVER silently retry failed publishes—alert a human same day.",
+    "Operate clean multi-Page cadence: 1–2 posts/day/Page (max 3/day reviewed on mature Pages), ≥3–4h spacing, staggered across Pages with ±60–90 min jitter, ≥7-day approved buffer (alert <3 days / 6 posts), never repeating the same pillar or visual format twice in one day, Facebook AI label ON for AI media, and human replies to real comments/DMs."
+  ],
+  "commonMistakes": [
+    "Importing TikTok/IG gray-hat tactics onto Facebook Pages: ripping others' Shorts + CTA stitching, 5× mirrored/1.1×-speed clones, 3D-hook clip splicing, mass uncurated AI story farms, or identical cross-Page reposts.",
+    "Using iPhone/WebDriverAgent device farms, bought starter followers, proxy geo-spoofing, uncredited Pinterest scraping, fake-person AI testimonials, or spammy auto-comment Plugs—all direct Meta ToU and monetization killers.",
+    "Passing local file paths or expiring S3 presigned URLs to Postiz instead of uploading first to Postiz CDN.",
+    "Silently retrying failed publish calls without checking the live queue—creating accidental duplicate live posts that hurt originality standing."
+  ],
+  "breakdown": {
+    "title": "Gray-Hat Automation Hacks vs. Meta-Safe Postiz Cloud Engineering",
+    "context": "Reconciles Postiz's 2026 API/MCP technical guides against Meta's April 2025 spam crackdown and July 2025 unoriginal-content enforcement.",
+    "contrast": {
+      "weakLabel": "High-risk TikTok hacks imported to Facebook",
+      "weak": "Self-hosted Docker scripts scrape Shorts or Pinterest, mirror clips 5×, blast identical posts to 4 Facebook Pages with links in captions, and silently retry on 429 errors.",
+      "strongLabel": "Postiz Cloud + Meta 2025–2026 red-line discipline",
+      "strong": "Postiz Cloud OAuth MCP/REST → upload-first CDN → batched ≤30 req/hr → ISO UTC staggered 1–2/day/Page → type: 'draft' → first-comment link → 3-way dedup → AI label ON + human replies → zero ripped/mirrored/identical cross-Page reposts."
+    },
+    "takeaway": "Speed only compounds when your Pages stay green in Meta Business Suite. Reject every gray-hat shortcut that risks an account-wide LOC or monetization strike."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Which Postiz API workflow prevents broken media, duplicate live posts, and silent failures?",
+      "options": [
+        "Pass local file paths directly, auto-retry failures in an infinite loop, and put affiliate links in the main caption",
+        "Upload media first via /public/v1/upload for a persistent HTTPS .path, batch under 30 req/hr, run a 3-way duplicate guard with Postiz ID write-back, put links in the first comment, and alert a human instead of silently retrying failed publishes",
+        "Paste your API key into public prompts and use expiring S3 links",
+        "Publish identical posts at the exact same minute across all Pages"
+      ],
+      "correctIndex": 1,
+      "explanation": "Upload-first CDN staging, 3-way idempotency, rate-limit batching, first-comment links, and human alerts on publish errors keep multi-Page operations reliable and compliant."
+    },
+    {
+      "id": "q2",
+      "question": "Which tactic seen in some TikTok/IG growth articles is an explicit Meta 2025–2026 RED-LINE REJECTION on Facebook Public Pages?",
+      "options": [
+        "Maintaining a ≥7-day approved draft buffer with ±60–90 min staggered jitter",
+        "Turning on Facebook's AI disclosure label and replying to comments as a human",
+        "Ripping others' YouTube Shorts to stitch CTAs, 5× mirrored/1.1×-speed reposts, identical cross-Page blasts, or device farms/bought followers",
+        "Caching Postiz integration IDs in postiz-channels.md"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ripped Shorts, minimally altered clones, identical cross-Page blasts, and device farms/fake followers directly trigger Meta's originality, spam, and ToU enforcement."
+    }
+  ],
+  "notesPrompt": "Audit your Postiz setup checklist: Cloud OAuth MCP/REST connected? postiz-channels.md cached? 7-day buffer target set? Note any gray-hat habits you are explicitly crossing off.",
+  "sources": [
+    {
+      "title": "Postiz — How to Automate TikTok Slideshow Content With AI Agents (and Why Draft Mode Saves Your Accounts)",
+      "url": "https://postiz.com/blog/automate-tiktok-slideshow-ai-agents-postiz",
+      "date": "2026-05-14",
+      "note": "Documents Postiz Cloud vs. self-hosted Docker maintenance overhead (~5 hrs/wk) and draft-mode safety."
+    },
+    {
+      "title": "Postiz — Meta Muse AI Connectors Explained: How to Schedule Social Media Posts From Muse With Postiz",
+      "url": "https://postiz.com/blog/meta-muse-ai-connectors-schedule-social-media-posts",
+      "date": "2026-09-22",
+      "note": "Covers Postiz OAuth MCP endpoint, integration discovery, and scheduling mechanics."
+    },
+    {
+      "title": "Postiz — How One Founder Automated Social Media Posting With AI Agents, Notion, and Postiz",
+      "url": "https://postiz.com/blog/how-one-founder-automated-social-media-posting-with-ai-agents-notion-and-postiz-to-hit-1300-mrr",
+      "date": "2026-04-28",
+      "note": "Covers Notion status gates, Postiz ID write-back, and duplicate prevention."
+    },
+    {
+      "title": "Meta / Facebook Creators — Combating Unoriginal Content on Facebook",
+      "url": "https://creators.facebook.com/blog/combating-unoriginal-content/",
+      "date": "2025-07"
+    },
+    {
+      "title": "Meta Newsroom — Cracking Down on Spammy Content on Facebook",
+      "url": "https://about.fb.com/news/2025/04/cracking-down-spammy-content-facebook/",
+      "date": "2025-04"
+    }
+  ]
+}

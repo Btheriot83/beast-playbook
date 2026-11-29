@@ -32,9 +32,11 @@ export default function AboutPage() {
             <strong className="text-strong">
               Dr. Robert Cialdini&apos;s 7 Principles of Persuasion
             </strong>{" "}
-            (<em>Influence, New and Expanded</em>), and official 2024–2026{" "}
+            (<em>Influence, New and Expanded</em>), official 2024–2026{" "}
             <strong className="text-strong">Meta / Facebook Creator</strong>{" "}
-            Public Page monetization updates.
+            Public Page monetization updates, and a reconciled 30-post{" "}
+            <strong className="text-strong">Postiz 2026</strong> Multi-Page
+            Operating System.
           </p>
         </div>
       </section>
@@ -43,10 +45,10 @@ export default function AboutPage() {
         <p className="text-sm leading-relaxed text-muted">
           Owner: {SITE.owner}. Currently tracks{" "}
           <strong className="text-strong">{lessons.length} lessons</strong> (
-          {viral} viral/psychology · {money} monetization) in one sequential
-          5-module path, with checkable action lists, scenario drills,
-          auto-saved notes, a Video Pre-Flight Scorecard, and a Rule of 100
-          Iteration Log.
+          {viral} viral/psychology/ops · {money} monetization/distribution) in
+          one sequential 6-module path, with checkable action lists, scenario
+          drills, auto-saved notes, a Video Pre-Flight Scorecard, a Rule of 100
+          Iteration Log, and a Multi-Page Fleet Operations Board.
         </p>
 
         <div className="mt-6">

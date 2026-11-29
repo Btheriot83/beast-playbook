@@ -15,12 +15,14 @@ import { categoryLabel } from "@/lib/curriculum";
 import { useProgress } from "@/lib/progress";
 
 function trackPillClasses(lesson: Lesson) {
+  if (lesson.stage === "postiz") return "accent-gold-bg border";
   if (lesson.stage === "facebook") return "accent-fb-bg border";
   if (lesson.category === "viral") return "accent-viral-bg border";
   return "accent-money-bg border";
 }
 
 function trackLabel(lesson: Lesson) {
+  if (lesson.stage === "postiz") return "Postiz Ops";
   if (lesson.stage === "facebook") return "Facebook 24–26";
   return categoryLabel(lesson.category);
 }

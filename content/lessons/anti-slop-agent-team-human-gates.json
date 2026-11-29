@@ -1,0 +1,86 @@
+{
+  "slug": "anti-slop-agent-team-human-gates",
+  "order": 23,
+  "stage": "postiz",
+  "title": "The Anti-Slop Agent Team: Weekly Batch Loop, Narrow Roles & Two Human Gates",
+  "category": "viral",
+  "estimatedMinutes": 6,
+  "difficulty": "Operator",
+  "tags": ["Postiz", "Agents", "Anti-Slop", "Human-in-the-Loop", "Workflow"],
+  "claim": "Replace one generalist AI writer with narrow single-job agents fed tight 400–900 token packets, deterministic code rendering, an independent Critic, and two cheap human approval gates before anything leaves draft mode.",
+  "whyItWorks": "Generalist 'do-everything' prompts produce recognizable robotic copy—Dapta data cited in Postiz's automation guide notes 60% of audiences spot robotic copy, cutting engagement 15–20%. Splitting the weekly loop into narrow roles (Chief of Staff → Researcher → Writer → Independent Critic → Deterministic PIL/Sharp/FFmpeg Composer → Postiz Draft Scheduler) keeps every step verifiable. Keeping agents strictly in Postiz draft mode also enforces a hard security boundary: Meta itself has acknowledged that prompt injection in web-browsing agents remains unsolved, so autonomous live publishing is an unacceptable risk.",
+  "howToApply": [
+    "Assign narrow single-job roles: Chief of Staff scores ≥15 researched topics 1–10 and kills anything <7 ('empty slot > weak post'); Researcher mines competitor Pages & neighboring-niche mechanisms (≥5× account median or 1M+ from <1M followers) and flags live-verified vs. secondary sources.",
+    "Feed the Writer a tight 400–900 token Writer Context Packet (never a massive dump), require 3 genuinely distinct angle versions per topic, check the last 40 content-log.md entries, and audit opening lines across the week so same-day posts never share hook shape.",
+    "Run an Independent Critic (different agent/model from Writer) enforcing ≥8/10 (or ≥8/12 Save/Shareability) + a 54-pattern Avoid-Slop filter + a Viral Postmortem citing exact lines for hook, proof, share/save trigger, and weakest line—rewriting misses and flagging double failures.",
+    "Render repeatable visual layouts via deterministic no_agent code (PIL/Sharp/FFmpeg, 0 LLM tokens) with a hybrid visual library (custom visual for Hook/Slide 1 + rights-cleared library for body), and enforce Two Cheap Human Gates: Gate 1 (Script/Concept before render spend) and Gate 2 (9-post visual grid + robotic-tone audit in Postiz draft queue before flipping draft → schedule)."
+  ],
+  "commonMistakes": [
+    "Letting the same agent both write and grade its own drafts—self-grading rubber-stamps clichés and generic hooks.",
+    "Allowing agents to publish live directly instead of enforcing a hard Postiz type: 'draft' boundary.",
+    "Paying LLM tokens to re-invent basic template framing instead of deterministic PIL/Sharp/FFmpeg rendering.",
+    "Skipping Gate 1 (approving scripts) and wasting render time on weak ideas, or skipping Gate 2 (9-post visual grid + voice check) and shipping robotic copy."
+  ],
+  "breakdown": {
+    "title": "Autopilot Slop Pipeline vs. Two-Gate Anti-Slop Agent Studio",
+    "context": "Synthesized from Postiz's 2026 Claude Code anti-slop skills, Grok Bot agent teams, and Meta Muse prompt-injection warnings: human taste stays cheap when placed at exactly two leverage gates.",
+    "contrast": {
+      "weakLabel": "Single-agent autopilot",
+      "weak": "One giant prompt scrapes headlines, writes 14 generic posts, self-approves, and auto-publishes straight to live Facebook Pages with em-dash clichés.",
+      "strongLabel": "Narrow roles + Independent Critic + 2 Human Gates",
+      "strong": "Chief of Staff kills <7 topics → Researcher verifies real outliers → Writer gets 400–900 token packet → Independent Critic scores ≥8/10 + 54-pattern filter → Gate 1 (Script) → deterministic render → Postiz draft → Gate 2 (9-post grid + human tone check) → Schedule."
+    },
+    "takeaway": "Agents supply volume, structure, and zero-token rendering; your two 5-minute gates kill robotic slop and protect every Page from prompt-injection or policy disasters."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why should agents ONLY ever create Postiz type: 'draft' posts—never auto-publish directly to live Facebook Pages?",
+      "options": [
+        "Because Postiz does not have a scheduling endpoint",
+        "It enforces Gate 2 (catching robotic tone that cuts engagement 15–20% and checking the 9-post visual grid) AND serves as a hard security boundary against unsolved prompt injection in browsing agents",
+        "Because Facebook forbids scheduled posts",
+        "Because drafts get twice the organic reach"
+      ],
+      "correctIndex": 1,
+      "explanation": "Draft-only agent permissions protect both editorial quality (killing robotic copy) and account security (preventing injected or hallucinated posts from ever going live unreviewed)."
+    },
+    {
+      "id": "q2",
+      "question": "In the narrow-role weekly loop, what should the Chief of Staff do when a researched topic scores below 7/10?",
+      "options": [
+        "Publish it anyway to keep a streak alive",
+        "Kill it—operating on the rule that an empty slot beats a weak post",
+        "Add 15 hashtags to compensate",
+        "Repost it across 3 other Pages"
+      ],
+      "correctIndex": 1,
+      "explanation": "Weak posts dilute audience trust and drag down Page engagement medians. Killing <7 topics before writing or rendering protects the whole pipeline."
+    }
+  ],
+  "notesPrompt": "Map your weekly batch day (e.g., Sunday 30-min Gate 1 + Tuesday 15-min Gate 2) and list the top 5 robotic AI phrases you want banned in your Page's avoid-slop.md.",
+  "sources": [
+    {
+      "title": "Postiz — How I Killed AI Slop and 10x'd My SEO Traffic with Claude Code Skills",
+      "url": "https://postiz.com/blog/claude-code-skills-ai-slop-seo",
+      "date": "2026-04-26",
+      "note": "Covers Avoid-Slop filters, strict writing rules, and anti-generic quality gates."
+    },
+    {
+      "title": "Postiz — How to Build a Content Team Out of Grok Bot AI Agents (7 Prompts + Postiz API Setup)",
+      "url": "https://postiz.com/blog/grok-bot-ai-agents-content-team-postiz",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "Postiz — How to Use Meta Muse for App Marketing (prompt-injection risk & draft boundary)",
+      "url": "https://postiz.com/blog/meta-muse-ai-agent-app-marketing",
+      "date": "2026-10-27"
+    },
+    {
+      "title": "Postiz — Automate Social Media Marketing: Master Your Strategy",
+      "url": "https://postiz.com/blog/automate-social-media-marketing",
+      "date": "2026-04-24",
+      "note": "Cites Dapta data on robotic copy recognition (60%) and 15–20% engagement penalty."
+    }
+  ]
+}

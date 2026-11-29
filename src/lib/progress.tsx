@@ -8,6 +8,7 @@ import React, {
   useSyncExternalStore,
 } from "react";
 import type {
+  FleetPage,
   IterationEntry,
   Lesson,
   LessonCategory,
@@ -35,6 +36,7 @@ const EMPTY_STATE: PlaybookState = {
   lastLessonSlug: undefined,
   scorecards: [],
   iterationLog: [],
+  fleetPages: [],
 };
 
 function getLocalDateKey(date = new Date()): string {
@@ -202,6 +204,7 @@ export function computePlaybookStats(
     execution: { total: 0, completed: 0, mastered: 0, percent: 0 },
     flywheel: { total: 0, completed: 0, mastered: 0, percent: 0 },
     facebook: { total: 0, completed: 0, mastered: 0, percent: 0 },
+    postiz: { total: 0, completed: 0, mastered: 0, percent: 0 },
   };
 
   for (const lesson of lessons) {
@@ -258,6 +261,7 @@ export function computePlaybookStats(
     "execution",
     "flywheel",
     "facebook",
+    "postiz",
   ] as const) {
     const bucket = byStage[st];
     bucket.percent =
@@ -345,6 +349,8 @@ type ProgressContextValue = {
   addIterationEntry: (entry: IterationEntry) => void;
   updateIterationEntry: (entry: IterationEntry) => void;
   deleteIterationEntry: (id: string) => void;
+  saveFleetPage: (page: FleetPage) => void;
+  deleteFleetPage: (id: string) => void;
   exportJson: () => string;
   importJson: (raw: string) => { ok: boolean; error?: string };
   resetAll: () => void;
@@ -409,6 +415,9 @@ function sanitizeState(raw: unknown): PlaybookState | null {
       : [],
     iterationLog: Array.isArray(obj.iterationLog)
       ? (obj.iterationLog as IterationEntry[])
+      : [],
+    fleetPages: Array.isArray(obj.fleetPages)
+      ? (obj.fleetPages as FleetPage[])
       : [],
   };
 }
@@ -834,6 +843,34 @@ export function ProgressProvider({
     [persist]
   );
 
+  const saveFleetPage = useCallback(
+    (page: FleetPage) => {
+      persist((prev) => {
+        const list = prev.fleetPages ?? [];
+        const exists = list.some((p) => p.id === page.id);
+        const nextFleet = exists
+          ? list.map((p) => (p.id === page.id ? page : p))
+          : [...list, page];
+        return {
+          ...prev,
+          activityDates: recordToday(prev.activityDates),
+          fleetPages: nextFleet,
+        };
+      });
+    },
+    [persist]
+  );
+
+  const deleteFleetPage = useCallback(
+    (id: string) => {
+      persist((prev) => ({
+        ...prev,
+        fleetPages: (prev.fleetPages ?? []).filter((p) => p.id !== id),
+      }));
+    },
+    [persist]
+  );
+
   const exportJson = useCallback(() => {
     return JSON.stringify(state, null, 2);
   }, [state]);
@@ -887,6 +924,8 @@ export function ProgressProvider({
       addIterationEntry,
       updateIterationEntry,
       deleteIterationEntry,
+      saveFleetPage,
+      deleteFleetPage,
       exportJson,
       importJson,
       resetAll,
@@ -910,6 +949,8 @@ export function ProgressProvider({
       addIterationEntry,
       updateIterationEntry,
       deleteIterationEntry,
+      saveFleetPage,
+      deleteFleetPage,
       exportJson,
       importJson,
       resetAll,

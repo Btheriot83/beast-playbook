@@ -76,9 +76,17 @@ function CommandPaletteDialog({ onClose }: { onClose: () => void }) {
         subtitle:
           "Track published uploads 1–100 and one concrete craft upgrade each",
       },
+      {
+        kind: "tool" as const,
+        id: "lab-fleet",
+        href: "/lab?tab=fleet",
+        title: "Multi-Page Fleet Operations Board",
+        subtitle:
+          "Track isolated Facebook Pages, 1:1 IG links, buffers & Four-Bucket reads",
+      },
     ].filter((t) => {
       if (!q) return true;
-      return `${t.title} ${t.subtitle} creator lab facebook images pages`
+      return `${t.title} ${t.subtitle} creator lab facebook postiz fleet images pages`
         .toLowerCase()
         .includes(q);
     });

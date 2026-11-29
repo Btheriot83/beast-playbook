@@ -118,24 +118,29 @@ export function LessonWorkspace({
 
   const coursePct = Math.round((lesson.order / totalLessons) * 100);
   const isCialdini = lesson.tags.includes("Cialdini");
+  const isPostiz = lesson.stage === "postiz";
 
   const accentBorderBar =
-    lesson.stage === "facebook"
-      ? "bg-[#3b82f6]"
-      : isCialdini
-        ? "bg-[#f5a623]"
-        : lesson.category === "money"
-          ? "bg-[#10b981]"
-          : "bg-[#ff4d3d]";
+    isPostiz
+      ? "bg-[#f5a623]"
+      : lesson.stage === "facebook"
+        ? "bg-[#3b82f6]"
+        : isCialdini
+          ? "bg-[#f5a623]"
+          : lesson.category === "money"
+            ? "bg-[#10b981]"
+            : "bg-[#ff4d3d]";
 
   const accentTextClass =
-    lesson.stage === "facebook"
-      ? "accent-fb-text"
-      : isCialdini
-        ? "accent-gold-text"
-        : lesson.category === "money"
-          ? "accent-money-text"
-          : "accent-viral-text";
+    isPostiz
+      ? "accent-gold-text"
+      : lesson.stage === "facebook"
+        ? "accent-fb-text"
+        : isCialdini
+          ? "accent-gold-text"
+          : lesson.category === "money"
+            ? "accent-money-text"
+            : "accent-viral-text";
 
   const handleCompleteAndContinue = () => {
     if (!isDone) {
@@ -202,6 +207,11 @@ export function LessonWorkspace({
             {isCialdini ? (
               <span className="rounded-full border px-2.5 py-0.5 font-mono text-[10px] font-semibold accent-gold-bg">
                 Cialdini · Influence
+              </span>
+            ) : null}
+            {isPostiz ? (
+              <span className="rounded-full border px-2.5 py-0.5 font-mono text-[10px] font-semibold accent-gold-bg">
+                Postiz Ops · Multi-Page
               </span>
             ) : null}
             <span className="inline-flex items-center gap-1 font-mono text-xs text-faint">
