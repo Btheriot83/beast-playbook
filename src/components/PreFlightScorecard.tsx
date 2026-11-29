@@ -58,6 +58,9 @@ export function PreFlightScorecard() {
   };
 
   const [editingId, setEditingId] = useState<string | null>(null);
+  const [channel, setChannel] = useState(
+    () => searchParams.get("channel") ?? ""
+  );
   const [title, setTitle] = useState(() => searchParams.get("title") ?? "");
   const [concept, setConcept] = useState(() => searchParams.get("concept") ?? "");
   const [thumbnailIdea, setThumbnailIdea] = useState(
@@ -91,6 +94,7 @@ export function PreFlightScorecard() {
 
   const resetForm = () => {
     setEditingId(null);
+    setChannel("");
     setTitle("");
     setConcept("");
     setThumbnailIdea("");
@@ -108,6 +112,7 @@ export function PreFlightScorecard() {
 
     const card: VideoScorecard = {
       id: editingId ?? `sc_${Date.now()}`,
+      channel: channel.trim() || undefined,
       title: title.trim(),
       concept: concept.trim(),
       thumbnailIdea: thumbnailIdea.trim(),
@@ -127,6 +132,7 @@ export function PreFlightScorecard() {
 
   const loadForEdit = (card: VideoScorecard) => {
     setEditingId(card.id);
+    setChannel(card.channel ?? "");
     setTitle(card.title);
     setConcept(card.concept);
     setThumbnailIdea(card.thumbnailIdea);
@@ -167,18 +173,33 @@ export function PreFlightScorecard() {
           </div>
 
           <div className="space-y-3.5">
-            <div>
-              <label className="block text-xs font-medium text-strong">
-                Working Title *
-              </label>
-              <input
-                type="text"
-                required
-                value={title}
-                onChange={(e) => setTitle(e.target.value)}
-                placeholder="e.g., I Survived 50 Hours Building X Without Spending $1"
-                className="mt-1.5 w-full rounded-xl border border-subtle bg-surface-muted px-3 py-2 text-sm text-strong placeholder:text-faint focus:border-violet-500/60 focus:outline-none"
-              />
+            <div className="grid gap-3 sm:grid-cols-3">
+              <div className="sm:col-span-2">
+                <label className="block text-xs font-medium text-strong">
+                  Working Title *
+                </label>
+                <input
+                  type="text"
+                  required
+                  value={title}
+                  onChange={(e) => setTitle(e.target.value)}
+                  placeholder="e.g., I Survived 50 Hours Building X Without Spending $1"
+                  className="mt-1.5 w-full rounded-xl border border-subtle bg-surface-muted px-3 py-2 text-sm text-strong placeholder:text-faint focus:border-strong focus:outline-none"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-medium text-strong">
+                  Channel / Page{" "}
+                  <span className="font-normal text-faint">(Optional)</span>
+                </label>
+                <input
+                  type="text"
+                  value={channel}
+                  onChange={(e) => setChannel(e.target.value)}
+                  placeholder="e.g., Main YT + FB"
+                  className="mt-1.5 w-full rounded-xl border border-subtle bg-surface-muted px-3 py-2 text-sm text-strong placeholder:text-faint focus:border-strong focus:outline-none"
+                />
+              </div>
             </div>
 
             <div className="grid gap-3 sm:grid-cols-2">
@@ -436,9 +457,16 @@ export function PreFlightScorecard() {
               >
                 <div>
                   <div className="flex items-start justify-between gap-2">
-                    <h4 className="text-sm font-semibold text-strong">
-                      {card.title}
-                    </h4>
+                    <div>
+                      {card.channel ? (
+                        <span className="mb-1 inline-block rounded border px-1.5 py-0.5 font-mono text-[10px] font-semibold accent-gold-bg">
+                          {card.channel}
+                        </span>
+                      ) : null}
+                      <h4 className="text-sm font-semibold text-strong">
+                        {card.title}
+                      </h4>
+                    </div>
                     <span
                       className={`shrink-0 rounded-lg border px-2 py-0.5 font-mono text-xs font-bold ${gradeStyle(
                         card.grade

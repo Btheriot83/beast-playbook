@@ -170,6 +170,7 @@ export function buildPlaybookJson() {
 }
 
 export function evaluateScorecardPayload(input: {
+  channel?: string;
   title?: string;
   concept?: string;
   thumbnailIdea?: string;
@@ -218,6 +219,7 @@ export function evaluateScorecardPayload(input: {
   }));
 
   const params = new URLSearchParams({ tab: "scorecard" });
+  if (input.channel) params.set("channel", input.channel.slice(0, 80));
   if (input.title) params.set("title", input.title.slice(0, 140));
   if (input.concept) params.set("concept", input.concept.slice(0, 300));
   if (input.thumbnailIdea)
@@ -229,6 +231,7 @@ export function evaluateScorecardPayload(input: {
   }
 
   return {
+    channel: input.channel ?? "",
     title: input.title ?? "",
     concept: input.concept ?? "",
     thumbnailIdea: input.thumbnailIdea ?? "",

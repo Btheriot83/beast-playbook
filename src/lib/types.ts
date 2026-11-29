@@ -82,6 +82,7 @@ export type ScorecardCriterionKey =
 
 export type VideoScorecard = {
   id: string;
+  channel?: string;
   title: string;
   concept: string;
   thumbnailIdea: string;
@@ -112,6 +113,7 @@ export type IterationLever =
 export type IterationEntry = {
   id: string;
   videoNumber: number;
+  channel?: string;
   title: string;
   platform?: ContentPlatform;
   publishedDate: string;
